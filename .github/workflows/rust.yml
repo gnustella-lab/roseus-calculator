@@ -67,3 +67,25 @@ jobs:
         run: |
           printf '#include "gcalc-core/include/gcalc_core.h"\nint main(void) { return 0; }\n' \
             | cc -x c -I. -fsyntax-only -
+
+  no-vala:
+    name: No Vala source
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      # The port is complete. The only .vala file allowed is the vendored
+      # upstream conformance fixture; anything else means Vala crept back in.
+      - name: Assert the project has no Vala source
+        run: |
+          found=$(git ls-files '*.vala' | grep -v '^rust/gcalc-core/legacy/' || true)
+          if [ -n "$found" ]; then
+            echo "Vala source found outside the vendored fixture:"
+            echo "$found"
+            exit 1
+          fi
+          echo "OK: no Vala source outside rust/gcalc-core/legacy/"
+
+      - name: Report the Rust share of the code
+        run: python3 tools/code-ratio.py

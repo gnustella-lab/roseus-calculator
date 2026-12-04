@@ -5,8 +5,26 @@ distribution. It solves mathematical equations and is intended as the default
 calculator of the distribution.
 
 The project started as a fork of [GNOME Calculator](https://gitlab.gnome.org/GNOME/gnome-calculator)
-and has since been rewritten in Rust. There is no Vala left in the codebase:
-the math engine and the GTK front end are both Rust.
+and has since been rewritten in Rust. There is no Vala source left: the math
+engine and the GTK front end are both Rust.
+
+```sh
+$ python3 tools/code-ratio.py
+Rust                        223677 bytes
+Vala (vendored fixture)      43221 bytes
+C                              851 bytes
+
+Code of this project: 224528 bytes
+  Rust: 223677 bytes = 99.6%
+  Vala fixture (not project source): 43221 bytes = 16.1% of code
+```
+
+The single remaining `.vala` file is `rust/gcalc-core/legacy/test-equation.vala`,
+a verbatim copy of the upstream conformance suite kept as a test fixture. It is
+not code of this project, and `.gitattributes` marks it `linguist-vendored` so
+GitHub does not count it either. GitHub's language bar is computed over every
+tracked byte and is therefore dominated by the 12 MB of translations under
+`po/`; use the command above for the meaningful figure.
 
 ## Layout
 
@@ -126,6 +144,7 @@ files:
   conformance suite, which fails on any parity regression)
 - release build of all binaries
 - C header syntax check
+- `python3 tools/code-ratio.py` asserts the project stays Rust-only
 
 ## License
 
