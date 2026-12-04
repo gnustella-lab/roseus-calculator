@@ -1,0 +1,11 @@
+# Keep the upstream conformance suite out of the language statistics. It is a
+# verbatim, vendored copy of GNOME Calculator's Vala test suite, kept only as a
+# fixture for rust/gcalc-core/tests/conformance.rs — not source of this project.
+rust/gcalc-core/legacy/*.vala linguist-vendored
+
+# Translations dominate the repository by bytes but are data, not code.
+po/** linguist-documentation
+help/** linguist-documentation
+
+# Generated or auxiliary files.
+*.lock linguist-generated
