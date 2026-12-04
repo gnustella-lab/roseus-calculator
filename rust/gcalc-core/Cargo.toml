@@ -1,0 +1,13 @@
+[package]
+name = "gcalc-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Math engine for Roseus Calculator (Rust port)"
+
+[lib]
+name = "gcalc_core"
+crate-type = ["rlib", "staticlib", "cdylib"]
+
+[dependencies]
+rug.workspace = true

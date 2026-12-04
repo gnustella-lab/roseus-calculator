@@ -1,0 +1,59 @@
+name: Rust
+
+on:
+  push:
+    paths:
+      - "rust/**"
+      - ".github/workflows/rust.yml"
+  pull_request:
+    paths:
+      - "rust/**"
+      - ".github/workflows/rust.yml"
+  workflow_dispatch:
+
+jobs:
+  test:
+    name: Build & test (Rust)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: rust
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install Rust toolchain
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+
+      - name: Install build dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            build-essential m4 pkg-config \
+            libgmp-dev libmpfr-dev libmpc-dev \
+            libgtk-4-dev libadwaita-1-dev libgtksourceview-5-dev \
+            libgettextpo-dev
+
+      - name: Cache cargo registry and build
+        uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: rust
+
+      - name: Check formatting
+        run: cargo fmt --all -- --check
+
+      - name: Clippy
+        run: cargo clippy --workspace --all-targets -- -D warnings
+
+      - name: Run tests
+        run: cargo test --workspace --release --all-targets
+
+      - name: Build release binaries
+        run: cargo build --workspace --release
+
+      - name: Check C header compiles
+        run: |
+          printf '#include "gcalc-core/include/gcalc_core.h"\nint main(void) { return 0; }\n' \
+            | cc -x c -I. -fsyntax-only -

@@ -1,0 +1,18 @@
+[package]
+name = "roseus-calculator"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "roseus-calculator"
+path = "src/main.rs"
+
+[dependencies]
+gcalc-core.workspace = true
+gtk.workspace = true
+adw.workspace = true
+sourceview.workspace = true
+glib.workspace = true
+gio.workspace = true
+gdk.workspace = true
