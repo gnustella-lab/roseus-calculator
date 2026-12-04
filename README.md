@@ -1,30 +1,36 @@
 # Roseus Calculator
 
-A GTK4 calculator for the [Roseus](https://github.com/gnustella-lab) Linux
-distribution. It solves mathematical equations and is intended as the default
-calculator of the distribution.
+A GTK4 calculator, written in Rust, for the Roseus Linux distribution.
 
-The project started as a fork of [GNOME Calculator](https://gitlab.gnome.org/GNOME/gnome-calculator)
-and has since been rewritten in Rust. There is no Vala source left: the math
-engine and the GTK front end are both Rust.
+It began as a fork of GNOME Calculator. Then I deleted the Vala. All of it: the
+math engine, the GTK front end, the public libraries that the app never used,
+the hand-written GMP bindings. What is left is Rust, plus the translated help
+and desktop files that were worth keeping.
 
-```sh
-$ python3 tools/code-ratio.py
+Whether that was the right call depends on what you want from a calculator. The
+original is more complete. This one is easier to work on.
+
+## How much of it is actually Rust
+
+`python3 tools/code-ratio.py`:
+
+```
 Rust                        223677 bytes
 Vala (vendored fixture)      43221 bytes
 C                              851 bytes
 
 Code of this project: 224528 bytes
   Rust: 223677 bytes = 99.6%
-  Vala fixture (not project source): 43221 bytes = 16.1% of code
 ```
 
-The single remaining `.vala` file is `rust/gcalc-core/legacy/test-equation.vala`,
-a verbatim copy of the upstream conformance suite kept as a test fixture. It is
-not code of this project, and `.gitattributes` marks it `linguist-vendored` so
-GitHub does not count it either. GitHub's language bar is computed over every
-tracked byte and is therefore dominated by the 12 MB of translations under
-`po/`; use the command above for the meaningful figure.
+One `.vala` file remains: `rust/gcalc-core/legacy/test-equation.vala`. That is
+GNOME Calculator's own test suite, copied verbatim and kept as a fixture.
+The conformance number below can be checked by anyone who runs it. It is not source of this
+project, and `.gitattributes` marks it `linguist-vendored`.
+
+GitHub's language bar will still disagree with you. It counts every tracked
+byte, and 12 MB of translations under `po/` swamp the code, so the percentages
+it shows are close to meaningless here. The command above is the honest one.
 
 ## Layout
 
@@ -41,15 +47,16 @@ rust/                     Cargo workspace
 data/                     Desktop entry, icons, GSettings schema
 help/                     User help (Mallard)
 po/                       Translations
-meson.build               Orchestrates the build: invokes cargo and installs
+meson.build               Wraps cargo, then installs the rest
 ```
 
-The UI is built in code. There are no `.blp` or `.ui` templates.
+The UI is built in code. No `.blp`, no `.ui` templates, nothing for a builder to
+parse at runtime.
 
-## Building
+## Building it
 
-Requires Rust 1.92+ (as required by `gtk4-rs` 0.11) and the GMP, MPFR and MPC
-development files.
+You need Rust 1.92 or newer (`gtk4-rs` 0.11 requires it) plus the GMP, MPFR and
+MPC headers.
 
 ```sh
 # Debian/Ubuntu
@@ -61,17 +68,17 @@ cargo build --workspace --release
 cargo test --workspace
 ```
 
-Binaries land in `rust/target/release/`:
-`roseus-calculator`, `gcalccmd`, `roseus-calculator-search-provider`.
+Three binaries come out in `rust/target/release/`: `roseus-calculator`,
+`gcalccmd`, and `roseus-calculator-search-provider`.
 
-The `gcalc-core` crate also builds as a `staticlib`/`cdylib` with a small C ABI
-(`rust/gcalc-core/include/gcalc_core.h`, Vala binding in
-`rust/gcalc-core/vala/gcalc_core.vapi`).
+The `gcalc-core` crate also builds as a `staticlib` and `cdylib`. Its C ABI is
+small on purpose (evaluate, read the last error, free a string) and lives in
+`rust/gcalc-core/include/gcalc_core.h`, with a Vala binding next to it.
 
-### The desktop application through meson
+### Installing the desktop app
 
-`meson.build` shells out to cargo and installs the desktop entry, icons,
-GSettings schema, help and translations:
+`meson.build` calls cargo and then installs the desktop entry, icons, schema,
+help and translations:
 
 ```sh
 meson setup build
@@ -79,9 +86,9 @@ ninja -C build
 meson test -C build
 ```
 
-The GTK front end needs GTK 4.17+, libadwaita 1.8+ and GtkSourceView 5.3+.
-libadwaita 1.8 is newer than what most distributions package, so the reliable
-way to build the application is inside the GNOME SDK:
+There is one snag. The GTK front end needs libadwaita 1.8, which most
+distributions have not packaged yet. On a normal system this build fails on the
+dependency. Use the GNOME SDK:
 
 ```sh
 flatpak run --filesystem=host \
@@ -90,22 +97,24 @@ flatpak run --filesystem=host \
 ninja -C build
 ```
 
-## What works
+## What it does today
 
-- Display, history, converter and a mode-switching keypad: Basic, Advanced,
-  Financial, Programming, Keyboard and Conversion.
-- Typing an expression, solving with Enter or `=`, a live preview of the running
-  value, and error messages with the offending token underlined.
-- `ans`, variable assignment, unit and currency conversion, angle units,
-  arbitrary numeric bases, scientific and financial functions.
-- Copy, paste, clear, new window, keyboard accelerators.
+The window has a display, a history pane, a converter and a keypad you can
+switch between six modes: Basic, Advanced, Financial, Programming, Keyboard and
+Conversion.
+
+Type an expression and it solves on Enter or `=`. While you type, the running
+value appears underneath; when something is wrong, the error message names the
+problem and the offending token gets underlined. `ans`, variables, unit and
+currency conversion, angle units, arbitrary bases, the scientific and financial
+functions. Copy, paste, clear, new window, accelerators for all of it.
 
 ## Engine conformance
 
-The upstream conformance suite is kept verbatim at
-`rust/gcalc-core/legacy/test-equation.vala` (561 active cases) so the figure
-below stays reproducible. `rust/gcalc-core/tools/legacy-cases.py` extracts the
-cases and `tests/conformance.rs` evaluates them with the real engine:
+This is the part that keeps me honest. GNOME Calculator's test suite sits at
+`rust/gcalc-core/legacy/test-equation.vala`, untouched. `tools/legacy-cases.py`
+pulls out the 561 active cases; `tests/conformance.rs` runs them through the
+real engine.
 
 ```sh
 cd rust
@@ -113,42 +122,54 @@ cargo test -p gcalc-core --test conformance -- --nocapture
 # legacy suite: 426/561 passing (75.9%)
 ```
 
-The test fails if parity drops below the recorded floor, so the number cannot
-silently regress.
+The test fails if the number drops below the recorded floor. A regression
+breaks the build.
 
-Remaining differences, grouped:
+What is still wrong, grouped:
 
-| Kind | Count | Meaning |
+| Kind | Count | What it means |
 | --- | --- | --- |
 | Unsupported input syntax | ~80 | Base conversion with pseudo units (`10 in hex`), Unicode notation (`sin²45`, `cos⁻¹`), subdigit literals (`2₁₀`), fraction and degree symbols |
 | Different value | 5 | `(-8)^(1÷3)`, `(-1)^0.5`, `(-1)^(1/2)`, `1100 ⊙ 1010`, `sin 30 ^ 4` |
-| Missing error | ~30 | The engine returns a value where the original raised (e.g. `0^0`, `tan 90`, `arg 0`) |
-| Error code differs | ~10 | Both reject, with a different classification |
+| Missing error | ~30 | The engine returns a value where the original raised: `0^0`, `tan 90`, `arg 0` |
+| Error code differs | ~10 | Both reject, with different classifications |
 
-## Known gaps
-- No gettext integration in the Rust front end, so UI strings are English only.
-  The translated help and desktop entry still work.
-- The search provider evaluates but is not yet wired to D-Bus.
-- Financial mode inserts the function names; the original's dedicated argument
-  dialogs are not implemented.
-- No preferences dialog; the compiled defaults are used.
+Seventy-five percent sounds bad next to the original. It mostly means people
+typing `10 in hex` or `sin²45` will hit a wall. Ordinary arithmetic, functions,
+units and money conversion work.
+
+## What is missing
+
+UI strings are English only. There is no gettext in the Rust front end yet;
+the translated help and desktop entry still work because they are data files.
+
+The search provider evaluates expressions but is not wired to D-Bus, so GNOME
+Shell will not find it.
+
+Financial mode inserts function names like `pmt(` and you type the arguments
+yourself. The original had a dialog for each one.
+
+There is no preferences dialog. The compiled defaults are what you get.
 
 ## Continuous integration
 
-`.github/workflows/rust.yml` runs on every push touching `rust/` or the build
+`.github/workflows/rust.yml` runs on any push that touches `rust/` or the build
 files:
 
 - `cargo fmt --all -- --check`
 - `cargo clippy --workspace --all-targets -- -D warnings`
-- `cargo test --workspace --release --all-targets` (includes the legacy
-  conformance suite, which fails on any parity regression)
-- release build of all binaries
-- C header syntax check
-- `python3 tools/code-ratio.py` asserts the project stays Rust-only
+- `cargo test --workspace --release --all-targets`, which includes the legacy
+  conformance suite
+- release build of all three binaries
+- a C header syntax check
+- `tools/code-ratio.py` fails if any Vala source reappears
+
+A second job fails outright if a `.vala` file appears anywhere outside
+`rust/gcalc-core/legacy/`. Vala does not get to come back by accident.
 
 ## License
 
 GPL-3.0-or-later. See [COPYING](COPYING).
 
-This project derives from GNOME Calculator, Copyright (C) 1986-2026 The GNOME
-Project and contributors, and retains its copyright notices and license.
+This derives from GNOME Calculator, Copyright (C) 1986-2026 The GNOME Project
+and contributors. Their copyright notices stay, and so does the license.

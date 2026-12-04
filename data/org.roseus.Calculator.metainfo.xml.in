@@ -8,63 +8,31 @@
   <summary>Perform arithmetic, scientific or financial calculations</summary>
   <description>
     <p>
-      Calculator is an application that solves mathematical equations.
-      Though it at first appears to be a simple calculator with only basic
-      arithmetic operations, you can switch into Advanced, Financial, or
-      Programming mode to find a surprising set of capabilities.
+      Roseus Calculator solves mathematical expressions and is the default
+      calculator of the Roseus Linux distribution.
     </p>
     <p>
-      The Advanced calculator supports many operations, including:
-      logarithms, factorials, trigonometric and hyperbolic functions,
-      modulus division, complex numbers, random number generation and prime
-      factorization.
+      The keypad switches between Basic, Advanced, Financial, Programming and
+      Conversion modes. Advanced mode covers logarithms, factorials,
+      trigonometric and hyperbolic functions, modulus, complex numbers and unit
+      conversion.
     </p>
     <p>
-      Financial mode supports several computations, including periodic interest
-      rate, present and future value, double declining and straight line
-      depreciation, and many others.
+      Financial mode computes interest rate, present and future value, and
+      straight line or double declining depreciation. Programming mode works in
+      binary, octal, decimal and hexadecimal, with bitwise operations and
+      two's complement.
     </p>
     <p>
-      Programming mode supports calculations using common bases (binary, octal,
-      decimal, and hexadecimal), bitwise operations, two’s complement,
-      character to character code conversion, and more.
-    </p>
-    <p>
-      Conversion mode supports conversions between common units, currencies and
-      number bases.
+      Type a conversion directly, such as "1 meter in mm" or "100 degC in
+      degF", or use Conversion mode for units, currencies and number bases.
     </p>
   </description>
   <branding>
     <color type="primary" scheme_preference="light">#ffbe6f</color>
     <color type="primary" scheme_preference="dark">#e66100</color>
   </branding>
-  <screenshots>
-    <screenshot type="default">
-      <caption>Basic Mode</caption>
-      <image>https://static.gnome.org/appdata/gnome-49/org.roseus.Calculator/basic-mode.png</image>
-    </screenshot>
-    <screenshot>
-      <caption>Advanced Mode</caption>
-      <image>https://static.gnome.org/appdata/gnome-49/org.roseus.Calculator/advanced-mode.png</image>
-    </screenshot>
-    <screenshot>
-      <caption>Financial Mode</caption>
-      <image>https://static.gnome.org/appdata/gnome-49/org.roseus.Calculator/financial-mode.png</image>
-    </screenshot>
-    <screenshot>
-      <caption>Programming Mode</caption>
-      <image>https://static.gnome.org/appdata/gnome-49/org.roseus.Calculator/programming-mode.png</image>
-    </screenshot>
-    <screenshot>
-      <caption>Keyboard Mode</caption>
-      <image>https://static.gnome.org/appdata/gnome-49/org.roseus.Calculator/keyboard-mode.png</image>
-    </screenshot>
-    <screenshot>
-      <caption>Conversion Mode</caption>
-      <image>https://static.gnome.org/appdata/gnome-49/org.roseus.Calculator/conversion-mode.png</image>
-    </screenshot>
-  </screenshots>
-  <update_contact>mcatanzaro_at_gnome.org</update_contact>
+  <update_contact>gnustella-lab_at_users.noreply.github.com</update_contact>
   <project_group>Roseus</project_group>
   <kudos>
     <kudo>HiDpiIcon</kudo>
@@ -80,17 +48,12 @@
   <requires>
     <display_length compare="ge">360</display_length>
   </requires>
-  <!-- developer_name tag deprecated with Appstream 1.0 -->
-  <developer_name>The Roseus Project</developer_name>
-  <developer id="org.gnome">
+  <developer id="org.roseus">
     <name>The Roseus Project</name>
   </developer>
-  <url type="homepage">https://apps.gnome.org/Calculator</url>
-  <url type="bugtracker">https://github.com/gnustella-lab/roseus-calculator/-/work_items</url>
-  <url type="donation">https://www.gnome.org/donate/</url>
-  <url type="help">https://help.gnome.org/users/roseus-calculator/stable/</url>
-  <url type="translate">https://l10n.gnome.org/module/roseus-calculator/</url>
-  <url type="vcs-browser">https://github.com/gnustella-lab/roseus-calculator</url>
+  <url type="homepage">https://github.com/gnustella-lab/roseus-calculator</url>
+  <url type="bugtracker">https://github.com/gnustella-lab/roseus-calculator/issues</url>
+        <url type="vcs-browser">https://github.com/gnustella-lab/roseus-calculator</url>
   <translation type="gettext">roseus-calculator</translation>
   <launchable type="desktop-id">@app_id@.desktop</launchable>
   <content_rating type="oars-1.1" />

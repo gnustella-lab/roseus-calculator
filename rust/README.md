@@ -1,4 +1,4 @@
-# gcalc-core — motor matemático em Rust
+# gcalc-core: motor matemático em Rust
 
 Motor matemático do Roseus Calculator. É um crate independente: não depende de
 GTK e pode ser usado por qualquer front end Rust, além de expor uma ABI C.
@@ -44,8 +44,8 @@ cargo test -p gcalc-core --test conformance -- --nocapture
 # legacy suite: 426/561 passing (75.9%)
 ```
 
-O teste falha se a paridade cair abaixo do piso registrado, então o número não
-regride em silêncio.
+O teste falha se a paridade cair abaixo do piso registrado. Uma regressão quebra
+o build.
 
 As diferenças restantes são: ~80 sintaxes de entrada não suportadas (conversão
 de base, notação Unicode, literais com subscrito, símbolos de fração e grau),
@@ -95,9 +95,9 @@ if (result != NULL) {
 }
 ```
 
-A ABI é mínima: avaliar uma expressão, recuperar o último erro, liberar string.
-Para configuração (ângulo, base, word size, variáveis) use a API Rust; o objetivo
-da ABI é embedding, não controle total.
+A ABI é mínima de propósito: avaliar, ler o último erro, liberar a string.
+Configuração (ângulo, base, word size, variáveis) só existe na API Rust. A ABI
+serve para embedding, não para controlar o motor.
 
 ## CI
 
