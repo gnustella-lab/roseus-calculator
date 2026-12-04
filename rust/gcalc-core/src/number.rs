@@ -960,9 +960,9 @@ impl Number {
 
     // ----- display ---------------------------------------------------------
 
-    /// Render with the default serializer. `Display` delegates here.
-    #[allow(clippy::inherent_to_string)]
-    pub fn to_string(&self) -> String {
+    /// Render with the default serializer. `Display` delegates here, so the
+    /// inherent `to_string` would shadow the trait method and is omitted.
+    pub fn display_string(&self) -> String {
         crate::format::Serializer::default().to_string(self)
     }
 }
@@ -1025,4 +1025,10 @@ fn subdigit_value(character: char) -> Option<u32> {
         _ => return None,
     };
     Some(digit)
+}
+
+impl std::fmt::Display for Number {
+    fn fmt(&self, formatter: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        formatter.write_str(&self.display_string())
+    }
 }
