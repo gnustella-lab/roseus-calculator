@@ -2,27 +2,13 @@ name: roseus-calculator
 version: git
 summary: Roseus Calculator
 description: |
-  Roseus Calculator is an application that solves mathematical equations.
-  Though it at first appears to be a simple calculator with only basic
-  arithmetic operations, you can switch into Advanced, Financial, or
-  Programming mode to find a surprising set of capabilities.
+  Roseus Calculator solves mathematical equations. Besides the basic
+  arithmetic operations it offers Advanced, Financial, Programming and
+  Conversion modes.
 
-  The Advanced calculator supports many operations, including:
-  logarithms, factorials, trigonometric and hyperbolic functions,
-  modulus division, complex numbers, random number generation, prime
-  factorization and unit conversions.
-
-  Financial mode supports several computations, including periodic interest
-  rate, present and future value, double declining and straight line
-  depreciation, and many others.
-
-  Programming mode supports conversion between common bases (binary, octal,
-  decimal, and hexadecimal), boolean algebra, one’s and two’s complementation,
-  character to character code conversion, and more.
-
-grade: stable # must be 'stable' to release into candidate/stable channels
+grade: stable
 confinement: strict
-base: core18
+base: core24
 
 slots:
   # for GtkApplication registration
@@ -34,14 +20,12 @@ slots:
 apps:
   roseus-calculator:
     command: usr/bin/roseus-calculator
-    extensions: [gnome-3-34]
+    extensions: [gnome]
     plugs:
       - gsettings
       - network
     desktop: usr/share/applications/org.roseus.Calculator.desktop
     common-id: org.roseus.Calculator.desktop
-    environment:
-      LD_LIBRARY_PATH: $LD_LIBRARY_PATH:$SNAP/lib/roseus-calculator
 
 parts:
   roseus-calculator:
@@ -49,47 +33,35 @@ parts:
     plugin: meson
     meson-parameters:
       - --prefix=/snap/roseus-calculator/current/usr
-      - -Dvala_args="--vapidir=$SNAPCRAFT_STAGE/usr/share/vala/vapi"
-      - -Ddisable-introspection=true
-    organize:
-      snap/roseus-calculator/current/usr: usr
+    build-environment:
+      # cargo is required by the build; the GNOME extension provides GTK and
+      # libadwaita at runtime, but the SDK must supply the headers to compile.
+      - PATH: $CRAFT_STAGE/usr/bin:$PATH
     override-build: |
-      sed -i.bak -e "s|subdir('doc')||g" meson.build
-      sed -i.bak -e 's|Icon=org.roseus.Calculator$|Icon=${SNAP}/meta/gui/org.roseus.Calculator.svg|g' data/org.roseus.Calculator.desktop.in
-      sed -i.bak -e 's|media: roseus_calculator_help_media|media: roseus_calculator_help_media, symlink_media: false|g' help/meson.build
-      snapcraftctl build
-      mkdir -p $SNAPCRAFT_PART_INSTALL/meta/gui/
-      cp ../src/data/icons/hicolor/scalable/apps/org.roseus.Calculator.svg $SNAPCRAFT_PART_INSTALL/meta/gui/
+      # meson.build drives cargo; make sure the toolchain is reachable.
+      export CARGO_HOME="${CARGO_HOME:-$HOME/.cargo}"
+      craftctl default
+      mkdir -p $CRAFT_PART_INSTALL/meta/gui/
+      cp $CRAFT_PART_INSTALL/usr/share/icons/hicolor/scalable/apps/org.roseus.Calculator.svg \
+         $CRAFT_PART_INSTALL/meta/gui/
     build-packages:
       - desktop-file-utils
       - gettext
       - appstream-util
-      - intltool
       - libxml2-dev
-      - libsoup2.4-dev
       - libmpc-dev
       - libmpfr-dev
+      - libgmp-dev
+      - libgtk-4-dev
+      - libadwaita-1-dev
+      - libgtksourceview-5-dev
+      - blueprint-compiler
       - yelp-tools
-      - libgvc6
+      - rustc
+      - cargo
     stage-packages:
       - libfribidi0
     prime:
-      - -usr/lib/roseus-calculator/libcalculator.a
       - -usr/share/appdata
-      - -usr/share/vala
       - -usr/lib/*/pkgconfig
       - -usr/lib/*/libfribid*
-      - -usr/lib/*/libgtksourceview*
-      - -usr/lib/*/girepository-1.0
-
-  # Find files provided by the base and platform snap and ensure they aren't
-  # duplicated in this snap
-  cleanup:
-    after: [roseus-calculator]
-    plugin: nil
-    build-snaps: [core18, gtk-common-themes, gnome-3-34-1804]
-    override-prime: |
-      set -eux
-      for snap in "core18" "gtk-common-themes" "gnome-3-34-1804"; do
-        cd "/snap/$snap/current" && find . -type f,l -name *.so.* -exec rm -f "$SNAPCRAFT_PRIME/{}" \;
-      done

@@ -23,7 +23,7 @@ rust/                     Cargo workspace
 data/                     Desktop entry, icons, GSettings schema
 help/                     User help (Mallard)
 po/                       Translations
-meson.build               Orquesta el build: invoca cargo e instala
+meson.build               Orchestrates the build: invokes cargo and installs
 ```
 
 The UI is built in code. There are no `.blp` or `.ui` templates.
@@ -82,12 +82,32 @@ ninja -C build
   arbitrary numeric bases, scientific and financial functions.
 - Copy, paste, clear, new window, keyboard accelerators.
 
-## Known gaps
+## Engine conformance
 
-- Engine conformance with the original suite is 438/561 (78%). Most remaining
-  failures are unsupported input syntax: base conversion with pseudo units
-  (`10 in hex`), Unicode notation (`sin²45`, `cos⁻¹`), subdigit literals
-  (`2₁₀`), and fraction/degree symbols.
+The upstream conformance suite is kept verbatim at
+`rust/gcalc-core/legacy/test-equation.vala` (561 active cases) so the figure
+below stays reproducible. `rust/gcalc-core/tools/legacy-cases.py` extracts the
+cases and `tests/conformance.rs` evaluates them with the real engine:
+
+```sh
+cd rust
+cargo test -p gcalc-core --test conformance -- --nocapture
+# legacy suite: 426/561 passing (75.9%)
+```
+
+The test fails if parity drops below the recorded floor, so the number cannot
+silently regress.
+
+Remaining differences, grouped:
+
+| Kind | Count | Meaning |
+| --- | --- | --- |
+| Unsupported input syntax | ~80 | Base conversion with pseudo units (`10 in hex`), Unicode notation (`sin²45`, `cos⁻¹`), subdigit literals (`2₁₀`), fraction and degree symbols |
+| Different value | 5 | `(-8)^(1÷3)`, `(-1)^0.5`, `(-1)^(1/2)`, `1100 ⊙ 1010`, `sin 30 ^ 4` |
+| Missing error | ~30 | The engine returns a value where the original raised (e.g. `0^0`, `tan 90`, `arg 0`) |
+| Error code differs | ~10 | Both reject, with a different classification |
+
+## Known gaps
 - No gettext integration in the Rust front end, so UI strings are English only.
   The translated help and desktop entry still work.
 - The search provider evaluates but is not yet wired to D-Bus.
@@ -102,7 +122,8 @@ files:
 
 - `cargo fmt --all -- --check`
 - `cargo clippy --workspace --all-targets -- -D warnings`
-- `cargo test --workspace --release --all-targets`
+- `cargo test --workspace --release --all-targets` (includes the legacy
+  conformance suite, which fails on any parity regression)
 - release build of all binaries
 - C header syntax check
 
