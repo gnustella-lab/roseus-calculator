@@ -4,6 +4,10 @@ version.workspace = true
 edition.workspace = true
 license.workspace = true
 
+[lib]
+name = "roseus_calculator"
+path = "src/lib.rs"
+
 [[bin]]
 name = "roseus-calculator"
 path = "src/main.rs"

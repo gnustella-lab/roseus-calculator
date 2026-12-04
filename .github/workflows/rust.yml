@@ -4,10 +4,20 @@ on:
   push:
     paths:
       - "rust/**"
+      - "data/**"
+      - "meson.build"
+      - "meson_options.txt"
+      - "build-rust.sh"
+      - "run-rust-tests.sh"
       - ".github/workflows/rust.yml"
   pull_request:
     paths:
       - "rust/**"
+      - "data/**"
+      - "meson.build"
+      - "meson_options.txt"
+      - "build-rust.sh"
+      - "run-rust-tests.sh"
       - ".github/workflows/rust.yml"
   workflow_dispatch:
 

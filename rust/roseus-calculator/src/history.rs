@@ -2,6 +2,7 @@
 
 use gtk::prelude::*;
 
+#[derive(Clone)]
 pub struct HistoryView {
     pub widget: gtk::ScrolledWindow,
     pub list: gtk::ListBox,
@@ -51,13 +52,8 @@ impl HistoryView {
         }
     }
 
-    pub fn entries(&self) -> usize {
-        let mut count = 0;
-        let mut child = self.list.first_child();
-        while let Some(current) = child {
-            count += 1;
-            child = current.next_sibling();
-        }
-        count
+    /// Cheap handle sharing the same widgets.
+    pub fn clone_ref(&self) -> HistoryView {
+        self.clone()
     }
 }

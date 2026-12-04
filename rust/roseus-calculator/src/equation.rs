@@ -28,6 +28,7 @@ pub enum CursorGravity {
 pub struct SolveResult {
     pub number: Option<Number>,
     pub text: String,
+    pub status: String,
     pub error: Option<String>,
     pub error_start: usize,
     pub error_end: usize,
@@ -331,6 +332,27 @@ impl MathEquation {
 
     // ----- solving -------------------------------------------------------
 
+    /// Evaluate without consuming `ans` or mutating state, for the live preview
+    /// shown under the expression. Returns `None` when the input is empty.
+    pub fn evaluate_preview(&mut self) -> Option<String> {
+        let expression = self.solve_expression();
+        if expression.trim().is_empty() {
+            return None;
+        }
+
+        let mut calculator = gcalc_core::Calculator::new();
+        calculator.angle = self.angle_units;
+        calculator.wordlen = self.word_size;
+        calculator.number_base = self.number_base;
+        for (name, value) in &self.variables {
+            calculator.set_variable(name, value.clone());
+        }
+        calculator.set_variable("ans", self.ans.clone());
+        let value = calculator.eval(&expression).ok()?;
+        let serializer = self.serializer_for_answer();
+        Some(serializer.to_string(&value))
+    }
+
     /// Evaluate the buffer, updating ans/status/serializer state.
     pub fn solve(&mut self) -> SolveResult {
         let expression = self.solve_expression();
@@ -345,11 +367,10 @@ impl MathEquation {
         let mut calculator = gcalc_core::Calculator::new();
         calculator.angle = self.angle_units;
         calculator.wordlen = self.word_size;
-        calculator.variables = self
-            .variables
-            .iter()
-            .map(|(name, value)| (name.clone(), value.clone()))
-            .collect();
+        calculator.number_base = self.number_base;
+        for (name, value) in &self.variables {
+            calculator.set_variable(name, value.clone());
+        }
         calculator.set_variable("ans", self.ans.clone());
 
         let result = calculator.eval(&expression);
@@ -362,17 +383,19 @@ impl MathEquation {
                 self.status.clear();
                 self.error_token_start = 0;
                 self.error_token_end = 0;
+                // Persist variables the expression may have assigned.
                 self.variables = calculator
                     .variables
                     .iter()
+                    .filter(|(name, _)| name.as_str() != "ans")
                     .map(|(name, value)| (name.clone(), value.clone()))
                     .collect();
-                self.variables.remove("ans");
                 self.base_label = self.make_base_label(self.number_base);
                 let serializer = self.serializer_for_answer();
                 SolveResult {
                     number: Some(value.clone()),
                     text: serializer.to_string(&value),
+                    status: String::new(),
                     error: None,
                     error_start: 0,
                     error_end: 0,
@@ -380,14 +403,17 @@ impl MathEquation {
                 }
             }
             Err(error) => {
-                self.status = describe_error(&error);
-                let (start, end) = error_span(&error, expression.len());
+                let message = describe_error(&error);
+                self.status = message.clone();
+                let (start, end) = error_span(&error, expression.chars().count());
                 self.error_token_start = start;
                 self.error_token_end = end;
+                self.base_label = self.make_base_label(self.number_base);
                 SolveResult {
                     number: None,
                     text: String::new(),
-                    error: Some(self.status.clone()),
+                    status: message.clone(),
+                    error: Some(message),
                     error_start: start,
                     error_end: end,
                     representation_base: self.number_base,

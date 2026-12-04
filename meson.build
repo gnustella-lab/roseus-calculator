@@ -1,11 +1,12 @@
-project('roseus-calculator', ['c', 'vala'],
+project('roseus-calculator', ['c'],
   version: '51.1',
   meson_version: '>= 0.57.0',
   license: 'GPLv3+',
 )
 
-inc_rooth = include_directories ('.')
-inc_rooth_dep = declare_dependency (include_directories : inc_rooth)
+# Roseus Calculator is a Rust project. Meson orchestrates the build so that
+# packaging, translations and the desktop entry stay conventional; the code
+# itself is built by cargo.
 
 gnome = import('gnome')
 i18n = import('i18n')
@@ -14,127 +15,91 @@ if get_option('development')
   app_id = 'org.roseus.Calculator.Devel'
   name_prefix = '(Nightly) '
   vcs_tag = run_command('git', 'rev-parse', '--short', 'HEAD').stdout().strip()
-  version_suffix = '-@0@'.format (vcs_tag)
+  version_suffix = '-@0@'.format(vcs_tag)
 else
   app_id = 'org.roseus.Calculator'
   name_prefix = ''
   version_suffix = ''
 endif
 
-# Some variables
 libexec_dir = join_paths(get_option('prefix'), get_option('libexecdir'))
 locale_dir = join_paths(get_option('prefix'), get_option('localedir'))
 po_dir = join_paths(meson.project_source_root(), 'po')
-gcalc_vapi_dir = join_paths(meson.current_source_dir(), 'vapi')
 
-# Dependencies
-glib_min_version = '2.72.0'
-libsoup_min_version = '3.4.0'
-
-gio = dependency('gio-2.0', version: '>= ' + glib_min_version)
-glib = dependency('glib-2.0', version: '>=' + glib_min_version)
-gmodule_export = dependency('gmodule-export-2.0')
-gobject = dependency('gobject-2.0', version: '>= ' + glib_min_version)
-libxml = dependency('libxml-2.0')
-libsoup = dependency('libsoup-3.0', version: '>= ' + libsoup_min_version)
-gee = dependency('gee-0.8', version: '>= 0.20.0')
-gobject_introspection = dependency('gobject-introspection-1.0', required: false)
-
-introspection = not get_option('disable-introspection')
-if not gobject_introspection.found()
-introspection = false
-endif
-
-# Libraries
-cc = meson.get_compiler('c')
-valac = meson.get_compiler('vala')
-
-if cc.get_id() == 'gcc'
-  # Silence the most common warnings caused by the Vala generated code.
-  # VALA_STRICT_C was added in Vala 0.56.15 because GCC 14 made
-  # incompatible-pointer-types an error. We need to define it to
-  # enable -Wno-incompatible-pointer-types.
-  add_project_arguments(
-    '-Wno-discarded-qualifiers',
-    '-DVALA_STRICT_C', '-Wno-incompatible-pointer-types',
-    '-Wno-unused-variable', '-Wno-unused-but-set-variable',
-    '-Werror=strict-aliasing',
-    language : 'c'
-  )
-endif
-
-libmath = cc.find_library('m')
-searchpath = []
-if get_option('libpath') != ''
-searchpath += [get_option('libpath')]
-endif
-mpc = declare_dependency(
-  dependencies: [
-    cc.find_library('mpc', dirs: searchpath),
-    valac.find_library('mpc', dirs: gcalc_vapi_dir)
-  ]
-)
-mpfr = declare_dependency(
-  dependencies: [
-    cc.find_library('mpfr', dirs: searchpath),
-    valac.find_library('mpfr', dirs: gcalc_vapi_dir)
-  ]
-)
-gmp = declare_dependency(
-  dependencies: [
-    cc.find_library('gmp', dirs: searchpath),
-    valac.find_library('gmp', dirs: gcalc_vapi_dir)
-  ]
-)
-posix = valac.find_library('posix')
-
-# Configuration
+# Configuration consumed by the desktop/os-release integration, if any.
 conf = configuration_data()
-
 conf.set_quoted('APP_ID', app_id)
 conf.set_quoted('NAME_PREFIX', name_prefix)
 conf.set_quoted('GETTEXT_PACKAGE', meson.project_name())
 conf.set_quoted('LOCALE_DIR', locale_dir)
 conf.set_quoted('VERSION', meson.project_version() + version_suffix)
 conf.set10('DEVELOPMENT_BUILD', get_option('development'))
-
 configure_file(output: 'config.h', configuration: conf)
-config_h_dir = include_directories('.')
 
+# --- Rust build -------------------------------------------------------------
 
-# Subdirs
-subdir('po')
-subdir('vapi')
-subdir('libmpfr')
-if get_option ('gcalc')
-subdir('gcalc')
-endif
-if not get_option ('disable-ui')
-gtk = dependency('gtk4', version: '>= 4.17.0')
+cargo = find_program('cargo', required: true)
+cargo_target_dir = join_paths(meson.project_build_root(), 'cargo-target')
 
-if get_option('gci') and get_option('gcalc')
-subdir('gci')
+cargo_env = environment()
+cargo_env.set('CARGO_TARGET_DIR', cargo_target_dir)
+if get_option('libpath') != ''
+  cargo_env.prepend('LIBRARY_PATH', get_option('libpath'))
 endif
 
-if get_option('app')
-# Extra scripts
-gnome.post_install(
-  glib_compile_schemas: true,
-  gtk_update_icon_cache: true,
+rust_manifest = join_paths(meson.project_source_root(), 'rust', 'Cargo.toml')
+
+rust_build = custom_target('rust-build',
+  output: 'rust-build.stamp',
+  build_always_stale: true,
+  build_by_default: true,
+  command: [
+    find_program('build-rust.sh'),
+    rust_manifest,
+    cargo_target_dir,
+    '@OUTPUT@',
+  ],
+  env: cargo_env,
+  console: true,
+  install: false,
 )
 
-libadwaita = dependency('libadwaita-1', version: '>= 1.8.alpha')
-gtksourceview = dependency('gtksourceview-5', version: '>= 5.3.0')
-subdir('data')
-subdir('lib')
-subdir('src')
-subdir('search-provider')
-subdir('help')
-endif
+if get_option('app')
+  cargo_bin = join_paths(cargo_target_dir, 'release')
+
+  gnome.post_install(
+    glib_compile_schemas: true,
+    gtk_update_icon_cache: true,
+  )
+
+  subdir('data')
+
+  # Install the binaries cargo produced.
+  foreach program : ['roseus-calculator', 'gcalccmd']
+    install_data(
+      join_paths(cargo_bin, program),
+      install_dir: get_option('bindir'),
+      install_mode: 'rwxr-xr-x',
+    )
+  endforeach
+
+  install_data(
+    join_paths(cargo_bin, 'roseus-calculator-search-provider'),
+    install_dir: libexec_dir,
+    install_mode: 'rwxr-xr-x',
+  )
+
+  subdir('search-provider')
+  subdir('help')
 endif
 
-if get_option('doc')
-subdir('doc')
-endif
+subdir('po')
 
-subdir('tests')
+# The Rust test suite is the project's test suite. It is run through cargo, not
+# meson, so `meson test` shells out to it.
+test('rust-test',
+  find_program('run-rust-tests.sh'),
+  args: [rust_manifest, cargo_target_dir],
+  env: cargo_env,
+  timeout: 900,
+)

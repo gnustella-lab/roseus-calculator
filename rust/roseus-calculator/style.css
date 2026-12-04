@@ -1,0 +1,88 @@
+/* Roseus Calculator — GTK4 styles.
+ *
+ * Kept close to the original GNOME Calculator look, but expressed only with
+ * the classes the Rust front end actually sets. */
+
+.display-container {
+  margin: 12px 12px 0 12px;
+  transition: 200ms cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.display-container:last-child {
+  margin-bottom: 12px;
+}
+
+.display-scrolled {
+  background: none;
+  border: none;
+  box-shadow: none;
+}
+
+.display-scrolled text {
+  background: none;
+}
+
+.display-container.error .info-view {
+  color: @error_color;
+}
+
+.info-view {
+  padding: 0;
+  padding-bottom: 4px;
+  min-height: 18px;
+  font-feature-settings: "tnum";
+}
+
+.info-view text {
+  background: none;
+  color: @dim_label_color;
+}
+
+/* History */
+
+.history-view {
+  background-color: shade(@card_bg_color, .95);
+  color: inherit;
+  border-bottom: 1px solid @card_shade_color;
+}
+
+.history-view row {
+  border-bottom: 1px solid alpha(currentColor, .06);
+}
+
+.history-answer {
+  font-weight: bold;
+  font-feature-settings: "tnum";
+}
+
+/* Buttons */
+
+.calc-buttons {
+  padding: 3px;
+}
+
+.calc-buttons button {
+  min-height: 44px;
+  padding: 6px;
+  font-size: 1.05em;
+  font-feature-settings: "tnum";
+}
+
+.calc-buttons button.digit {
+  font-weight: bold;
+}
+
+.calc-buttons button.operator {
+  color: @accent_fg_color;
+  background-color: alpha(@accent_bg_color, .12);
+}
+
+.calc-buttons button.operator:hover {
+  background-color: alpha(@accent_bg_color, .20);
+}
+
+/* Converter */
+
+.mathconverter entry {
+  font-feature-settings: "tnum";
+}

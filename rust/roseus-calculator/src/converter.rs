@@ -4,18 +4,18 @@ use gtk::prelude::*;
 
 use crate::equation::MathEquation;
 
+#[derive(Clone)]
 pub struct MathConverter {
     pub widget: gtk::Box,
     pub from_entry: gtk::Entry,
     pub to_entry: gtk::Entry,
-    pub category_combo: gtk::DropDown,
     pub from_combo: gtk::DropDown,
     pub to_combo: gtk::DropDown,
     category: std::cell::RefCell<String>,
 }
 
 impl MathConverter {
-    pub fn new(equation: &std::cell::RefCell<MathEquation>) -> MathConverter {
+    pub fn new(equation: std::rc::Rc<std::cell::RefCell<MathEquation>>) -> MathConverter {
         let widget = gtk::Box::new(gtk::Orientation::Vertical, 6);
         widget.add_css_class("mathconverter");
         widget.set_margin_top(12);
@@ -64,7 +64,6 @@ impl MathConverter {
             widget,
             from_entry,
             to_entry,
-            category_combo,
             from_combo,
             to_combo,
             category: std::cell::RefCell::new("currency".to_string()),
@@ -74,7 +73,7 @@ impl MathConverter {
         converter
     }
 
-    fn connect_signals(&self, equation: &std::cell::RefCell<MathEquation>) {
+    fn connect_signals(&self, equation: std::rc::Rc<std::cell::RefCell<MathEquation>>) {
         let from = self.from_entry.clone();
         let to = self.to_entry.clone();
         let from_combo = self.from_combo.clone();
@@ -121,13 +120,8 @@ impl MathConverter {
         self.widget.set_visible(visible);
     }
 
-    pub fn set_category(&self, category: &str) {
-        *self.category.borrow_mut() = category.to_string();
-        self.rebuild_units();
-    }
-
-    pub fn get_category(&self) -> String {
-        self.category.borrow().clone()
+    pub fn clone_ref(&self) -> MathConverter {
+        self.clone()
     }
 }
 
