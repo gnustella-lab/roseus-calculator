@@ -8,7 +8,7 @@
  * license.
  */
 
-[GtkTemplate (ui = "/org/gnome/calculator/buttons-advanced.ui")]
+[GtkTemplate (ui = "/org/roseus/calculator/buttons-advanced.ui")]
 public class AdvancedButtonPanel : Adw.BreakpointBin
 {
     private MathEquation equation;

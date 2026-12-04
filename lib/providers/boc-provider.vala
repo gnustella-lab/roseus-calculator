@@ -3,7 +3,7 @@ public class BCCurrencyProvider : AbstractCurrencyProvider {
     private string currency_filename { get; private set; }
 
     public override string rate_filepath { owned get {
-        return Path.build_filename (Environment.get_user_cache_dir (), "gnome-calculator", "%s.xml".printf (currency_filename)); } }
+        return Path.build_filename (Environment.get_user_cache_dir (), "roseus-calculator", "%s.xml".printf (currency_filename)); } }
 
     public override string rate_source_url { owned get {
         return "https://exchange-api.gnome.org/boc/%s.xml".printf (currency_filename); } }

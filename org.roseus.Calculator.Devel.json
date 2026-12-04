@@ -1,9 +1,9 @@
 {
-    "id" : "org.gnome.Calculator.Devel",
+    "id" : "org.roseus.Calculator.Devel",
     "runtime" : "org.gnome.Platform",
     "runtime-version" : "master",
     "sdk" : "org.gnome.Sdk",
-    "command" : "gnome-calculator",
+    "command" : "roseus-calculator",
     "tags" : [
         "nightly"
     ],
@@ -95,7 +95,7 @@
             ]
         },
         {
-            "name" : "gnome-calculator",
+            "name" : "roseus-calculator",
             "buildsystem" : "meson",
             "config-opts" : [
                 "-Ddisable-introspection=true",

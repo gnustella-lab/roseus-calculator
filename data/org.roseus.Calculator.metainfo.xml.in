@@ -4,7 +4,7 @@
   <id>@app_id@</id>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>GPL-3.0-or-later</project_license>
-  <name>Calculator</name>
+  <name>Roseus Calculator</name>
   <summary>Perform arithmetic, scientific or financial calculations</summary>
   <description>
     <p>
@@ -41,31 +41,31 @@
   <screenshots>
     <screenshot type="default">
       <caption>Basic Mode</caption>
-      <image>https://static.gnome.org/appdata/gnome-49/org.gnome.Calculator/basic-mode.png</image>
+      <image>https://static.gnome.org/appdata/gnome-49/org.roseus.Calculator/basic-mode.png</image>
     </screenshot>
     <screenshot>
       <caption>Advanced Mode</caption>
-      <image>https://static.gnome.org/appdata/gnome-49/org.gnome.Calculator/advanced-mode.png</image>
+      <image>https://static.gnome.org/appdata/gnome-49/org.roseus.Calculator/advanced-mode.png</image>
     </screenshot>
     <screenshot>
       <caption>Financial Mode</caption>
-      <image>https://static.gnome.org/appdata/gnome-49/org.gnome.Calculator/financial-mode.png</image>
+      <image>https://static.gnome.org/appdata/gnome-49/org.roseus.Calculator/financial-mode.png</image>
     </screenshot>
     <screenshot>
       <caption>Programming Mode</caption>
-      <image>https://static.gnome.org/appdata/gnome-49/org.gnome.Calculator/programming-mode.png</image>
+      <image>https://static.gnome.org/appdata/gnome-49/org.roseus.Calculator/programming-mode.png</image>
     </screenshot>
     <screenshot>
       <caption>Keyboard Mode</caption>
-      <image>https://static.gnome.org/appdata/gnome-49/org.gnome.Calculator/keyboard-mode.png</image>
+      <image>https://static.gnome.org/appdata/gnome-49/org.roseus.Calculator/keyboard-mode.png</image>
     </screenshot>
     <screenshot>
       <caption>Conversion Mode</caption>
-      <image>https://static.gnome.org/appdata/gnome-49/org.gnome.Calculator/conversion-mode.png</image>
+      <image>https://static.gnome.org/appdata/gnome-49/org.roseus.Calculator/conversion-mode.png</image>
     </screenshot>
   </screenshots>
   <update_contact>mcatanzaro_at_gnome.org</update_contact>
-  <project_group>GNOME</project_group>
+  <project_group>Roseus</project_group>
   <kudos>
     <kudo>HiDpiIcon</kudo>
     <kudo>ModernToolkit</kudo>
@@ -81,17 +81,17 @@
     <display_length compare="ge">360</display_length>
   </requires>
   <!-- developer_name tag deprecated with Appstream 1.0 -->
-  <developer_name>The GNOME Project</developer_name>
+  <developer_name>The Roseus Project</developer_name>
   <developer id="org.gnome">
-    <name>The GNOME Project</name>
+    <name>The Roseus Project</name>
   </developer>
   <url type="homepage">https://apps.gnome.org/Calculator</url>
-  <url type="bugtracker">https://gitlab.gnome.org/GNOME/gnome-calculator/-/work_items</url>
+  <url type="bugtracker">https://github.com/gnustella-lab/roseus-calculator/-/work_items</url>
   <url type="donation">https://www.gnome.org/donate/</url>
-  <url type="help">https://help.gnome.org/users/gnome-calculator/stable/</url>
-  <url type="translate">https://l10n.gnome.org/module/gnome-calculator/</url>
-  <url type="vcs-browser">https://gitlab.gnome.org/GNOME/gnome-calculator</url>
-  <translation type="gettext">gnome-calculator</translation>
+  <url type="help">https://help.gnome.org/users/roseus-calculator/stable/</url>
+  <url type="translate">https://l10n.gnome.org/module/roseus-calculator/</url>
+  <url type="vcs-browser">https://github.com/gnustella-lab/roseus-calculator</url>
+  <translation type="gettext">roseus-calculator</translation>
   <launchable type="desktop-id">@app_id@.desktop</launchable>
   <content_rating type="oars-1.1" />
   <releases>
@@ -403,7 +403,7 @@
     </release>
     <release version="46~rc" date="2024-03-02" type="development">
       <description>
-        <p>Overview of changes in gnome-calculator 46.rc</p>
+        <p>Overview of changes in roseus-calculator 46.rc</p>
         <ul>
           <li>Updated translations</li>
           <li>Metainfo (homepage, developer id) improvements (Sophie Herold, Robert Roth)</li>
@@ -412,7 +412,7 @@
     </release>
     <release version="46~beta" date="2024-02-11" type="development">
       <description>
-        <p>Overview of changes in gnome-calculator 46.beta</p>
+        <p>Overview of changes in roseus-calculator 46.beta</p>
         <ul>
           <li>Updated translations</li>
         </ul>
@@ -420,7 +420,7 @@
     </release>
     <release version="46~alpha" date="2024-01-06" type="development">
       <description>
-        <p>Overview of changes in gnome-calculator 46.alpha</p>
+        <p>Overview of changes in roseus-calculator 46.alpha</p>
         <ul>
           <li>Updated translations</li>
           <li>Allow substring search in the unit selection drop-downs #338 (Lukáš Tyrychtr)</li>
@@ -435,7 +435,7 @@
     </release>
     <release version="45.0.2" date="2023-09-16" type="stable">
       <description>
-        <p>Overview of changes in gnome-calculator 45.0.2</p>
+        <p>Overview of changes in roseus-calculator 45.0.2</p>
         <ul>
           <li>Updated translations</li>
         </ul>
@@ -443,7 +443,7 @@
     </release>
     <release version="45.0.1" date="2023-09-02" type="stable">
       <description>
-        <p>Overview of changes in gnome-calculator 45.0.1</p>
+        <p>Overview of changes in roseus-calculator 45.0.1</p>
         <ul>
           <li>Updated translations</li>
         </ul>
@@ -451,7 +451,7 @@
     </release>
     <release version="45.0" date="2023-08-16" type="stable">
       <description>
-        <p>Overview of changes in gnome-calculator 45.0</p>
+        <p>Overview of changes in roseus-calculator 45.0</p>
         <ul>
           <li>Updated translations</li>
           <li>Search provider performance improvements !154, !155, !156 (Christian Hergert)</li>
@@ -464,7 +464,7 @@
     </release>
     <release version="45~beta" date="2023-08-03" type="development">
       <description>
-        <p>Overview of changes in gnome-calculator 45.beta</p>
+        <p>Overview of changes in roseus-calculator 45.beta</p>
         <ul>
           <li>Updated translations</li>
           <li>Fixed variable and function popover reverse typing #335, #320 (Robert Roth)</li>
@@ -476,7 +476,7 @@
     </release>
     <release version="45~alpha" date="2023-06-28" type="development">
       <description>
-        <p>Overview of changes in gnome-calculator 45.alpha</p>
+        <p>Overview of changes in roseus-calculator 45.alpha</p>
         <ul>
           <li>Updated translations</li>
           <li>Remember window size #328 !146 (Leonard K, Alice Mikhaylenko)</li>
@@ -497,7 +497,7 @@
     </release>
     <release version="44.0" date="2023-03-17" type="stable">
       <description>
-        <p>Overview of changes in gnome-calculator 44.0</p>
+        <p>Overview of changes in roseus-calculator 44.0</p>
         <ul>
           <li>Updated translations</li>
         </ul>
@@ -505,7 +505,7 @@
     </release>
     <release version="44~rc" date="2023-03-03" type="development">
       <description>
-        <p>Overview of changes in gnome-calculator 44.rc</p>
+        <p>Overview of changes in roseus-calculator 44.rc</p>
         <ul>
           <li>Updated translations</li>
         </ul>
@@ -513,7 +513,7 @@
     </release>
     <release version="44~beta" date="2023-02-11" type="development">
       <description>
-        <p>Overview of changes in gnome-calculator 44.beta</p>
+        <p>Overview of changes in roseus-calculator 44.beta</p>
         <ul>
           <li>Updated translations</li>
           <li>Improved factorization !141 (J. Sory)</li>
@@ -531,7 +531,7 @@
     </release>
     <release version="43.0.1" date="2022-09-16" type="stable">
       <description>
-        <p>Overview of changes in gnome-calculator 43.0.1</p>
+        <p>Overview of changes in roseus-calculator 43.0.1</p>
         <ul>
           <li>Fixed appdata versioning (Robert Roth)</li>
         </ul>
@@ -539,7 +539,7 @@
     </release>
     <release version="43.0" date="2022-09-16" type="stable">
       <description>
-        <p>Overview of changes in gnome-calculator 43.0</p>
+        <p>Overview of changes in roseus-calculator 43.0</p>
         <ul>
           <li>Removed old issue tracker references !128 (Jake Dane)</li>
         </ul>
@@ -547,7 +547,7 @@
     </release>
     <release version="43~rc" date="2022-09-02" type="development">
       <description>
-        <p>Overview of changes in gnome-calculator 43.rc</p>
+        <p>Overview of changes in roseus-calculator 43.rc</p>
         <ul>
           <li>Updated translations</li>
           <li>Fix crash when entering new function name !124 (Nathaniel Russel)</li>
@@ -560,7 +560,7 @@
     </release>
     <release version="43~alpha" date="2022-07-08" type="development">
       <description>
-        <p>Overview of changes in gnome-calculator 43.alpha</p>
+        <p>Overview of changes in roseus-calculator 43.alpha</p>
         <ul>
           <li>Updated translations</li>
           <li>Fixed broken undo/redo #266 (Robert Roth)</li>
@@ -573,7 +573,7 @@
     </release>
     <release version="42.2" date="2022-07-01" type="stable">
       <description>
-        <p>Overview of changes in gnome-calculator 42.2</p>
+        <p>Overview of changes in roseus-calculator 42.2</p>
         <ul>
           <li>Updated Translations</li>
           <li>Fixed incorrect history with bits toggling #281 (Robert Roth)</li>
@@ -584,7 +584,7 @@
     </release>
     <release version="42.1" date="2022-05-27" type="stable">
       <description>
-        <p>Overview of changes in gnome-calculator 42.1</p>
+        <p>Overview of changes in roseus-calculator 42.1</p>
         <ul>
           <li>Updated Translations</li>
           <li>Fixed broken undo/redo #266 (Robert Roth)</li>
@@ -595,7 +595,7 @@
     </release>
     <release version="42.0" date="2022-03-19" type="stable">
       <description>
-        <p>Overview of changes in gnome-calculator 42.0</p>
+        <p>Overview of changes in roseus-calculator 42.0</p>
         <ul>
           <li>Updated Translations</li>
         </ul>
@@ -603,7 +603,7 @@
     </release>
     <release version="42~rc" date="2022-03-06" type="development">
       <description>
-        <p>Overview of changes in gnome-calculator 42.rc</p>
+        <p>Overview of changes in roseus-calculator 42.rc</p>
         <ul>
           <li>Updated Translations</li>
           <li>Use new gnome post_install script !106 (Bobby Rong)</li>
@@ -615,7 +615,7 @@
     </release>
     <release version="42~beta" date="2022-02-13" type="development">
       <description>
-        <p>Overview of changes in gnome-calculator 42.beta</p>
+        <p>Overview of changes in roseus-calculator 42.beta</p>
         <ul>
           <li>Updated Translations</li>
           <li>Fixed build issues with GCI entry controller tests #250 (Robert Roth)</li>
@@ -628,7 +628,7 @@
     </release>
     <release version="42~alpha" date="2022-01-08" type="development">
       <description>
-        <p>Overview of changes in gnome-calculator 42.alpha</p>
+        <p>Overview of changes in roseus-calculator 42.alpha</p>
         <ul>
           <li>Updated Translations</li>
           <li>build: Support flatpak development builds (Óscar Fernández Díaz)</li>
@@ -644,7 +644,7 @@
     </release>
     <release version="41.0" date="2021-09-18" type="stable">
       <description>
-        <p>Overview of changes in gnome-calculator 41.0</p>
+        <p>Overview of changes in roseus-calculator 41.0</p>
         <ul>
           <li>Updated Translations</li>
           <li>Use first translated symbol for conversion with button #219 (Robert Roth)</li>
@@ -654,7 +654,7 @@
     </release>
     <release version="41~rc" date="2021-09-04" type="development">
       <description>
-        <p>Overview of changes in gnome-calculator 41.rc</p>
+        <p>Overview of changes in roseus-calculator 41.rc</p>
         <ul>
           <li>Updated Translations</li>
         </ul>
@@ -662,7 +662,7 @@
     </release>
     <release version="41~alpha" date="2021-07-10" type="development">
       <description>
-        <p>Overview of changes in gnome-calculator 41.alpha</p>
+        <p>Overview of changes in roseus-calculator 41.alpha</p>
         <ul>
           <li>Updated Translations</li>
           <li>Adaptive preferences window !85 (Adrien Plazas)</li>
@@ -679,7 +679,7 @@
     </release>
     <release version="40.0" date="2021-03-19" type="stable">
       <description>
-        <p>Overview of changes in gnome-calculator 40.0</p>
+        <p>Overview of changes in roseus-calculator 40.0</p>
         <ul>
           <li>Updated Translations</li>
         </ul>
@@ -687,7 +687,7 @@
     </release>
     <release version="40~rc" date="2021-03-12" type="development">
       <description>
-        <p>Overview of changes in gnome-calculator 40.rc</p>
+        <p>Overview of changes in roseus-calculator 40.rc</p>
         <ul>
           <li>Updated Translations</li>
           <li>Resize window after switching mode !78 (joshas)</li>
@@ -705,7 +705,7 @@
     </release>  
     <release version="40~beta" date="2021-02-05" type="development">
       <description>
-        <p>Overview of changes in gnome-calculator 40.beta</p>
+        <p>Overview of changes in roseus-calculator 40.beta</p>
         <ul>
           <li>Updated Translations</li>
           <li>Fixed CI build (Robert Roth)</li>
@@ -725,7 +725,7 @@
     </release>  
     <release version="40~alpha" date="2021-01-10" type="development">
       <description>
-        <p>Overview of changes in gnome-calculator 40.alpha</p>
+        <p>Overview of changes in roseus-calculator 40.alpha</p>
         <ul>
           <li>Updated Translations</li>
           <li>Use libhandy for window and headerbar !69 (Cristopher Davis)</li>
@@ -755,7 +755,7 @@
     </release>
     <release version="3.38.0" date="2020-09-11" type="stable">
       <description>
-        <p>Overview of changes in gnome-calculator 3.38.0</p>
+        <p>Overview of changes in roseus-calculator 3.38.0</p>
         <ul>
           <li>Updated German translation (Mario Blättermann)</li>
           <li>Updated Catalan translation (Jordi Mas)</li>
@@ -768,7 +768,7 @@
     </release>
     <release version="3.37.92" date="2020-09-04" type="development">
       <description>
-        <p>Overview of changes in gnome-calculator 3.37.92</p>
+        <p>Overview of changes in roseus-calculator 3.37.92</p>
         <ul>
           <li>Updated Finnish translation (Jiri Grönroos)</li>
           <li>Updated Galician translation (Fran Diéguez)</li>
@@ -792,7 +792,7 @@
     </release>
     <release version="3.37.90" date="2020-08-06" type="development">
       <description>
-        <p>Overview of changes in gnome-calculator 3.37.90</p>
+        <p>Overview of changes in roseus-calculator 3.37.90</p>
         <ul>
           <li>Add tooltips for bits in programming mode !46 (Olliver Schinagl)</li>
           <li>Updated French translation (Guillaume Bernard)</li>
@@ -836,7 +836,7 @@
     </release>
     <release version="3.36.0" date="2020-03-07" type="stable">
       <description>
-        <p>Overview of changes in gnome-calculator 3.36.0</p>
+        <p>Overview of changes in roseus-calculator 3.36.0</p>
         <ul>
           <li>Updated Catalan translation (Jordi Mas)</li>
           <li>Fixed broken markup in XHosa UI translation (Andre Klapper)</li>
@@ -853,7 +853,7 @@
     </release>
     <release version="3.35.92" date="2020-02-29" type="development">
       <description>
-        <p>Overview of changes in gnome-calculator 3.35.92</p>
+        <p>Overview of changes in roseus-calculator 3.35.92</p>
         <ul>
           <li>Updated Spanish translation (Daniel Mustieles García)</li>
           <li>Updated Croatian translation (Goran Vidović)</li>
@@ -883,7 +883,7 @@
     </release>
     <release version="3.35.90" date="2020-02-01" type="development">
       <description>
-        <p>Overview of changes in gnome-calculator 3.35.90</p>
+        <p>Overview of changes in roseus-calculator 3.35.90</p>
         <ul>
           <li>Updated Greek translation (Efstathios Iosifidis)</li>
           <li>Updated Indonesian translation (Sucipto)</li>
@@ -909,7 +909,7 @@
     </release>
     <release version="3.35.3" date="2020-01-05" type="development">
       <description>
-        <p>Overview of changes in gnome-calculator 3.35.3</p>
+        <p>Overview of changes in roseus-calculator 3.35.3</p>
         <ul>
           <li>Updated Chinese (Taiwan) translation (Yi-Jyun Pan)</li>
           <li>Updated Spanish translation (Daniel Mustieles)</li>
@@ -921,7 +921,7 @@
     </release>
     <release version="3.35.2" date="2019-11-24" type="development">
       <description>
-        <p>Overview of changes in gnome-calculator 3.35.2</p>
+        <p>Overview of changes in roseus-calculator 3.35.2</p>
         <ul>
           <li>Updated Italian translation (Milo Casagrande)</li>
           <li>Updated Catalan translation (Jordi Mas)</li>
@@ -947,7 +947,7 @@
     </release>
     <release version="3.34.0" date="2019-09-09" type="stable">
       <description>
-        <p>Overview of changes in gnome-calculator 3.34.0</p>
+        <p>Overview of changes in roseus-calculator 3.34.0</p>
         <ul>
           <li>Updated Finnish translation (Jiri Grönroos)</li>
         </ul>
@@ -955,7 +955,7 @@
     </release>
     <release version="3.33.92" date="2019-09-02" type="development">
       <description>
-        <p>Overview of changes in gnome-calculator 3.33.92</p>
+        <p>Overview of changes in roseus-calculator 3.33.92</p>
         <ul>
           <li>Updated Czech translation (Marek Černocký)</li>
           <li>Updated Finnish translation (Jiri Grönroos)</li>
@@ -978,7 +978,7 @@
     </release>
     <release version="3.33.90" date="2019-08-06" type="development">
       <description>
-        <p>Overview of changes in gnome-calculator 3.33.90</p>
+        <p>Overview of changes in roseus-calculator 3.33.90</p>
         <ul>
           <li>Updated Dutch translation (Nathan Follens)</li>
           <li>Updated Croatian translation (Goran Vidović)</li>
@@ -997,7 +997,7 @@
     </release>
     <release version="3.33.3" date="2019-06-17" type="development">
       <description>
-        <p>Overview of changes in gnome-calculator 3.33.3</p>
+        <p>Overview of changes in roseus-calculator 3.33.3</p>
         <ul>
           <li>Updated Indonesian translation (Kukuh Syafaat)</li>
           <li>Updated Hungarian translation (Balázs Úr)</li>
@@ -1012,7 +1012,7 @@
     </release>
     <release version="3.33.2" date="2019-05-21" type="development">
       <description>
-        <p>Overview of changes in gnome-calculator 3.33.2</p>
+        <p>Overview of changes in roseus-calculator 3.33.2</p>
         <ul>
           <li>Separated calculator library !19 (Daniel Espinosa Ortiz)</li>
           <li>Ensure icon is available for shell (Ken VanDine)</li>
@@ -1040,7 +1040,7 @@
     </release>
     <release version="3.32.0" date="2019-03-11">
       <description>
-        <p>Overview of changes in gnome-calculator 3.32.0</p>
+        <p>Overview of changes in roseus-calculator 3.32.0</p>
         <ul>
 	  <li>Updated Esperanto translation (Kristjan Esperanto)</li>
 	  <li>Updated Korean translation (Changwoo Ryu)</li>
@@ -1051,7 +1051,7 @@
     </release>
     <release version="3.31.92" date="2019-03-05">
       <description>
-        <p>Overview of changes in gnome-calculator 3.31.92</p>
+        <p>Overview of changes in roseus-calculator 3.31.92</p>
         <ul>
 	  <li>Updated Turkish translation (Emin Tufan)</li>
 	  <li>Updated French translation (Guillaume Bernard)</li>
@@ -1071,7 +1071,7 @@
     </release>
     <release version="3.31.91" date="2019-02-18">
       <description>
-        <p>Overview of changes in gnome-calculator 3.31.91</p>
+        <p>Overview of changes in roseus-calculator 3.31.91</p>
         <ul>
           <li>Updated Danish translation (Alan Mortensen)</li>
           <li>Updated Kazakh translation (Baurzhan Muftakhidinov)</li>
@@ -1097,7 +1097,7 @@
     </release>
     <release version="3.31.90" date="2019-02-04">
       <description>
-        <p>Overview of changes in gnome-calculator 3.31.90</p>
+        <p>Overview of changes in roseus-calculator 3.31.90</p>
         <ul>
         <li>Updated Friulian translation (Fabio Tomat)</li>
         <li>Updated Greek translation (Tom Tryfonidis)</li>
@@ -1120,7 +1120,7 @@
     </release>
     <release version="3.30.1" date="2018-09-24">
       <description>
-        <p>Overview of changes in gnome-calculator 3.30.1:</p>
+        <p>Overview of changes in roseus-calculator 3.30.1:</p>
         <ul>
           <li>Fix opening multiple windows in GNOME Shell (Florian Müllner)</li>
           <li>Mark some strings translatable (Robert Roth)</li>

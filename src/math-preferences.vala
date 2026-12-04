@@ -7,7 +7,7 @@
  * version. See http://www.gnu.org/copyleft/gpl.html the full text of the
  * license.
  */
-[GtkTemplate (ui = "/org/gnome/calculator/math-preferences.ui")]
+[GtkTemplate (ui = "/org/roseus/calculator/math-preferences.ui")]
 public class MathPreferencesDialog : Adw.PreferencesDialog
 {
     public enum WordSize {
@@ -64,7 +64,7 @@ public class MathPreferencesDialog : Adw.PreferencesDialog
 
     construct
     {
-        settings = new Settings ("org.gnome.calculator");
+        settings = new Settings ("org.roseus.calculator");
 
         var model = new Adw.EnumListModel (typeof (AngleUnit));
         var expression = new Gtk.CClosureExpression (typeof (string),

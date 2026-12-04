@@ -51,7 +51,7 @@ public class SearchProvider : Object
         if (settings != null)
             return;
 
-        settings = new Settings ("org.gnome.calculator");
+        settings = new Settings ("org.roseus.calculator");
         settings.changed["show-thousands"].connect (() => {
             queued_equations.clear ();
             cached_equations.remove_all ();
@@ -231,7 +231,7 @@ public class SearchProvider : Object
             uint32 open_app_index = (equation_index + 1) % 2;
             metadata[open_app_index] = new HashTable<string, Variant> (str_hash, str_equal);
             metadata[open_app_index].insert ("id", OPEN_IN_CALCULATOR_ID + equation);
-            metadata[open_app_index].insert ("icon", "org.gnome.Calculator");
+            metadata[open_app_index].insert ("icon", "org.roseus.Calculator");
             metadata[open_app_index].insert ("name", _("Open in Calculator"));
         }
 
@@ -243,7 +243,7 @@ public class SearchProvider : Object
         try
         {
             Process.spawn_command_line_async (
-                "gnome-calculator --equation " + Shell.quote (terms_to_equation (terms)));
+                "roseus-calculator --equation " + Shell.quote (terms_to_equation (terms)));
         }
         catch (SpawnError e)
         {
@@ -299,7 +299,7 @@ public class SearchProviderApp : Application
 
     public SearchProviderApp ()
     {
-        Object (application_id: "org.gnome.Calculator.SearchProvider",
+        Object (application_id: "org.roseus.Calculator.SearchProvider",
                 flags: ApplicationFlags.IS_SERVICE,
                 inactivity_timeout: 10000);
 
@@ -347,7 +347,7 @@ public class SearchProviderApp : Application
         }
         else
         {
-            var settings = new Settings ("org.gnome.calculator");
+            var settings = new Settings ("org.roseus.calculator");
             angle_units = (AngleUnit) settings.get_enum ("angle-units");
         }
 
@@ -374,7 +374,7 @@ public class SearchProviderApp : Application
 
             // if unknown conversion, try force reloading conversion rates and retry conversion
             if (error == ErrorCode.UNKNOWN_CONVERSION) {
-                var settings = new Settings ("org.gnome.calculator");
+                var settings = new Settings ("org.roseus.calculator");
                 CurrencyManager.get_default ().refresh_interval = settings.get_int ("refresh-interval");
                 CurrencyManager.get_default ().refresh_sync ();
                 result = e.parse (out representation_base, out error, out error_token);

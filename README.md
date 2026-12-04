@@ -1,12 +1,39 @@
-# GNOME Calculator [![Build Status](https://gitlab.gnome.org/GNOME/gnome-calculator/badges/master/build.svg)](https://gitlab.gnome.org/GNOME/gnome-calculator/pipelines)
+# Roseus Calculator
 
-Calculator is an application that solves mathematical equations and is suitable as a default application in a Desktop environment.
+Roseus Calculator is an application that solves mathematical equations and is
+suitable as a default application in a Desktop environment. It is the default
+calculator for the Roseus Linux distribution.
 
-[![Download on Flathub](https://flathub.org/api/badge?svg&locale=en)](https://flathub.org/apps/details/org.gnome.Calculator)
+This project is derived from GNOME Calculator; the original copyright notices
+are preserved in the source files.
 
 ## Useful links
 
-- Homepage: <https://apps.gnome.org/Calculator>
-- Report issues: <https://gitlab.gnome.org/GNOME/gnome-calculator/issues/>
-- Donate: <https://www.gnome.org/donate/>
-- Translate: <https://l10n.gnome.org/module/gnome-calculator/>
+- Source and issues: <https://github.com/gnustella-lab/roseus-calculator>
+
+## Building the application (Vala + GTK4)
+
+Requires GTK 4, libadwaita, GtkSourceView 5, MPC, MPFR and GMP.
+
+```sh
+meson setup build
+ninja -C build
+meson test -C build
+```
+
+## Building the Rust engine
+
+The math engine is also available as a standalone Rust workspace under `rust/`:
+
+```sh
+cd rust
+cargo build --workspace
+cargo test --workspace
+```
+
+Requires `libgmp-dev`, `libmpfr-dev`, `libmpc-dev` and, for the GTK front end,
+the GTK4 / libadwaita / GtkSourceView development packages.
+
+## License
+
+GPL-3.0-or-later. See `COPYING`.

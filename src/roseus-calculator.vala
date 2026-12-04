@@ -38,7 +38,7 @@ public class Calculator : Adw.Application
     {
         Object (flags : ApplicationFlags.NON_UNIQUE, application_id : APP_ID);
 
-        set_resource_base_path ("/org/gnome/calculator");
+        set_resource_base_path ("/org/roseus/calculator");
         add_main_option_entries (option_entries);
     }
 
@@ -113,7 +113,7 @@ public class Calculator : Adw.Application
 
         GtkSource.init ();
 
-        settings = new Settings ("org.gnome.calculator");
+        settings = new Settings ("org.roseus.calculator");
         settings.delay ();
         last_opened_window = create_new_window (settings);
         CurrencyManager.get_default ().refresh_interval = settings.get_int ("refresh-interval");
@@ -212,7 +212,7 @@ public class Calculator : Adw.Application
             if (decimal == null)
                 decimal = "";
 
-            settings = new Settings ("org.gnome.calculator");
+            settings = new Settings ("org.roseus.calculator");
             var angle_units = (AngleUnit) settings.get_enum ("angle-units");
             var e = new Equation (solve_equation.replace (tsep_string, "").replace (decimal, "."));
             e.base = 10;
@@ -266,14 +266,14 @@ public class Calculator : Adw.Application
             launch_help.end (res);
         });
 #else
-        Gtk.show_uri (get_active_window (), "help:gnome-calculator", Gdk.CURRENT_TIME);
+        Gtk.show_uri (get_active_window (), "help:roseus-calculator", Gdk.CURRENT_TIME);
 #endif
     }
 
 #if GTK_5_0_or_above
     async void launch_help ()
     {
-        var help = new Gtk.UriLauncher ("help:gnome-calculator");
+        var help = new Gtk.UriLauncher ("help:roseus-calculator");
         try
         {
             yield help.launch (get_active_window (), null);
@@ -308,7 +308,7 @@ public class Calculator : Adw.Application
             developer_name = _("The GNOME Project"),
             version =  VERSION,
             website = "https://apps.gnome.org/Calculator",
-            issue_url = "https://gitlab.gnome.org/GNOME/gnome-calculator/-/issues/",
+            issue_url = "https://gitlab.gnome.org/GNOME/roseus-calculator/-/issues/",
             /* Application Copyrights for the calculator authors */
             copyright = _("\xc2\xa9 1986–%d The Calculator authors").printf (int.parse (VERSION) / 2 + 2001),
             /* We link to MPFR and MPC which are  LGPLv3+, so Calculator cannot be conveyed as GPLv2+ */

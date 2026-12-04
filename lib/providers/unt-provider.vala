@@ -1,6 +1,6 @@
 public class UnCurrencyProvider : AbstractCurrencyProvider {
     public override string rate_filepath { owned get {
-        return Path.build_filename (Environment.get_user_cache_dir (), "gnome-calculator", "un-daily.xls"); } }
+        return Path.build_filename (Environment.get_user_cache_dir (), "roseus-calculator", "un-daily.xls"); } }
 
     public override string rate_source_url { owned get {
         return "https://exchange-api.gnome.org/unt/un-daily.xls"; } }

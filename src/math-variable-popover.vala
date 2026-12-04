@@ -34,7 +34,7 @@ public class MathVariable : Object
     }
 }
 
-[GtkTemplate (ui = "/org/gnome/calculator/math-variable-popover.ui")]
+[GtkTemplate (ui = "/org/roseus/calculator/math-variable-popover.ui")]
 public class MathVariablePopover : MathPopover<MathVariable>
 {
     [GtkChild]

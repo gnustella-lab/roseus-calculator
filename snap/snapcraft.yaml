@@ -1,8 +1,8 @@
-name: gnome-calculator
+name: roseus-calculator
 version: git
-summary: GNOME Calculator
+summary: Roseus Calculator
 description: |
-  GNOME Calculator is an application that solves mathematical equations.
+  Roseus Calculator is an application that solves mathematical equations.
   Though it at first appears to be a simple calculator with only basic
   arithmetic operations, you can switch into Advanced, Financial, or
   Programming mode to find a surprising set of capabilities.
@@ -26,40 +26,40 @@ base: core18
 
 slots:
   # for GtkApplication registration
-  gnome-calculator:
+  roseus-calculator:
     interface: dbus
     bus: session
-    name: org.gnome.Calculator
+    name: org.roseus.Calculator
 
 apps:
-  gnome-calculator:
-    command: usr/bin/gnome-calculator
+  roseus-calculator:
+    command: usr/bin/roseus-calculator
     extensions: [gnome-3-34]
     plugs:
       - gsettings
       - network
-    desktop: usr/share/applications/org.gnome.Calculator.desktop
-    common-id: org.gnome.Calculator.desktop
+    desktop: usr/share/applications/org.roseus.Calculator.desktop
+    common-id: org.roseus.Calculator.desktop
     environment:
-      LD_LIBRARY_PATH: $LD_LIBRARY_PATH:$SNAP/lib/gnome-calculator
+      LD_LIBRARY_PATH: $LD_LIBRARY_PATH:$SNAP/lib/roseus-calculator
 
 parts:
-  gnome-calculator:
+  roseus-calculator:
     source: .
     plugin: meson
     meson-parameters:
-      - --prefix=/snap/gnome-calculator/current/usr
+      - --prefix=/snap/roseus-calculator/current/usr
       - -Dvala_args="--vapidir=$SNAPCRAFT_STAGE/usr/share/vala/vapi"
       - -Ddisable-introspection=true
     organize:
-      snap/gnome-calculator/current/usr: usr
+      snap/roseus-calculator/current/usr: usr
     override-build: |
       sed -i.bak -e "s|subdir('doc')||g" meson.build
-      sed -i.bak -e 's|Icon=org.gnome.Calculator$|Icon=${SNAP}/meta/gui/org.gnome.Calculator.svg|g' data/org.gnome.Calculator.desktop.in
-      sed -i.bak -e 's|media: gnome_calculator_help_media|media: gnome_calculator_help_media, symlink_media: false|g' help/meson.build
+      sed -i.bak -e 's|Icon=org.roseus.Calculator$|Icon=${SNAP}/meta/gui/org.roseus.Calculator.svg|g' data/org.roseus.Calculator.desktop.in
+      sed -i.bak -e 's|media: roseus_calculator_help_media|media: roseus_calculator_help_media, symlink_media: false|g' help/meson.build
       snapcraftctl build
       mkdir -p $SNAPCRAFT_PART_INSTALL/meta/gui/
-      cp ../src/data/icons/hicolor/scalable/apps/org.gnome.Calculator.svg $SNAPCRAFT_PART_INSTALL/meta/gui/
+      cp ../src/data/icons/hicolor/scalable/apps/org.roseus.Calculator.svg $SNAPCRAFT_PART_INSTALL/meta/gui/
     build-packages:
       - desktop-file-utils
       - gettext
@@ -74,7 +74,7 @@ parts:
     stage-packages:
       - libfribidi0
     prime:
-      - -usr/lib/gnome-calculator/libcalculator.a
+      - -usr/lib/roseus-calculator/libcalculator.a
       - -usr/share/appdata
       - -usr/share/vala
       - -usr/lib/*/pkgconfig
@@ -85,7 +85,7 @@ parts:
   # Find files provided by the base and platform snap and ensure they aren't
   # duplicated in this snap
   cleanup:
-    after: [gnome-calculator]
+    after: [roseus-calculator]
     plugin: nil
     build-snaps: [core18, gtk-common-themes, gnome-3-34-1804]
     override-prime: |

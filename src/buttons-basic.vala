@@ -8,7 +8,7 @@
  * license.
  */
 
-[GtkTemplate (ui = "/org/gnome/calculator/buttons-basic.ui")]
+[GtkTemplate (ui = "/org/roseus/calculator/buttons-basic.ui")]
 public class BasicButtonPanel : Adw.Bin
 {
     [GtkChild]

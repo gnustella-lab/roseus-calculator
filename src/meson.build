@@ -1,11 +1,11 @@
-# gnome-calculator executable
-gnome_calculator_vala_sources = [
+# roseus-calculator executable
+roseus_calculator_vala_sources = [
   'buttons-advanced.vala',
   'buttons-basic.vala',
   'buttons-conversion.vala',
   'buttons-financial.vala',
   'buttons-programming.vala',
-  'gnome-calculator.vala',
+  'roseus-calculator.vala',
   'math-buttons.vala',
   'math-converter.vala',
   'math-display.vala',
@@ -38,15 +38,15 @@ blueprints = custom_target('blueprints',
   command: [find_program('blueprint-compiler'), 'batch-compile', '@OUTPUT@', '@CURRENT_SOURCE_DIR@/ui', '@INPUT@'],
 )
 
-gnome_calculator_resource_files = files('ui/gnome-calculator.gresource.xml')
-gnome_calculator_resources = gnome.compile_resources('org.gnome.Calculator', gnome_calculator_resource_files, dependencies: blueprints, source_dir: ['ui'])
+roseus_calculator_resource_files = files('ui/roseus-calculator.gresource.xml')
+roseus_calculator_resources = gnome.compile_resources('org.roseus.Calculator', roseus_calculator_resource_files, dependencies: blueprints, source_dir: ['ui'])
 
-gnome_calculator_sources = [
-  gnome_calculator_vala_sources,
-  gnome_calculator_resources,
+roseus_calculator_sources = [
+  roseus_calculator_vala_sources,
+  roseus_calculator_resources,
 ]
 
-gnome_calculator_deps = [
+roseus_calculator_deps = [
   glib,
   gobject,
   gtk,
@@ -57,27 +57,27 @@ gnome_calculator_deps = [
   posix
 ]
 
-gnome_calculator_vala_flags = [
+roseus_calculator_vala_flags = [
   '--vapidir=' + meson.current_source_dir(),
   '--pkg', 'config',
-  '--gresources', gnome_calculator_resource_files,
+  '--gresources', roseus_calculator_resource_files,
   '--vapidir=' + gcalc_vapi_dir
 ]
 
-gnome_calculator_c_flags = [
+roseus_calculator_c_flags = [
   '-include', 'config.h',
 ]
 
-gnome_calculator_includes = [
+roseus_calculator_includes = [
   config_h_dir,
   include_directories('../lib'),
 ]
 
-executable('gnome-calculator', gnome_calculator_sources,
-  dependencies: gnome_calculator_deps,
-  include_directories: gnome_calculator_includes,
-  vala_args: gnome_calculator_vala_flags,
-  c_args: gnome_calculator_c_flags,
+executable('roseus-calculator', roseus_calculator_sources,
+  dependencies: roseus_calculator_deps,
+  include_directories: roseus_calculator_includes,
+  vala_args: roseus_calculator_vala_flags,
+  c_args: roseus_calculator_c_flags,
   link_with: [libcalculator, lib_mpfrg],
   install: true,
 )

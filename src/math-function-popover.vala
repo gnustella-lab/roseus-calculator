@@ -8,7 +8,7 @@
  * license.
  */
 
-[GtkTemplate (ui = "/org/gnome/calculator/math-function-popover.ui")]
+[GtkTemplate (ui = "/org/roseus/calculator/math-function-popover.ui")]
 public class MathFunctionPopover : MathPopover<MathFunction>
 {
     // Used to pretty print function arguments, e.g. f(x, y, z)

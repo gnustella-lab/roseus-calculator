@@ -3,7 +3,7 @@ if not get_option ('disable-ui')
 if get_option('app')
 
 # Common
-gnome_calculator_tests_deps = [
+roseus_calculator_tests_deps = [
   gtk,
   gtksourceview,
   gio,
@@ -16,7 +16,7 @@ gnome_calculator_tests_deps = [
   inc_rooth_dep
 ]
 
-gnome_calculator_tests_includes = [
+roseus_calculator_tests_includes = [
   include_directories('../lib'),
 ]
 
@@ -26,9 +26,9 @@ test_equation_sources = [
   'test-equation.vala',
 ]
 test_equation = executable('test-equation', test_equation_sources,
-  dependencies: gnome_calculator_tests_deps,
+  dependencies: roseus_calculator_tests_deps,
   link_with: [libcalculator, lib_mpfrg],
-  include_directories: gnome_calculator_tests_includes,
+  include_directories: roseus_calculator_tests_includes,
 )
 test('Equation test', test_equation)
 
@@ -37,9 +37,9 @@ test_currency_sources = [
 ]
 
 test_currency = executable('test-currency-providers', test_currency_sources,
-  dependencies: gnome_calculator_tests_deps,
+  dependencies: roseus_calculator_tests_deps,
   link_with: [libcalculator, lib_mpfrg],
-  include_directories: gnome_calculator_tests_includes,
+  include_directories: roseus_calculator_tests_includes,
 )
 tests_root_env = environment({'TESTS_ROOT': meson.current_source_dir()})
 test('Currency test', test_currency, env: tests_root_env)
@@ -49,9 +49,9 @@ test_number_sources = [
   'test-number.vala',
 ]
 test_number = executable('test-number', test_number_sources,
-  dependencies: gnome_calculator_tests_deps,
+  dependencies: roseus_calculator_tests_deps,
   link_with: [libcalculator, lib_mpfrg],
-  include_directories: gnome_calculator_tests_includes,
+  include_directories: roseus_calculator_tests_includes,
 )
 test('Number test', test_number)
 
@@ -59,9 +59,9 @@ test_serializer_sources = [
   'test-serializer.vala',
 ]
 test_serializer = executable('test-serializer', test_serializer_sources,
-  dependencies: gnome_calculator_tests_deps,
+  dependencies: roseus_calculator_tests_deps,
   link_with: [libcalculator, lib_mpfrg],
-  include_directories: gnome_calculator_tests_includes,
+  include_directories: roseus_calculator_tests_includes,
 )
 test('Serializer test', test_serializer)
 

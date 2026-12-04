@@ -6,5 +6,5 @@ option('libpath', type: 'string', value : '', description : 'Used to add search 
 option('development', type: 'boolean', value: false, description: 'If this is a development build')
 option('gcalc', type: 'boolean', value: true, description: 'Build GCalc library')
 option('gci', type: 'boolean', value: true, description: 'Build GCalc UI library')
-option('app', type: 'boolean', value: true, description: 'Build GNOME Calculator Application')
+option('app', type: 'boolean', value: true, description: 'Build Roseus Calculator Application')
 option('doc', type: 'boolean', value: true, description: 'Build GCalc and/or GCi documentation')

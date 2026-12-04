@@ -8,7 +8,7 @@
  * license.
  */
 
-[GtkTemplate (ui = "/org/gnome/calculator/buttons-financial.ui")]
+[GtkTemplate (ui = "/org/roseus/calculator/buttons-financial.ui")]
 public class FinancialButtonPanel : Adw.BreakpointBin
 {
     private struct FincDialog

@@ -20,7 +20,7 @@ using GCalc;
 using GCi;
 
 class Tests {
-  [GtkTemplate (ui = "/org/gnome/Calculator/gci-test-entry-controller.ui")]
+  [GtkTemplate (ui = "/org/roseus/Calculator/gci-test-entry-controller.ui")]
   class Window : Gtk.ApplicationWindow {
     [GtkChild]
     unowned Gtk.Entry entry;

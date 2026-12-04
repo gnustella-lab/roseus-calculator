@@ -8,7 +8,7 @@
  * license.
  */
 
-[GtkTemplate (ui = "/org/gnome/calculator/math-display.ui")]
+[GtkTemplate (ui = "/org/roseus/calculator/math-display.ui")]
 public class MathDisplay : Gtk.Box
 {
     /* Equation being displayed */
@@ -143,7 +143,7 @@ public class MathDisplay : Gtk.Box
 
         equation.set_enable_autocompletion.connect (enable => set_enable_autocompletion (enable));
 
-        var settings = new Settings ("org.gnome.calculator");
+        var settings = new Settings ("org.roseus.calculator");
         settings.bind ("enabled-completions", this, "enabled_completions", SettingsBindFlags.GET);
     }
 

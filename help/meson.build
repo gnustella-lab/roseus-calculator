@@ -1,4 +1,4 @@
-gnome_calculator_help_pages = [
+roseus_calculator_help_pages = [
   'absolute.page',
   'base.page',
   'boolean.page',
@@ -32,11 +32,11 @@ gnome_calculator_help_pages = [
   'variables.page',
 ]
 
-gnome_calculator_help_media = [
-  'figures/org.gnome.Calculator.svg',
+roseus_calculator_help_media = [
+  'figures/org.roseus.Calculator.svg',
 ]
 
 gnome.yelp(meson.project_name(),
-  sources: gnome_calculator_help_pages,
-  media: gnome_calculator_help_media
+  sources: roseus_calculator_help_pages,
+  media: roseus_calculator_help_media
 )

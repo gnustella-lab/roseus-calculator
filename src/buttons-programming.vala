@@ -8,7 +8,7 @@
  * license.
  */
 
-[GtkTemplate (ui = "/org/gnome/calculator/buttons-programming.ui")]
+[GtkTemplate (ui = "/org/roseus/calculator/buttons-programming.ui")]
 public class ProgrammingButtonPanel : Adw.BreakpointBin
 {
     private MathButtons buttons;

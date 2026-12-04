@@ -7,7 +7,7 @@ install_data(
 
 symbolic_iconsdir = join_paths('icons', 'hicolor', 'symbolic', 'apps')
 install_data(
-  join_paths(symbolic_iconsdir, 'org.gnome.Calculator-symbolic.svg'),
+  join_paths(symbolic_iconsdir, 'org.roseus.Calculator-symbolic.svg'),
   install_dir: join_paths(get_option('datadir'), symbolic_iconsdir),
   rename: '@0@-symbolic.svg'.format(app_id)
 )
@@ -16,7 +16,7 @@ install_data(
 desktop_file_in_config = configuration_data()
 desktop_file_in_config.set('app_id', app_id)
 desktop_file_in = configure_file(
-          input: 'org.gnome.Calculator.desktop.in',
+          input: 'org.roseus.Calculator.desktop.in',
          output: '@0@.desktop.in'.format(app_id),
   configuration: desktop_file_in_config,
 )
@@ -34,7 +34,7 @@ desktop_file = i18n.merge_file(
 appconf = configuration_data()
 appconf.set('app_id', app_id)
 metainfo_file_in = configure_file(
-          input: 'org.gnome.Calculator.metainfo.xml.in',
+          input: 'org.roseus.Calculator.metainfo.xml.in',
          output: '@0@.metainfo.xml.in'.format(app_id),
   configuration: appconf,
 )
@@ -58,12 +58,12 @@ if (appstreamcli.found())
 endif
 
 # Gschema
-install_data('org.gnome.calculator.gschema.xml',
+install_data('org.roseus.calculator.gschema.xml',
   install_dir: join_paths(get_option('datadir'), 'glib-2.0/schemas'),
 )
 
 # Manpage
 install_man(
-  'gnome-calculator.1',
+  'roseus-calculator.1',
   'gcalccmd.1'
 )

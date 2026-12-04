@@ -9,7 +9,7 @@
  * license.
  */
 
-[GtkTemplate (ui = "/org/gnome/calculator/math-window.ui")]
+[GtkTemplate (ui = "/org/roseus/calculator/math-window.ui")]
 public class MathWindow : Adw.ApplicationWindow
 {
     public MathEquation equation { get; construct set; }
@@ -79,7 +79,7 @@ public class MathWindow : Adw.ApplicationWindow
             return;
 
         add_action_entries (window_entries, this);
-        var settings = new Settings ("org.gnome.calculator");
+        var settings = new Settings ("org.roseus.calculator");
         add_action (settings.create_action ("number-format"));
         var undo_action = (SimpleAction) lookup_action ("undo");
         var redo_action = (SimpleAction) lookup_action ("redo");
@@ -373,7 +373,7 @@ public class MathWindow : Adw.ApplicationWindow
     /* Walk HistoryView entries and serialise to GSettings a(ss). */
     private void save_history_tape ()
     {
-        var settings = new Settings ("org.gnome.calculator");
+        var settings = new Settings ("org.roseus.calculator");
         var builder = new VariantBuilder (new VariantType ("a(ss)"));
 
         int i = 0;
@@ -392,7 +392,7 @@ public class MathWindow : Adw.ApplicationWindow
 
     private void clear_history_tape ()
     {
-        var settings = new Settings ("org.gnome.calculator");
+        var settings = new Settings ("org.roseus.calculator");
         var builder = new VariantBuilder (new VariantType ("a(ss)"));
 
         settings.set_value ("history-tape", builder.end ());
@@ -403,7 +403,7 @@ public class MathWindow : Adw.ApplicationWindow
      * the history view via HistoryEntry.from_saved_strings(). */
     private void restore_history_tape ()
     {
-        var settings = new Settings ("org.gnome.calculator");
+        var settings = new Settings ("org.roseus.calculator");
         var tape = settings.get_value ("history-tape");
 
         if (tape.n_children () == 0)

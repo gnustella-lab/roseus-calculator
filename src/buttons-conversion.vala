@@ -8,7 +8,7 @@
  * license.
  */
 
-[GtkTemplate (ui = "/org/gnome/calculator/buttons-conversion.ui")]
+[GtkTemplate (ui = "/org/roseus/calculator/buttons-conversion.ui")]
 public class ConversionButtonPanel : Adw.Bin
 {
     private MathConverter converter;

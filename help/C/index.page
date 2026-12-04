@@ -14,7 +14,7 @@
 		<include href="legal.xml" xmlns="http://www.w3.org/2001/XInclude" />
 	</info>
 
-	<title><media type="image" src="figures/org.gnome.Calculator.svg" width="48px" height="48px" its:translate="no" /> Calculator Help</title>
+	<title><media type="image" src="figures/org.roseus.Calculator.svg" width="48px" height="48px" its:translate="no" /> Calculator Help</title>
 
     <section id="ui" style="2column">
         <title>User Interface</title>

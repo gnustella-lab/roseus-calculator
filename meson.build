@@ -1,4 +1,4 @@
-project('gnome-calculator', ['c', 'vala'],
+project('roseus-calculator', ['c', 'vala'],
   version: '51.1',
   meson_version: '>= 0.57.0',
   license: 'GPLv3+',
@@ -11,12 +11,12 @@ gnome = import('gnome')
 i18n = import('i18n')
 
 if get_option('development')
-  app_id = 'org.gnome.Calculator.Devel'
+  app_id = 'org.roseus.Calculator.Devel'
   name_prefix = '(Nightly) '
   vcs_tag = run_command('git', 'rev-parse', '--short', 'HEAD').stdout().strip()
   version_suffix = '-@0@'.format (vcs_tag)
 else
-  app_id = 'org.gnome.Calculator'
+  app_id = 'org.roseus.Calculator'
   name_prefix = ''
   version_suffix = ''
 endif

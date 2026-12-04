@@ -29,7 +29,7 @@ search_provider_includes = [
 ]
 
 # The executable
-executable('gnome-calculator-search-provider', search_provider_sources,
+executable('roseus-calculator-search-provider', search_provider_sources,
   dependencies: search_provider_deps,
   link_with: [libcalculator, lib_mpfrg],
   install_dir: get_option('libexecdir'),
@@ -43,7 +43,7 @@ executable('gnome-calculator-search-provider', search_provider_sources,
 )
 
 # The search-provider file for GNOME shell
-install_data('org.gnome.Calculator-search-provider.ini',
+install_data('org.roseus.Calculator-search-provider.ini',
   install_dir: join_paths(get_option('datadir'), 'gnome-shell', 'search-providers'),
 )
 
@@ -52,8 +52,8 @@ dbusconf = configuration_data()
 dbusconf.set('libexecdir', libexec_dir)
 
 configuration_file = configure_file(
-  input: 'org.gnome.Calculator.SearchProvider.service.in',
-  output: 'org.gnome.Calculator.SearchProvider.service',
+  input: 'org.roseus.Calculator.SearchProvider.service.in',
+  output: 'org.roseus.Calculator.SearchProvider.service',
   configuration: dbusconf,
 )
 

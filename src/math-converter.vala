@@ -15,7 +15,7 @@ public enum CurrencyDisplay
     BOTH
 }
 
-[GtkTemplate (ui = "/org/gnome/calculator/math-converter.ui")]
+[GtkTemplate (ui = "/org/roseus/calculator/math-converter.ui")]
 public class MathConverter : Gtk.Box
 {
     public MathEquation equation { get; construct set; }
@@ -147,7 +147,7 @@ public class MathConverter : Gtk.Box
         to_currency_factory.bind.connect ((item) => { bind_currency (item, to_combo); });
         to_currency_factory.unbind.connect ((item) => { unbind_currency (item, to_combo); });
 
-        var settings = new Settings ("org.gnome.calculator");
+        var settings = new Settings ("org.roseus.calculator");
         settings.bind ("currency-display", this, "currency_display", SettingsBindFlags.GET);
     }
 

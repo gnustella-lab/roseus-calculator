@@ -90,7 +90,7 @@ public class FunctionManager : Object
     public FunctionManager ()
     {
         functions = new HashTable <string, MathFunction> (str_hash, str_equal);
-        file_name = Path.build_filename (Environment.get_user_data_dir (), "gnome-calculator", "custom-functions");
+        file_name = Path.build_filename (Environment.get_user_data_dir (), "roseus-calculator", "custom-functions");
         serializer = new Serializer (DisplayFormat.SCIENTIFIC, 10, 50);
         serializer.set_radix ('.');
         reload_functions ();

@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <schemalist>
-  <enum id="org.gnome.calculator.NumberFormat">
+  <enum id="org.roseus.calculator.NumberFormat">
     <value value="0" nick="automatic"/>
     <value value="1" nick="fixed"/>
     <value value="2" nick="scientific"/>
     <value value="3" nick="engineering"/>
   </enum>
-  <enum id="org.gnome.calculator.ButtonMode">
+  <enum id="org.roseus.calculator.ButtonMode">
     <value value="0" nick="basic"/>
     <value value="1" nick="advanced"/>
     <value value="2" nick="financial"/>
@@ -14,18 +14,18 @@
     <value value="4" nick="keyboard"/>
     <value value="5" nick="conversion"/>
   </enum>
-  <enum id="org.gnome.calculator.AngleUnit">
+  <enum id="org.roseus.calculator.AngleUnit">
     <value value="0" nick="radians"/>
     <value value="1" nick="degrees"/>
     <value value="2" nick="gradians"/>
   </enum>
-  <enum id="org.gnome.calculator.CurrencyDisplay">
+  <enum id="org.roseus.calculator.CurrencyDisplay">
     <value value="0" nick="code"/>
     <value value="1" nick="name"/>
     <value value="2" nick="both"/>
   </enum>
 
-  <schema path="/org/gnome/calculator/" id="org.gnome.calculator" gettext-domain="gnome-calculator">
+  <schema path="/org/roseus/calculator/" id="org.roseus.calculator" gettext-domain="roseus-calculator">
 
     <key name="history-tape" type="a(ss)">
       <default>[]</default>
@@ -63,12 +63,12 @@
       <summary>Show trailing zeroes</summary>
       <description>Indicates whether any trailing zeroes after the  numeric point should be shown in the display value.</description>
     </key>
-    <key name="number-format" enum="org.gnome.calculator.NumberFormat">
+    <key name="number-format" enum="org.roseus.calculator.NumberFormat">
       <default>'automatic'</default>
       <summary>Number format</summary>
       <description>The format to display numbers in</description>
     </key>
-    <key name="angle-units" enum="org.gnome.calculator.AngleUnit">
+    <key name="angle-units" enum="org.roseus.calculator.AngleUnit">
       <default>'degrees'</default>
       <summary>Angle units</summary>
       <description>The angle units to use</description>
@@ -78,7 +78,7 @@
       <summary>Currency update interval</summary>
       <description>How often the currency exchange rates should be updated. A value of 0 means the currency exchange rates won't be fetched from the network at all.</description>
     </key>
-    <key name="currency-display" enum="org.gnome.calculator.CurrencyDisplay">
+    <key name="currency-display" enum="org.roseus.calculator.CurrencyDisplay">
       <default>'name'</default>
       <summary>Currency display</summary>
       <description>Indicates whether to show currency code, currency name or both of them in the converter.</description>
@@ -93,7 +93,7 @@
       <summary>Favorite currencies</summary>
       <description>The favorite currencies to be shown at the top of the currency list.</description>
     </key>
-    <key name="button-mode" enum="org.gnome.calculator.ButtonMode">
+    <key name="button-mode" enum="org.roseus.calculator.ButtonMode">
       <default>'basic'</default>
       <summary>Button mode</summary>
       <description>The button mode</description>

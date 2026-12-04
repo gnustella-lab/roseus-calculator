@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gresources>
-  <gresource prefix="/org/gnome/calculator">
+  <gresource prefix="/org/roseus/calculator">
     <file preprocess="xml-stripblanks">buttons-advanced.ui</file>
     <file preprocess="xml-stripblanks">buttons-basic.ui</file>
     <file preprocess="xml-stripblanks">buttons-conversion.ui</file>

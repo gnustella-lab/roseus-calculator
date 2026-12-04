@@ -8,7 +8,7 @@
  * license.
 */
 
-[GtkTemplate (ui = "/org/gnome/calculator/history-view.ui")]
+[GtkTemplate (ui = "/org/roseus/calculator/history-view.ui")]
 public class HistoryView : Adw.Bin
 {
     string? last_equation = null;
@@ -90,7 +90,7 @@ public class HistoryView : Adw.Bin
     }
 }
 
-[GtkTemplate (ui = "/org/gnome/calculator/history-entry.ui")]
+[GtkTemplate (ui = "/org/roseus/calculator/history-entry.ui")]
 public class HistoryEntry : Gtk.ListBoxRow
 {
     [GtkChild]

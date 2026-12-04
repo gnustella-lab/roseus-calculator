@@ -65,7 +65,7 @@ public static int main (string[] args)
 
     result_serializer = new Serializer (DisplayFormat.AUTOMATIC, 10, 9);
 
-    var settings = new Settings ("org.gnome.calculator");
+    var settings = new Settings ("org.roseus.calculator");
     CurrencyManager.get_default (false).refresh_interval = settings.get_int ("refresh-interval");
     CurrencyManager.get_default (false).refresh_sync ();
 

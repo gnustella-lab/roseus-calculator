@@ -1,6 +1,6 @@
 public class ImfCurrencyProvider : AbstractCurrencyProvider {
     public override string rate_filepath { owned get {
-        return Path.build_filename (Environment.get_user_cache_dir (), "gnome-calculator", "rms_five.xls"); } }
+        return Path.build_filename (Environment.get_user_cache_dir (), "roseus-calculator", "rms_five.xls"); } }
 
     public override string rate_source_url { owned get {
         return "https://exchange-api.gnome.org/imf/rms_five.xls"; } }
