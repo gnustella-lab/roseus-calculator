@@ -9,6 +9,7 @@ mod converter;
 mod display;
 mod history;
 mod panels;
+mod preferences;
 mod window;
 
 use adw::prelude::*;
@@ -25,6 +26,7 @@ fn main() -> glib::ExitCode {
 
     app.connect_startup(|app| {
         sourceview::init();
+        roseus_calculator::i18n::init();
         gtk::Window::set_default_icon_name(APP_ID);
 
         let provider = gtk::CssProvider::new();
@@ -47,6 +49,8 @@ fn main() -> glib::ExitCode {
         app.set_accels_for_action("win.mode::programming", &["<Control>4"]);
         app.set_accels_for_action("win.mode::keyboard", &["<Control>5"]);
         app.set_accels_for_action("win.mode::conversion", &["<Control>6"]);
+        app.set_accels_for_action("app.help", &["F1"]);
+        app.set_accels_for_action("app.about", &["<Shift>F1"]);
     });
 
     app.connect_activate(|app| {
@@ -61,26 +65,33 @@ fn main() -> glib::ExitCode {
 
 /// Primary menu: the mode switcher plus window and application actions.
 fn install_menu(math_window: &window::MathWindow) {
+    use roseus_calculator::i18n::translate;
+
     let menu = gio::Menu::new();
 
     let modes = gio::Menu::new();
     for mode in panels::ButtonMode::ALL {
-        let item = gio::MenuItem::new(Some(mode.label()), None);
+        let item = gio::MenuItem::new(Some(mode.label().as_str()), None);
         item.set_action_and_target_value(Some("win.mode"), Some(&mode.id().to_variant()));
         modes.append_item(&item);
     }
-    menu.append_submenu(Some("Mode"), &modes);
+    menu.append_submenu(Some(&translate("Mode")), &modes);
 
     let edit = gio::Menu::new();
-    edit.append(Some("Copy"), Some("win.copy"));
-    edit.append(Some("Paste"), Some("win.paste"));
-    edit.append(Some("Clear"), Some("win.clear"));
-    menu.append_submenu(Some("Edit"), &edit);
+    edit.append(Some(&translate("Copy")), Some("win.copy"));
+    edit.append(Some(&translate("Paste")), Some("win.paste"));
+    edit.append(Some(&translate("Clear")), Some("win.clear"));
+    menu.append_submenu(Some(&translate("Edit")), &edit);
 
     let window_menu = gio::Menu::new();
-    window_menu.append(Some("New Window"), Some("app.new-window"));
-    window_menu.append(Some("Quit"), Some("app.quit"));
-    menu.append_submenu(Some("Window"), &window_menu);
+    window_menu.append(Some(&translate("New Window")), Some("app.new-window"));
+    window_menu.append(Some(&translate("Quit")), Some("app.quit"));
+    menu.append_submenu(Some(&translate("Window")), &window_menu);
+
+    let help = gio::Menu::new();
+    help.append(Some(&translate("Help")), Some("app.help"));
+    help.append(Some(&translate("About Roseus Calculator")), Some("app.about"));
+    menu.append_submenu(Some(&translate("Help")), &help);
 
     let menu_button = gtk::MenuButton::new();
     menu_button.set_icon_name("open-menu-symbolic");

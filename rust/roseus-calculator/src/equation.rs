@@ -437,11 +437,12 @@ impl MathEquation {
     }
 
     pub fn make_base_label(&self, base: u32) -> String {
+        use crate::i18n::translate;
         match base {
-            2 => "Bin".to_string(),
-            8 => "Oct".to_string(),
-            16 => "Hex".to_string(),
-            _ => "Dec".to_string(),
+            2 => translate("Bin"),
+            8 => translate("Oct"),
+            16 => translate("Hex"),
+            _ => translate("Dec"),
         }
     }
 
@@ -471,13 +472,14 @@ impl MathEquation {
 }
 
 fn describe_error(error: &CalcError) -> String {
+    use crate::i18n::translate;
     match error {
-        CalcError::UnknownVariable(name) => format!("Unknown variable “{name}”"),
-        CalcError::UnknownFunction(name) => format!("Unknown function “{name}”"),
-        CalcError::UnknownConversion => "Unknown conversion".to_string(),
-        CalcError::UnknownUnit => "Unknown unit".to_string(),
-        CalcError::UnknownRate => "Unknown exchange rate".to_string(),
-        CalcError::Invalid => "Malformed expression".to_string(),
+        CalcError::UnknownVariable(name) => format!("{} “{name}”", translate("Unknown variable")),
+        CalcError::UnknownFunction(name) => format!("{} “{name}”", translate("Unknown function")),
+        CalcError::UnknownConversion => translate("Unknown conversion"),
+        CalcError::UnknownUnit => translate("Unknown unit"),
+        CalcError::UnknownRate => translate("Unknown exchange rate"),
+        CalcError::Invalid => translate("Malformed expression"),
         other => other.to_string(),
     }
 }

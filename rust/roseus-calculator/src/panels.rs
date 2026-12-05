@@ -28,14 +28,15 @@ impl ButtonMode {
         ButtonMode::Conversion,
     ];
 
-    pub fn label(self) -> &'static str {
+    pub fn label(self) -> String {
+        use roseus_calculator::i18n::translate;
         match self {
-            ButtonMode::Basic => "Basic",
-            ButtonMode::Advanced => "Advanced",
-            ButtonMode::Financial => "Financial",
-            ButtonMode::Programming => "Programming",
-            ButtonMode::Keyboard => "Keyboard",
-            ButtonMode::Conversion => "Conversion",
+            ButtonMode::Basic => translate("Basic"),
+            ButtonMode::Advanced => translate("Advanced"),
+            ButtonMode::Financial => translate("Financial"),
+            ButtonMode::Programming => translate("Programming"),
+            ButtonMode::Keyboard => translate("Keyboard"),
+            ButtonMode::Conversion => translate("Conversion"),
         }
     }
 
@@ -437,15 +438,18 @@ impl MathButtons {
         grid.set_margin_end(12);
 
         let hint = gtk::Label::new(Some(
-            "Type directly. Enter or = solves, Esc clears, Ctrl+Backspace inserts ans.",
+            roseus_calculator::i18n::translate(
+                "Type directly. Enter or = solves, Esc clears, Ctrl+Backspace inserts ans.",
+            )
+            .as_str(),
         ));
         hint.set_wrap(true);
         hint.add_css_class("dim-label");
         grid.attach(&hint, 0, 0, 2, 1);
 
-        let deg = gtk::Button::with_label("Degrees");
-        let rad = gtk::Button::with_label("Radians");
-        let grad = gtk::Button::with_label("Gradians");
+        let deg = gtk::Button::with_label(&roseus_calculator::i18n::translate("Degrees"));
+        let rad = gtk::Button::with_label(&roseus_calculator::i18n::translate("Radians"));
+        let grad = gtk::Button::with_label(&roseus_calculator::i18n::translate("Gradians"));
 
         for (button, unit) in [
             (&deg, gcalc_core::AngleUnit::Degrees),

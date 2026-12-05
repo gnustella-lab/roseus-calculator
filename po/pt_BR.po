@@ -31,9 +31,9 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: gnome-calculator\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-calculator/"
+"Report-Msgid-Bugs-To: https://github.com/gnustella-lab/roseus-calculator/"
 "issues\n"
-"POT-Creation-Date: 2026-08-01 19:34+0000\n"
+"POT-Creation-Date: 2026-12-04 12:00-0300\n"
 "PO-Revision-Date: 2026-08-04 13:37-0300\n"
 "Last-Translator: Samuel Schlemper <samuelschlemper2006@gmail.com>\n"
 "Language-Team: Brazilian Portuguese\n"
@@ -52,2556 +52,145 @@ msgstr ""
 "X-DL-Lang: pt_BR\n"
 "X-DL-VCS-Web: https://gitlab.gnome.org/GNOME/gnome-calculator/\n"
 
-#: data/org.gnome.Calculator.desktop.in:2
-#: data/org.gnome.Calculator.metainfo.xml.in:7 src/gnome-calculator.vala:76
-#: src/gnome-calculator.vala:306 src/ui/math-window.blp:118
-msgid "Calculator"
-msgstr "Calculadora"
-
-#: data/org.gnome.Calculator.desktop.in:3
-#: data/org.gnome.Calculator.metainfo.xml.in:8
-msgid "Perform arithmetic, scientific or financial calculations"
-msgstr "Efetue cálculos aritméticos, científicos ou financeiros"
-
-#. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/org.gnome.Calculator.desktop.in:5
-msgid "calculation;arithmetic;scientific;financial;"
-msgstr "cálculo;cálculos;aritmético;científico;científica;financeiro;financeira;aritmética;"
-
-#: data/org.gnome.Calculator.metainfo.xml.in:10
-msgid ""
-"Calculator is an application that solves mathematical equations. Though it "
-"at first appears to be a simple calculator with only basic arithmetic "
-"operations, you can switch into Advanced, Financial, or Programming mode to "
-"find a surprising set of capabilities."
-msgstr ""
-"Calculadora é um aplicativo que resolve equações matemáticas. Embora a "
-"princípio pareça ser uma calculadora simples com apenas operações "
-"aritméticas básicas, você pode alternar para os modos avançado, financeiro "
-"ou programador para encontrar um conjunto surpreendente de recursos."
-
-#: data/org.gnome.Calculator.metainfo.xml.in:16
-msgid ""
-"The Advanced calculator supports many operations, including: logarithms, "
-"factorials, trigonometric and hyperbolic functions, modulus division, "
-"complex numbers, random number generation and prime factorization."
-msgstr ""
-"A calculadora avançada suporta diversas operações, incluindo: funções "
-"logarítmicas, fatoriais, trigonométricas e hiperbólicas, divisão de módulos, "
-"números complexos, geração de números aleatórios e fatoração de números "
-"primos."
-
-#: data/org.gnome.Calculator.metainfo.xml.in:22
-msgid ""
-"Financial mode supports several computations, including periodic interest "
-"rate, present and future value, double declining and straight line "
-"depreciation, and many others."
-msgstr ""
-"Modo financeiro tem suporte a diversas computações, incluindo taxa de juro "
-"periódica, valor presente e futuro, depreciação de declinação dupla e "
-"linear, e muitos outros."
-
-#: data/org.gnome.Calculator.metainfo.xml.in:27
-msgid ""
-"Programming mode supports calculations using common bases (binary, octal, "
-"decimal, and hexadecimal), bitwise operations, two’s complement, character "
-"to character code conversion, and more."
-msgstr ""
-"Modo de programação tem suporte a conversão entre bases comuns (binário, "
-"octal, decimal e hexadecimal), álgebra booleana, complementação de um e de "
-"dois, conversão de caractere para código caractere e mais."
-
-#: data/org.gnome.Calculator.metainfo.xml.in:32
-msgid ""
-"Conversion mode supports conversions between common units, currencies and "
-"number bases."
-msgstr ""
-"Modo de conversão suporta conversões entre unidades de medidas, moedas e "
-"base aritmética."
-
-#: data/org.gnome.Calculator.metainfo.xml.in:43
-msgid "Basic Mode"
-msgstr "Modo básico"
-
-#: data/org.gnome.Calculator.metainfo.xml.in:47
-msgid "Advanced Mode"
-msgstr "Modo avançado"
-
-#: data/org.gnome.Calculator.metainfo.xml.in:51
-msgid "Financial Mode"
-msgstr "Modo financeiro"
-
-#: data/org.gnome.Calculator.metainfo.xml.in:55
-msgid "Programming Mode"
-msgstr "Modo programador"
-
-#: data/org.gnome.Calculator.metainfo.xml.in:59
-msgid "Keyboard Mode"
-msgstr "Modo teclado"
-
-#: data/org.gnome.Calculator.metainfo.xml.in:63
-msgid "Conversion Mode"
-msgstr "Modo de conversão"
-
-#. developer_name tag deprecated with Appstream 1.0
-#: data/org.gnome.Calculator.metainfo.xml.in:84
-#: data/org.gnome.Calculator.metainfo.xml.in:86 src/gnome-calculator.vala:308
-msgid "The GNOME Project"
-msgstr "O Projeto GNOME"
-
-#: data/org.gnome.calculator.gschema.xml:32
-msgid "Persistent history tape"
-msgstr "Histórico persistente"
-
-#: data/org.gnome.calculator.gschema.xml:33
-msgid ""
-"History entries saved across sessions as (equation, answer) pairs. Written "
-"on window close. Cleared when the user clears history."
-msgstr ""
-"Histórico de entrada salvos entre seções como pares (equação, resposta). "
-"Salvos ao fechar a janela. Apagados quando o usuário limpa o histórico."
-
-#: data/org.gnome.calculator.gschema.xml:41
-msgid "Accuracy value"
-msgstr "Valor de precisão"
-
-#: data/org.gnome.calculator.gschema.xml:42
-msgid "The number of digits displayed after the numeric point"
-msgstr "O número de dígitos exibidos após o ponto numérico"
-
-#: data/org.gnome.calculator.gschema.xml:47
-msgid "Word size"
-msgstr "Tamanho da palavra"
-
-#: data/org.gnome.calculator.gschema.xml:48
-msgid "The size of the words used in bitwise operations"
-msgstr "O tamanho das palavras usadas em operações bit a bit"
-
-#: data/org.gnome.calculator.gschema.xml:53
-msgid "Numeric base"
-msgstr "Base numérica"
-
-#: data/org.gnome.calculator.gschema.xml:54
-msgid "The numeric base"
-msgstr "A base numérica"
-
-#: data/org.gnome.calculator.gschema.xml:58
-msgid "Group digits"
-msgstr "Agrupar dígitos"
-
-#: data/org.gnome.calculator.gschema.xml:59
-msgid "Indicates whether digits are grouped in large numbers."
-msgstr "Indica se os dígitos são agrupados em números grandes."
-
-#: data/org.gnome.calculator.gschema.xml:63
-msgid "Show trailing zeroes"
-msgstr "Mostrar zeros à direita"
-
-#: data/org.gnome.calculator.gschema.xml:64
-msgid ""
-"Indicates whether any trailing zeroes after the numeric point should be "
-"shown in the display value."
-msgstr ""
-"Indica se quaisquer zeros à direita após o ponto numérico (a vírgula) devem "
-"ser mostrados no valor de exibição."
-
-#: data/org.gnome.calculator.gschema.xml:68
-msgid "Number format"
-msgstr "Formato do número"
-
-#: data/org.gnome.calculator.gschema.xml:69
-msgid "The format to display numbers in"
-msgstr "O formato para exibir número em"
-
-#: data/org.gnome.calculator.gschema.xml:73
-msgid "Angle units"
-msgstr "Unidades de ângulo"
-
-#: data/org.gnome.calculator.gschema.xml:74
-msgid "The angle units to use"
-msgstr "As unidades de ângulo para uso"
-
-#: data/org.gnome.calculator.gschema.xml:78
-msgid "Currency update interval"
-msgstr "Intervalo de atualização da moeda"
-
-#: data/org.gnome.calculator.gschema.xml:79
-msgid ""
-"How often the currency exchange rates should be updated. A value of 0 means "
-"the currency exchange rates won't be fetched from the network at all."
-msgstr ""
-"Com que frequência as taxas de câmbio devem ser atualizadas. Um valor de 0 "
-"significa que as taxas de câmbio não serão obtidas da rede de forma alguma."
-
-#: data/org.gnome.calculator.gschema.xml:83
-msgid "Currency display"
-msgstr "Exibir moedas"
-
-#: data/org.gnome.calculator.gschema.xml:84
-msgid ""
-"Indicates whether to show currency code, currency name or both of them in "
-"the converter."
-msgstr ""
-"Indica se será exibido o código monetário, nome da moeda ou ambos no "
-"conversor."
-
-#: data/org.gnome.calculator.gschema.xml:88
-msgid "Enabled completions"
-msgstr "Autocompletar ativado"
-
-#: data/org.gnome.calculator.gschema.xml:89
-msgid ""
-"The types of completion proposals to be shown in the auto-completion list."
-msgstr ""
-"Os tipos de propostas de preenchimento a serem mostrados na lista de "
-"autocompletar."
-
-#: data/org.gnome.calculator.gschema.xml:93
-msgid "Favorite currencies"
-msgstr "Moedas favoritas"
-
-#: data/org.gnome.calculator.gschema.xml:94
-msgid "The favorite currencies to be shown at the top of the currency list."
-msgstr "As moedas favoritas são exibidas no topo da lista de moedas."
-
-#: data/org.gnome.calculator.gschema.xml:98
-msgid "Button mode"
-msgstr "Modo botão"
-
-#: data/org.gnome.calculator.gschema.xml:99
-msgid "The button mode"
-msgstr "O modo botão"
-
-#: data/org.gnome.calculator.gschema.xml:103
-msgid "Unit category"
-msgstr "Categoria da unidade"
-
-#: data/org.gnome.calculator.gschema.xml:104
-msgid "Currently selected unit category in the converter"
-msgstr "Categoria de unidade atualmente selecionada no conversor"
-
-#: data/org.gnome.calculator.gschema.xml:108
-msgid "Source units"
-msgstr "Unidades de origem"
-
-#: data/org.gnome.calculator.gschema.xml:109
-msgid "Currently selected source units in the converter"
-msgstr "Unidades de origem atualmente selecionadas no conversor"
-
-#: data/org.gnome.calculator.gschema.xml:113
-msgid "Target units"
-msgstr "Unidades alvo"
-
-#: data/org.gnome.calculator.gschema.xml:114
-msgid "Currently selected target units in the converter"
-msgstr "Unidades alvo atualmente selecionada no conversor"
-
-#: data/org.gnome.calculator.gschema.xml:118
-msgid "Internal precision"
-msgstr "Precisão interna"
-
-#: data/org.gnome.calculator.gschema.xml:119
-msgid "The internal precision used with the MPFR library"
-msgstr "A precisão interna usada com a biblioteca MPFR"
-
-#: data/org.gnome.calculator.gschema.xml:123
-msgid "Window position"
-msgstr "Posição da janela"
-
-#: data/org.gnome.calculator.gschema.xml:124
-msgid "Window position (x and y) of the last closed window."
-msgstr "Posição de janela (x e y) da última janela fechada."
-
-#: data/org.gnome.calculator.gschema.xml:128
-msgid "Window maximized"
-msgstr "Janela maximizada"
-
-#: data/org.gnome.calculator.gschema.xml:129
-msgid "Whether the last closed window was maximized."
-msgstr "Se a última janela fechada foi maximizada."
-
-#: data/org.gnome.calculator.gschema.xml:133
-msgid "Window size"
-msgstr "Tamanho da janela"
-
-#: data/org.gnome.calculator.gschema.xml:134
-msgid "Window size (width and height) of the last closed window."
-msgstr "Tamanho da janela (largura e altura) da última janela fechada."
-
-#: lib/currency.vala:82
-msgid "UAE Dirham"
-msgstr "Dirham dos Emirados Árabes Unidos"
-
-#: lib/currency.vala:83
-msgid "Armenian Dram"
-msgstr "Dram arménio"
-
-#: lib/currency.vala:84
-msgid "Argentine Peso"
-msgstr "Peso argentino"
-
-#: lib/currency.vala:85
-msgid "Australian Dollar"
-msgstr "Dólar australiano"
-
-#: lib/currency.vala:86
-msgid "Bangladeshi Taka"
-msgstr "Taka de Bangladesh"
-
-#: lib/currency.vala:87
-msgid "Bahraini Dinar"
-msgstr "Dinar do Bahrein"
-
-# Dólar de Brunei ou Dólar bruneíno é a unidade monetária utilizada em Brunei desde 1967.
-#: lib/currency.vala:88
-msgid "Brunei Dollar"
-msgstr "Dólar de Brunei"
-
-#: lib/currency.vala:89
-msgid "Brazilian Real"
-msgstr "Real brasileiro"
-
-# Segundo o Google:
-# 1 pula de Botsuana = 0,252181929 reais
-#: lib/currency.vala:90
-msgid "Botswana Pula"
-msgstr "Pula de Botsuana"
-
-#: lib/currency.vala:91
-msgid "Canadian Dollar"
-msgstr "Dólar canadense"
-
-#: lib/currency.vala:92
-msgid "Swiss Franc"
-msgstr "Franco suíço"
-
-#: lib/currency.vala:93
-msgid "Chilean Peso"
-msgstr "Peso chileno"
-
-#: lib/currency.vala:94
-msgid "Chinese Yuan"
-msgstr "Yuan chinês"
-
-#: lib/currency.vala:95
-msgid "Colombian Peso"
-msgstr "Peso colombiano"
-
-#: lib/currency.vala:96
-msgid "Czech Koruna"
-msgstr "Coroa tcheca"
-
-#: lib/currency.vala:97
-msgid "Danish Krone"
-msgstr "Coroa dinamarquesa"
-
-# O Dinar argelino é a atual unidade monetária da Argélia. Seu código internacional é DZD. Fonte: http://pt.wikipedia.org/wiki/Dinar_argelino
-#: lib/currency.vala:98
-msgid "Algerian Dinar"
-msgstr "Dinar argelino"
-
-#: lib/currency.vala:99
-msgid "Egyptian Pound"
-msgstr "Libra egípcia"
-
-#: lib/currency.vala:100
-msgid "Euro"
-msgstr "Euro"
-
-#: lib/currency.vala:101
-msgid "British Pound Sterling"
-msgstr "Libra esterlina britânica"
-
-#: lib/currency.vala:102
-msgid "Hong Kong Dollar"
-msgstr "Dólar de Hong Kong"
-
-#: lib/currency.vala:103
-msgid "Hungarian Forint"
-msgstr "Florim húngaro"
-
-#: lib/currency.vala:104
-msgid "Indonesian Rupiah"
-msgstr "Rúpia indonésia"
-
-# Fonte: http://pt.wikipedia.org/wiki/Novo_shekel_israelense
-#: lib/currency.vala:105
-msgid "Israeli New Shekel"
-msgstr "Novo Shekel israelense"
-
-#: lib/currency.vala:106
-msgid "Indian Rupee"
-msgstr "Rúpia indiana"
-
-#: lib/currency.vala:107
-msgid "Iranian Rial"
-msgstr "Rial iraniano"
-
-#: lib/currency.vala:108
-msgid "Icelandic Krona"
-msgstr "Coroa islandesa"
-
-#: lib/currency.vala:109
-msgid "Japanese Yen"
-msgstr "Iene (yen) japonês"
-
-#: lib/currency.vala:110
-msgid "Jamaican Dollar"
-msgstr "Dólar jamaicano"
-
-#: lib/currency.vala:111
-msgid "South Korean Won"
-msgstr "Won sul-coreano"
-
-#: lib/currency.vala:112
-msgid "Kuwaiti Dinar"
-msgstr "Dinar kuwaitiano"
-
-#: lib/currency.vala:113
-msgid "Kazakhstani Tenge"
-msgstr "Tenge do Cazaquistão"
-
-#: lib/currency.vala:114
-msgid "Sri Lankan Rupee"
-msgstr "Rúpia Sri Lanka (cingalesa)"
-
-#: lib/currency.vala:115
-msgid "Libyan Dinar"
-msgstr "Dinar da Líbia"
-
-#: lib/currency.vala:116
-msgid "Mauritian Rupee"
-msgstr "Rúpia da Mauritânia"
-
-#: lib/currency.vala:117
-msgid "Mexican Peso"
-msgstr "Peso mexicano"
-
-#: lib/currency.vala:118
-msgid "Malaysian Ringgit"
-msgstr "Ringgit da Malásia"
-
-# O Dinar argelino é a atual unidade monetária da Argélia. Seu código internacional é DZD. Fonte: http://pt.wikipedia.org/wiki/Dinar_argelino
-#: lib/currency.vala:119
-msgid "Nigerian Naira"
-msgstr "Naira nigeriana"
-
-#: lib/currency.vala:120
-msgid "Norwegian Krone"
-msgstr "Coroa norueguesa"
-
-#: lib/currency.vala:121
-msgid "Nepalese Rupee"
-msgstr "Rúpia nepalesa"
-
-#: lib/currency.vala:122
-msgid "New Zealand Dollar"
-msgstr "Dólar da Nova Zelândia"
-
-# Baseado na lista de moedas do Banco Central do Brasil, referência: http://www4.bcb.gov.br/pec/taxas/batch/tabmoedas.asp?id=tabmoeda
-#: lib/currency.vala:123
-msgid "Omani Rial"
-msgstr "Rial de Omã"
-
-#: lib/currency.vala:124
-msgid "Peruvian Nuevo Sol"
-msgstr "Novo sol peruano"
-
-#: lib/currency.vala:125
-msgid "Philippine Peso"
-msgstr "Peso filipino"
-
-#: lib/currency.vala:126
-msgid "Pakistani Rupee"
-msgstr "Rúpia paquistanesa"
-
-#: lib/currency.vala:127
-msgid "Polish Złoty"
-msgstr "Zloty polonês"
-
-# Referência: http://www.portalsaofrancisco.com.br/alfa/catar/catar.php
-#: lib/currency.vala:128
-msgid "Qatari Riyal"
-msgstr "Rial de Catar"
-
-#: lib/currency.vala:129
-msgid "New Romanian Leu"
-msgstr "Novo leu romeno"
-
-#: lib/currency.vala:130
-msgid "Russian Ruble"
-msgstr "Rublo russo"
-
-# O dinar sérvio é a moeda nacional da Sérvia. Seu código internacional é CSD. Fonte: https://pt.wikipedia.org/wiki/Dinar_sérvio
-#: lib/currency.vala:131
-msgid "Serbian Dinar"
-msgstr "Dinar sérvio"
-
-#: lib/currency.vala:132
-msgid "Saudi Riyal"
-msgstr "Rial saudita"
-
-#: lib/currency.vala:133
-msgid "Swedish Krona"
-msgstr "Coroa sueca"
-
-#: lib/currency.vala:134
-msgid "Singapore Dollar"
-msgstr "Dólar de Cingapura"
-
-#: lib/currency.vala:135
-msgid "Thai Baht"
-msgstr "Baht tailandês"
-
-#: lib/currency.vala:136
-msgid "Tunisian Dinar"
-msgstr "Dinar tunisiano"
-
-#: lib/currency.vala:137
-msgid "Turkish Lira"
-msgstr "Lira turca"
-
-# Referência: http://pt.wikipedia.org/wiki/Dólar_de_Trindade_e_Tobago
-#: lib/currency.vala:138
-msgid "T&T Dollar"
-msgstr "Dólar de Trindade e Tobago"
-
-#: lib/currency.vala:139
-msgid "New Taiwan Dollar"
-msgstr "Novo dólar taiwanês"
-
-#: lib/currency.vala:140
-msgid "Ukrainian Hryvnia"
-msgstr "Grívnia ucraniano"
-
-# Fonte: http://economia.uol.com.br/cotacoes/
-#: lib/currency.vala:141
-msgid "US Dollar"
-msgstr "Dólar americano"
-
-#: lib/currency.vala:142
-msgid "Uruguayan Peso"
-msgstr "Peso uruguaio"
-
-#: lib/currency.vala:143
-msgid "Vietnamese Dong"
-msgstr "Dongue vietnamita "
-
-# https://pt.wikipedia.org/wiki/Franco_CFA_da_%C3%81frica_Central
-#: lib/currency.vala:144
-msgid "Central African CFA Franc"
-msgstr "Franco CFA da África Central"
-
-# https://pt.wikipedia.org/wiki/Franco_CFA_da_%C3%81frica_Ocidental
-#: lib/currency.vala:145
-msgid "West African CFA Franc"
-msgstr "Franco CFA da África Ocidental"
-
-#: lib/currency.vala:146
-msgid "South African Rand"
-msgstr "Rand sul-africano"
-
-#: lib/equation-lexer.vala:464
-msgid "Missing digits after minus sign"
-msgstr "Faltando dígitos após o sinal de menos"
-
-#: lib/equation-lexer.vala:562 lib/equation-lexer.vala:642
-msgid "Missing second symbol (″)"
-msgstr "Faltando símbolo de segundos (″)"
-
-#: lib/equation-lexer.vala:578 lib/equation-lexer.vala:620
-msgid "Missing minute symbol (′)"
-msgstr "Faltando símbolo de minutos (′)"
-
-#: lib/equation-lexer.vala:607 lib/equation-lexer.vala:632
-#: lib/equation-lexer.vala:675 lib/equation-lexer.vala:762
-msgid "Missing digits after decimal point"
-msgstr "Faltando dígitos depois do ponto decimal"
-
-#. Translators: conversion keyword, used e.g. 1 EUR in USD, 1 EUR to USD
-#: lib/equation-lexer.vala:810 src/math-display.vala:751
-#: src/math-popover.vala:14
-msgid "in"
-msgstr "em"
-
-#: lib/equation-lexer.vala:810 src/math-display.vala:751
-#: src/math-popover.vala:14
-msgid "to"
-msgstr "para"
-
-#: lib/equation-parser.vala:486
-#, c-format
-msgid "Function “%s” is missing arguments"
-msgstr "A função “%s” está faltando argumentos"
-
-#: lib/equation-parser.vala:816 lib/number.vala:759
-msgid "The zeroth root of a number is undefined"
-msgstr "A raiz de zero de um número é indefinida"
-
-#: lib/equation-parser.vala:1125
-msgid "Mathematics"
-msgstr "Matemática"
-
-#: lib/equation-parser.vala:1126 src/ui/buttons-advanced.blp:1116
-msgid "Euler’s Number"
-msgstr "Número de Euler"
-
-#: lib/equation-parser.vala:1127
-msgid "Pi"
-msgstr "Pi"
-
-#: lib/equation-parser.vala:1128
-msgid "Tau"
-msgstr "Tau"
-
-#: lib/equation-parser.vala:1129
-msgid "Golden Ratio"
-msgstr "Proporção áurea"
-
-#: lib/equation-parser.vala:1131
-msgid "Electromagnetism"
-msgstr "Eletromagnetismo"
-
-#: lib/equation-parser.vala:1132
-msgid "Light Speed"
-msgstr "Velocidade da luz"
-
-#: lib/equation-parser.vala:1133
-msgid "Elementary Charge"
-msgstr "Carga elementar"
-
-#: lib/equation-parser.vala:1134
-msgid "Impedance of Vacuum"
-msgstr "Impedância no vácuo"
-
-#: lib/equation-parser.vala:1135
-msgid "Permeability of Vacuum"
-msgstr "Permeabilidade no vácuo"
-
-#: lib/equation-parser.vala:1136
-msgid "Permittivity of Vacuum"
-msgstr "Permissividade no vácuo"
-
-#: lib/equation-parser.vala:1138
-msgid "Atomic & Nuclear"
-msgstr "Atômico e nuclear"
-
-#: lib/equation-parser.vala:1139
-msgid "Planck’s Constant"
-msgstr "Constante de Planck"
-
-#: lib/equation-parser.vala:1140
-msgid "Fine-Structure Constant"
-msgstr "Constante de estrutura fina"
-
-#: lib/equation-parser.vala:1141
-msgid "Electron Mass"
-msgstr "Massa do elétron"
-
-#: lib/equation-parser.vala:1142
-msgid "Proton Mass"
-msgstr "Massa do próton"
-
-#: lib/equation-parser.vala:1144
-msgid "Thermodynamics"
-msgstr "Termodinâmica"
-
-#: lib/equation-parser.vala:1145
-msgid "Boltzmann Constant"
-msgstr "Constante de Boltzmann"
-
-#: lib/equation-parser.vala:1146
-msgid "Atomic Mass Unit"
-msgstr "Unidade de massa atômica"
-
-#: lib/equation-parser.vala:1147
-msgid "Molar Gas Constant"
-msgstr "Constante molar dos gases"
-
-#: lib/equation-parser.vala:1148
-msgid "Stefan-Boltzmann Constant"
-msgstr "Constante de Stefan-Boltzmann"
-
-#: lib/equation-parser.vala:1149
-msgid "Avogadro’s Number"
-msgstr "Constante de Avogadro"
-
-#: lib/equation-parser.vala:1151
-msgid "Gravitation"
-msgstr "Gravidade"
-
-#: lib/equation-parser.vala:1152
-msgid "Gravitational Constant"
-msgstr "Constante gravitacional"
-
-#: lib/equation-parser.vala:1153
-msgid "Earth Acceleration"
-msgstr "Aceleração da Terra"
-
-#: lib/financial.vala:114
-msgid "Error: the number of periods must be positive"
-msgstr "Erro: o número de períodos deve ser positivo"
-
-#: lib/function-manager.vala:26
-msgid "Trigonometry"
-msgstr "Trigonometria"
-
-#: lib/function-manager.vala:27 src/ui/buttons-advanced.blp:499
-msgid "Sine"
-msgstr "Seno"
-
-#: lib/function-manager.vala:28 src/ui/buttons-advanced.blp:573
-msgid "Cosine"
-msgstr "Cosseno"
-
-#: lib/function-manager.vala:29 src/ui/buttons-advanced.blp:647
-msgid "Tangent"
-msgstr "Tangente"
-
-#: lib/function-manager.vala:30 lib/function-manager.vala:114
-#: src/ui/buttons-advanced.blp:517
-msgid "Inverse Sine"
-msgstr "Inversa do seno"
-
-#: lib/function-manager.vala:31 lib/function-manager.vala:115
-#: src/ui/buttons-advanced.blp:591
-msgid "Inverse Cosine"
-msgstr "Inversa do cosseno"
-
-#: lib/function-manager.vala:32 lib/function-manager.vala:116
-#: src/ui/buttons-advanced.blp:665
-msgid "Inverse Tangent"
-msgstr "Inversa da tangente"
-
-#: lib/function-manager.vala:33 src/ui/buttons-advanced.blp:536
-msgid "Hyperbolic Sine"
-msgstr "Seno hiperbólico"
-
-#: lib/function-manager.vala:34 src/ui/buttons-advanced.blp:610
-msgid "Hyperbolic Cosine"
-msgstr "Cosseno hiperbólico"
-
-#: lib/function-manager.vala:35 src/ui/buttons-advanced.blp:684
-msgid "Hyperbolic Tangent"
-msgstr "Tangente hiperbólica"
-
-#: lib/function-manager.vala:36 lib/function-manager.vala:117
-#: src/ui/buttons-advanced.blp:554
-msgid "Inverse Hyperbolic Sine"
-msgstr "Inversa do seno hiperbólico"
-
-#: lib/function-manager.vala:37 lib/function-manager.vala:118
-#: src/ui/buttons-advanced.blp:628
-msgid "Inverse Hyperbolic Cosine"
-msgstr "Inversa do cosseno hiperbólico"
-
-#: lib/function-manager.vala:38 lib/function-manager.vala:119
-#: src/ui/buttons-advanced.blp:702
-msgid "Inverse Hyperbolic Tangent"
-msgstr "Inversa da tangente hiperbólica"
-
-#: lib/function-manager.vala:40
-msgid "Complex"
-msgstr "Complexo"
-
-#: lib/function-manager.vala:41 src/ui/buttons-advanced.blp:932
-msgid "Complex Conjugate"
-msgstr "Conjugação de número complexo"
-
-#: lib/function-manager.vala:42 src/ui/buttons-advanced.blp:949
-msgid "Complex Argument"
-msgstr "Argumento de número complexo"
-
-# Em Matemática, a parte real é o primeiro elemento do par ordenado de números reais que representam um número complexo.
-#: lib/function-manager.vala:43 src/ui/buttons-advanced.blp:966
-msgid "Real Component"
-msgstr "Parte real"
-
-#: lib/function-manager.vala:44 src/ui/buttons-advanced.blp:983
-msgid "Imaginary Component"
-msgstr "Parte imaginária"
-
-#: lib/function-manager.vala:46 src/math-window.vala:158
-msgid "Programming"
-msgstr "Programável"
-
-#: lib/function-manager.vala:47 src/ui/buttons-programming.blp:2297
-msgid "Two’s Complement"
-msgstr "Complemento de dois"
-
-#: lib/function-manager.vala:48 src/ui/buttons-programming.blp:2314
-msgid "Swap Endianness"
-msgstr "Alternar a ordem de bits"
-
-#: lib/function-manager.vala:49 src/ui/buttons-advanced.blp:403
-#: src/ui/buttons-basic.blp:348 src/ui/buttons-financial.blp:403
-#: src/ui/buttons-programming.blp:1808
-msgid "Modulus Divide"
-msgstr "Resto da divisão"
-
-#: lib/function-manager.vala:50
-msgid "Modular Exponentiation"
-msgstr "Exponenciação modular"
-
-#: lib/function-manager.vala:52
-msgid "Rounding"
-msgstr "Arredondar"
-
-#: lib/function-manager.vala:53
-msgid "Round"
-msgstr "Arredondar"
-
-# https://pt.wikipedia.org/wiki/Parte_inteira
-#: lib/function-manager.vala:54
-msgid "Floor"
-msgstr "Chão"
-
-# https://pt.wikipedia.org/wiki/Parte_inteira
-#: lib/function-manager.vala:55
-msgid "Ceiling"
-msgstr "Teto"
-
-#: lib/function-manager.vala:56 src/ui/buttons-programming.blp:2331
-msgid "Integer Component"
-msgstr "Porção inteira"
-
-#: lib/function-manager.vala:57 src/ui/buttons-programming.blp:2348
-msgid "Fractional Component"
-msgstr "Porção fracionária"
-
-#: lib/function-manager.vala:59
-msgid "Statistics"
-msgstr "Estatísticas"
-
-#: lib/function-manager.vala:60
-msgid "Sum"
-msgstr "Soma"
-
-#: lib/function-manager.vala:61
-msgid "Sum of Squares"
-msgstr "Soma dos quadrados"
-
-#: lib/function-manager.vala:62
-msgid "Average"
-msgstr "Média"
-
-#: lib/function-manager.vala:63
-msgid "Median"
-msgstr "Mediana"
-
-#: lib/function-manager.vala:64
-msgid "Minimum Value"
-msgstr "Valor mínimo"
-
-#: lib/function-manager.vala:65
-msgid "Maximum Value"
-msgstr "Valor máximo"
-
-#: lib/function-manager.vala:66
-msgid "Sample Standard Deviation"
-msgstr "Desvio padrão da amostra"
-
-#: lib/function-manager.vala:67
-msgid "Population Standard Deviation"
-msgstr "Desvio padrão da população"
-
-#: lib/function-manager.vala:68
-msgid "Sample Variance"
-msgstr "Variância amostral"
-
-#: lib/function-manager.vala:69
-msgid "Population Variance"
-msgstr "Variância populacional"
-
-#: lib/function-manager.vala:71
-msgid "Sundry"
-msgstr "Diversos"
-
-#: lib/function-manager.vala:72 src/ui/buttons-advanced.blp:806
-#: src/ui/buttons-programming.blp:2171
-msgid "Logarithm"
-msgstr "Logaritmo"
-
-#: lib/function-manager.vala:73 src/ui/buttons-advanced.blp:892
-#: src/ui/buttons-financial.blp:626
-msgid "Natural Logarithm"
-msgstr "Logaritmo natural"
-
-#: lib/function-manager.vala:74
-msgid "Square Root"
-msgstr "Raiz quadrada"
-
-#: lib/function-manager.vala:75
-msgid "Absolute Value"
-msgstr "Valor absoluto"
-
-#: lib/function-manager.vala:76
-msgid "Signum"
-msgstr "Sinal"
-
-#: lib/function-manager.vala:77
-msgid "Combination"
-msgstr "Combinação"
-
-#: lib/function-manager.vala:78
-msgid "Permutation"
-msgstr "Permutação"
-
-#: lib/function-manager.vala:79
-msgid "Greatest Common Divisor"
-msgstr "Maior divisor comum"
-
-#: lib/function-manager.vala:80
-msgid "Least Common Multiple"
-msgstr "Menor múltiplo comum"
-
-#: lib/function-manager.vala:81
-msgid "Comparison (Kronecker Delta)"
-msgstr "Comparação (Kronecker Delta)"
-
-#: lib/function-manager.vala:336
-#, c-format
-msgid "Function “%s” takes 1 argument"
-msgstr "A função “%s” leva 1 argumento"
-
-#: lib/function-manager.vala:354
-#, c-format
-msgid "Function “%s” takes 1 or 2 arguments"
-msgstr "A função “%s” leva 1 ou 2 argumentos"
-
-#: lib/function-manager.vala:362
-#, c-format
-msgid "Function “%s” takes at least 2 arguments"
-msgstr "A função “%s” leva ao menos 2 argumentos"
-
-#: lib/function-manager.vala:369
-#, c-format
-msgid "Function “%s” takes %d argument"
-msgid_plural "Function “%s” takes %d arguments"
-msgstr[0] "A função “%s” leva %d argumento"
-msgstr[1] "A função “%s” leva %d argumentos"
-
-#. Digits localized for the given language
-#: lib/math-equation.vala:181
-msgid "0,1,2,3,4,5,6,7,8,9,A,B,C,D,E,F"
-msgstr "0,1,2,3,4,5,6,7,8,9,A,B,C,D,E,F"
-
-#. Error shown when trying to undo with no undo history
-#: lib/math-equation.vala:558
-msgid "No undo history"
-msgstr "Sem histórico para desfazer"
-
-#. Error shown when trying to redo with no redo history
-#: lib/math-equation.vala:579
-msgid "No redo history"
-msgstr "Sem histórico para refazer"
-
-#: lib/math-equation.vala:826
-msgid "No sane value to store"
-msgstr "Não há um valor razoável para armazenar"
-
-#. Error displayed to user when they an unknown variable is entered
-#: lib/math-equation.vala:1286
-#, c-format
-msgid "Unknown variable “%s”"
-msgstr "A variável “%s” é desconhecida"
-
-#. Error displayed to user when a currency conversion with unknown exchange rate is attempted
-#: lib/math-equation.vala:1293
-#, c-format
-msgid "Exchange rate for “%s” is not available"
-msgstr "Taxa de câmbio para “%s” não está disponível"
-
-#. Error displayed to user when an conversion with unknown units is attempted
-#: lib/math-equation.vala:1300
-#, c-format
-msgid "Unknown unit “%s”"
-msgstr "Unidade “%s” é desconhecida"
-
-#. Error displayed to user when an unknown function is entered
-#: lib/math-equation.vala:1307
-#, c-format
-msgid "Function “%s” is not defined"
-msgstr "A função “%s” não está definida"
-
-#. Error displayed to user when an invalid conversion (e.g. units of different categories)
-#: lib/math-equation.vala:1314
-msgid "Unknown conversion"
-msgstr "Conversão desconhecida"
-
-#. should always be run
-#: lib/math-equation.vala:1324
-#, c-format
-msgid "%s"
-msgstr "%s"
-
-#. Unknown error.
-#. Error displayed to user when they enter an invalid calculation
-#: lib/math-equation.vala:1329 lib/math-equation.vala:1334
-msgid "Malformed expression"
-msgstr "Expressão mal formada"
-
-#: lib/math-equation.vala:1345
-msgid "Calculating"
-msgstr "Calculando"
-
-#. Error displayed when trying to factorize a non-integer value
-#: lib/math-equation.vala:1567
-msgid "Need an integer to factorize"
-msgstr "É necessário um valor inteiro para fatorar"
-
-#. Translators: Error displayed when underflow error occured
-#: lib/number.vala:360
-msgid "Underflow error"
-msgstr "Erro de esvaziamento de pilha"
-
-#. Translators: Error displayed when overflow error occured
-#: lib/number.vala:365
-msgid "Overflow error"
-msgstr "Erro de estouro de pilha"
-
-#. Translators: Error display when attempting to take argument of zero
-#: lib/number.vala:534
-msgid "Argument not defined for zero"
-msgstr "Argumento não definido para zero"
-
-#: lib/number.vala:605
-msgid "Floor is only defined for real numbers"
-msgstr "O chão é definido somente para números reais"
-
-#: lib/number.vala:620
-msgid "Ceiling is only defined for real numbers"
-msgstr "O teto é definido somente para números reais"
-
-#: lib/number.vala:635
-msgid "Round is only defined for real numbers"
-msgstr "Arredondamento é definido somente para números reais"
-
-#: lib/number.vala:671 lib/number.vala:710
-msgid "Exponent is too large"
-msgstr "Expoente é muito grande"
-
-#. Translators: Error displayed when attempted to raise 0 to a negative re_exponent
-#: lib/number.vala:679 lib/number.vala:718
-msgid "The power of zero is undefined for a negative exponent"
-msgstr "A potência de zero é indefinida para um expoente negativo"
-
-#. Translators: Error displayed when attempted to raise 0 to power of zero
-#: lib/number.vala:687 lib/number.vala:726
-msgid "Zero raised to zero is undefined"
-msgstr "Zero elevado a zero é indefinido"
-
-#: lib/number.vala:742
-msgid "Root is too large"
-msgstr "Raiz é muito grade"
-
-#. Translators: Error displayed when attempting to take logarithm of zero
-#: lib/number.vala:789 lib/number.vala:820
-msgid "Logarithm of zero is undefined"
-msgstr "O logaritmo de zero não é definido"
-
-#: lib/number.vala:825
-msgid "Logarithm with base 0 or 1 is undefined"
-msgstr "O logaritmo de base 0 ou 1 não é definido"
-
-#. TODO: Support factorial of complex numbers
-#: lib/number.vala:846
-msgid "Factorial of complex numbers is not supported"
-msgstr "Fatorial de números complexos não é suportado"
-
-#. Translators: Error displayed when attempted take the factorial of a negative integer
-#: lib/number.vala:853
-msgid "Factorial is undefined for negative integers"
-msgstr "O fatorial é indefinido para inteiros negativos"
-
-#: lib/number.vala:857
-msgid "Factorial is too large"
-msgstr "Fatorial é muito grande"
-
-#. Translators: Error displayed attempted to divide by zero
-#: lib/number.vala:928
-msgid "Division by zero is undefined"
-msgstr "A divisão por zero não é definida"
-
-#. Translators: Error displayed when attempting to do a modulus division on complex numbers
-#: lib/number.vala:953
-msgid "Modulus division is only defined for real numbers"
-msgstr "Divisão de módulo é definido apenas para números reais"
-
-#: lib/number.vala:977
-msgid "Modular exponent is too large"
-msgstr "Expoente modular é muito grande"
-
-#. Translators: Error displayed when tangent value is undefined
-#: lib/number.vala:1046
-msgid ""
-"Tangent is undefined for angles that are multiples of π (180°) from π∕2 (90°)"
-msgstr ""
-"A tangente não é definida para ângulos que são múltiplos de π (180°) a "
-"partir de π∕2 (90°)"
-
-#. Translators: Error displayed when inverse sine value is undefined
-#: lib/number.vala:1065
-msgid "Inverse sine is undefined for values outside [-1, 1]"
-msgstr ""
-"O inverso do seno não é definido para valores fora do intervalo [-1, 1]"
-
-#. Translators: Error displayed when inverse cosine value is undefined
-#: lib/number.vala:1082
-msgid "Inverse cosine is undefined for values outside [-1, 1]"
-msgstr ""
-"O inverso do cosseno não é definido para valores fora do intervalo [-1, 1]"
-
-#. Translators: Error displayed when trying to calculate undefined atan(i) or atan (-i)
-#: lib/number.vala:1100
-msgid "Inverse tangent is undefined for values i and -i"
-msgstr "A função inversa da tangente não está definida para valores i e -i"
-
-#. Translators: Error displayed when inverse hyperbolic cosine value is undefined
-#: lib/number.vala:1151
-msgid "Inverse hyperbolic cosine is undefined for values less than one"
-msgstr ""
-"O inverso do cosseno hiperbólico não é definido para valores inferiores a um"
-
-#. Translators: Error displayed when inverse hyperbolic tangent value is undefined
-#: lib/number.vala:1167
-msgid "Inverse hyperbolic tangent is undefined for values outside [-1, 1]"
-msgstr ""
-"O inverso da tangente hiperbólica não é definido para valores fora do "
-"intervalo [-1, 1]"
-
-#. Translators: Error displayed when bitwise AND attempted on non-integer values
-#: lib/number.vala:1185
-msgid "Bitwise AND is only defined for non-negative integers"
-msgstr "O “AND” bit a bit é definido apenas para números inteiros positivos"
-
-#. Translators: Error displayed when bitwise NAND attempted on non-integer values
-#: lib/number.vala:1201
-msgid "Bitwise NAND is only defined for non-negative integers"
-msgstr "O “NAND” bit a bit é definido apenas para números inteiros positivos"
-
-#. Translators: Error displayed when bitwise OR attempted on non-integer values
-#: lib/number.vala:1217
-msgid "Bitwise OR is only defined for non-negative integers"
-msgstr "O “OR” bit a bit é definido apenas para números inteiros positivos"
-
-#. Translators: Error displayed when bitwise NOR attempted on non-integer values
-#: lib/number.vala:1233
-msgid "Bitwise NOR is only defined for non-negative integers"
-msgstr "O “NOR” bit a bit é definido apenas para números inteiros positivos"
-
-#. Translators: Error displayed when bitwise XOR attempted on non-integer values
-#: lib/number.vala:1249
-msgid "Bitwise XOR is only defined for non-negative integers"
-msgstr "O “XOR” bit a bit é definido apenas para números inteiros positivos"
-
-#. Translators: Error displayed when bitwise XNOR attempted on non-integer values
-#: lib/number.vala:1265
-msgid "Bitwise XNOR is only defined for non-negative integers"
-msgstr "O “XNOR” bit a bit é definido apenas para números inteiros positivos"
-
-#. Translators: Error displayed when bitwise NOT attempted on non-integer values
-#: lib/number.vala:1281
-msgid "Bitwise NOT is only defined for non-negative integers"
-msgstr "O “NOT” bit a bit é definido apenas para números inteiros positivos"
-
-#. Translators: Error displayed when bit shift attempted on non-integer values
-#: lib/number.vala:1343
-msgid "Shift is only possible on integers"
-msgstr "O deslocamento só é possível para valores inteiros"
-
-#: lib/number.vala:1348 lib/number.vala:1376 lib/number.vala:1880
-msgid "Overflow. Try a bigger word size"
-msgstr "Estouro de capacidade. Tente um tamanho de palavra maior"
-
-#: lib/number.vala:1359
-msgid "Two’s complement is only defined for non-negative integers"
-msgstr ""
-"O complemento de dois é definido apenas para números inteiros positivos"
-
-#: lib/number.vala:1371
-msgid "Swap endianness is only possible on integers"
-msgstr "Alternar a ordem de bytes só é possível com inteiros"
-
-#: lib/number.vala:1402
-msgid "Combination is only defined for non-negative integers"
-msgstr "A combinação só é possível para números inteiros positivos"
-
-#: lib/number.vala:1407
-msgid "Combination is undefined if n is less than r"
-msgstr "A combinação é indefinida se n for menor que r"
-
-#: lib/number.vala:1431
-msgid "Permutation is only defined for non-negative integers"
-msgstr "A permutação é definida apenas para números inteiros positivos"
-
-#: lib/number.vala:1436
-msgid "Permutation is undefined if n is less than r"
-msgstr "A permutação é indefinida se n for menor que r"
-
-#: lib/number.vala:1443 lib/number.vala:1444
-msgid "Permutation is too large"
-msgstr "Permutação é muito grande"
-
-#: lib/number.vala:1469
-msgid "Greatest common divisor is only defined for integers"
-msgstr "O maior divisor comum só é definido para inteiros"
-
-#: lib/number.vala:1492
-msgid "Least common multiple is only defined for integers"
-msgstr "O menor múltiplo comum só é definido para inteiros"
-
-#: lib/number.vala:1557
-msgid "Median is only defined for real numbers"
-msgstr "A mediana é somente definida para números reais"
-
-#: lib/number.vala:1577
-msgid "Minimum value is only defined for real numbers"
-msgstr "O valor mínimo é definido apenas para números reais"
-
-#: lib/number.vala:1594
-msgid "Maximum value is only defined for real numbers"
-msgstr "O valor máximo é definido apenas para números reais"
-
-#: lib/providers/boc-provider.vala:15
-msgid "Bank of Canada"
-msgstr "Banco do Canadá"
-
-#: lib/providers/ecb-provider.vala:12
-msgid "European Central Bank"
-msgstr "Banco Central Europeu"
-
-#: lib/providers/imf-provider.vala:12
-msgid "International Monetary Fund"
-msgstr "Fundo Monetário Internacional"
-
-#: lib/providers/unt-provider.vala:12
-msgid "United Nations Treasury"
-msgstr "Tesouro das Nações Unidas"
-
-#: lib/serializer.vala:359 lib/serializer.vala:409
-msgid ""
-"The result is too long to display in fixed format. Try other result formats"
-msgstr ""
-"O resultado é demasiado longo para ser exibido num formato fixo. Tente "
-"outros formatos de resultados"
-
-#: lib/unit.vala:29
-msgid "Angle"
-msgstr "Ângulo"
-
-#: lib/unit.vala:30
-msgid "Length"
-msgstr "Comprimento"
-
-#: lib/unit.vala:31
-msgid "Area"
-msgstr "Área"
-
-#: lib/unit.vala:32
-msgid "Volume"
-msgstr "Volume"
-
-#: lib/unit.vala:33
-msgid "Mass"
-msgstr "Massa"
-
-#: lib/unit.vala:34
-msgid "Speed"
-msgstr "Velocidade"
-
-#: lib/unit.vala:35
-msgid "Duration"
-msgstr "Duração"
-
-#: lib/unit.vala:36
-msgid "Frequency"
-msgstr "Frequência"
-
-#: lib/unit.vala:37
-msgid "Temperature"
-msgstr "Temperatura"
-
-#: lib/unit.vala:38
-msgid "Energy"
-msgstr "Energia"
-
-#: lib/unit.vala:39
-msgid "Pressure"
-msgstr "Pressão"
-
-#: lib/unit.vala:40
-msgid "Digital Storage"
-msgstr "Armazenamento digital"
-
-#. FIXME: Approximations of 1/(units in a circle), therefore, 360 deg != 400 grads
-#: lib/unit.vala:43
-msgid "Degrees (Decimal)"
-msgstr "Graus (Decimal)"
-
-#: lib/unit.vala:43
-msgctxt "unit-symbols"
-msgid "degree,degrees,deg"
-msgstr "grau,graus,grau"
-
-#: lib/unit.vala:44
-msgid "Degrees (D°M′S″)"
-msgstr "Graus (D°M′S″)"
-
-#: lib/unit.vala:45 src/buttons-advanced.vala:87 src/math-preferences.vala:136
-msgid "Radians"
-msgstr "Radianos"
-
-#: lib/unit.vala:45
-msgctxt "unit-symbols"
-msgid "radian,radians,rad"
-msgstr "radiano,radianos,rad"
-
-#: lib/unit.vala:46 src/buttons-advanced.vala:87 src/math-preferences.vala:138
-msgid "Gradians"
-msgstr "Grados"
-
-#: lib/unit.vala:46
-msgctxt "unit-symbols"
-msgid "gradian,gradians,grad"
-msgstr "grado,grados,gon"
-
-#: lib/unit.vala:47
-msgid "Parsecs"
-msgstr "Parsecs"
-
-#: lib/unit.vala:47
-msgctxt "unit-symbols"
-msgid "parsec,parsecs,pc"
-msgstr "parsec,parsecs,pc"
-
-#: lib/unit.vala:48
-msgid "Light Years"
-msgstr "Anos-luz"
-
-#: lib/unit.vala:48
-msgctxt "unit-symbols"
-msgid "lightyear,lightyears,ly"
-msgstr "ano-luz,anos-luz,al"
-
-#: lib/unit.vala:49
-msgid "Astronomical Units"
-msgstr "Unidades astronômicas"
-
-#: lib/unit.vala:49
-msgctxt "unit-symbols"
-msgid "au"
-msgstr "ua"
-
-#: lib/unit.vala:50
-msgid "Rack Units"
-msgstr "Unidades de rack"
-
-#: lib/unit.vala:50
-msgctxt "unit-symbols"
-msgid "U"
-msgstr "U"
-
-#: lib/unit.vala:51
-msgid "Nautical Miles"
-msgstr "Milhas náuticas"
-
-#: lib/unit.vala:51
-msgctxt "unit-symbols"
-msgid "nmi"
-msgstr "nmi"
-
-#: lib/unit.vala:52
-msgid "Miles"
-msgstr "Milhas"
-
-#: lib/unit.vala:52
-msgctxt "unit-symbols"
-msgid "mile,miles,mi"
-msgstr "milha,milhas,mi"
-
-#: lib/unit.vala:53
-msgid "Kilometers"
-msgstr "Quilômetros"
-
-# As duas formas foram colocadas a fim de entrar em conformidade com publicação do Inmetro, disponível em: <http://www.inmetro.gov.br/inovacao/publicacoes/si_versao_final.pdf> -- Enrico
-#: lib/unit.vala:53
-msgctxt "unit-symbols"
-msgid "kilometer,kilometers,km,kms"
-msgstr "quilômetro,quilômetros,kilometro,kilometros,km"
-
-#: lib/unit.vala:54
-msgid "Cables"
-msgstr "Cabos"
-
-#: lib/unit.vala:54
-msgctxt "unit-symbols"
-msgid "cable,cables,cb"
-msgstr "cabo,cabos,cb"
-
-#: lib/unit.vala:55
-msgid "Fathoms"
-msgstr "Braças inglesas"
-
-# A braça é um sistema de medição antigo. A sigla de braça é br. --Enrico
-#: lib/unit.vala:55
-msgctxt "unit-symbols"
-msgid "fathom,fathoms,ftm"
-msgstr "braça,braças,ftm,br"
-
-#: lib/unit.vala:56
-msgid "Meters"
-msgstr "Metros"
-
-#: lib/unit.vala:56
-msgctxt "unit-symbols"
-msgid "meter,meters,m"
-msgstr "metro,metros,m"
-
-#: lib/unit.vala:57
-msgid "Yards"
-msgstr "Jardas"
-
-#: lib/unit.vala:57
-msgctxt "unit-symbols"
-msgid "yard,yards,yd"
-msgstr "jarda,jardas,yd"
-
-#: lib/unit.vala:58
-msgid "Feet"
-msgstr "Pés"
-
-#: lib/unit.vala:58
-msgctxt "unit-symbols"
-msgid "foot,feet,ft"
-msgstr "pé,pés,ft"
-
-#: lib/unit.vala:59
-msgid "Inches"
-msgstr "Polegadas"
-
-# O caractere de aspas duplas aqui não deve ser convertido em aspas curvadas -- Rafael
-#: lib/unit.vala:59
-msgctxt "unit-symbols"
-msgid "inch,inches,in"
-msgstr "polegada,polegadas,in,\""
-
-#: lib/unit.vala:60
-msgid "Centimeters"
-msgstr "Centímetros"
-
-# Segundo trecho de publicação do Inmetro: "quilograma e centímetro, cujas grafias e pronúncias permanecem aceitas até que as novas formas kilograma e centímetro sejam gradativamente assimiladas no decorrer do tempo.", Disponível em: <http://www.inmetro.gov.br/inovacao/publicacoes/si_versao_final.pdf> --Enrico
-#: lib/unit.vala:60
-msgctxt "unit-symbols"
-msgid "centimeter,centimeters,cm,cms"
-msgstr "centímetro,centímetros,centimetro,centimetros,cm"
-
-#: lib/unit.vala:61
-msgid "Millimeters"
-msgstr "Milímetros"
-
-# As duas formas foram colocadas a fim de entrar em conformidade com publicação do Inmetro, disponível em: <http://www.inmetro.gov.br/inovacao/publicacoes/si_versao_final.pdf> -- Enrico
-#: lib/unit.vala:61
-msgctxt "unit-symbols"
-msgid "millimeter,millimeters,mm"
-msgstr "milímetro,milímetros,milimetro,millimeters,mm"
-
-#: lib/unit.vala:62
-msgid "Micrometers"
-msgstr "Micrômetros"
-
-# As duas formas foram colocadas a fim de entrar em conformidade com publicação do Inmetro, disponível em: <http://www.inmetro.gov.br/inovacao/publicacoes/si_versao_final.pdf> -- Enrico
-#: lib/unit.vala:62
-msgctxt "unit-symbols"
-msgid "micrometer,micrometers,um"
-msgstr "micrômetro,micrômetros,micrometro,micrometers,um"
-
-#: lib/unit.vala:63
-msgid "Nanometers"
-msgstr "Nanômetros"
-
-# As duas formas foram colocadas a fim de entrar em conformidade com publicação do Inmetro, disponível em: <http://www.inmetro.gov.br/inovacao/publicacoes/si_versao_final.pdf> -- Enrico
-#: lib/unit.vala:63
-msgctxt "unit-symbols"
-msgid "nanometer,nanometers,nm"
-msgstr "nanômetro,nanômetros,nanometers,nm"
-
-#: lib/unit.vala:64
-msgid "Desktop Publishing Points"
-msgstr "Desktop Publishing Points"
-
-#: lib/unit.vala:64
-msgctxt "unit-symbols"
-msgid "point,pt,points,pts"
-msgstr "ponto,pt,pontos,pts"
-
-#: lib/unit.vala:65
-msgid "Kilometers per Hour"
-msgstr "Quilômetros por hora"
-
-# As duas formas foram colocadas a fim de entrar em conformidade com publicação do Inmetro, disponível em: <http://www.inmetro.gov.br/inovacao/publicacoes/si_versao_final.pdf> -- Enrico
-#: lib/unit.vala:65
-msgctxt "unit-symbols"
-msgid "kilometers per hour,kmph,kmh,kph"
-msgstr "quilômetros por hora,qmph,qmp,kmph,kmh,kph"
-
-#: lib/unit.vala:66
-msgid "Miles per Hour"
-msgstr "Milhas por hora"
-
-#: lib/unit.vala:66
-msgctxt "unit-symbols"
-msgid "milesph,miles per hour,mi/h,miph,mph"
-msgstr "milhasph,milhas por hora,mi/h,miph,mph"
-
-#: lib/unit.vala:67
-msgid "Meters per Second"
-msgstr "Metros por segundo"
-
-#: lib/unit.vala:67
-msgctxt "unit-symbols"
-msgid "meters per second,mps"
-msgstr "metros por segundo,mps"
-
-#: lib/unit.vala:68
-msgid "Feet per Second"
-msgstr "Pés por segundo"
-
-#: lib/unit.vala:68
-msgctxt "unit-symbols"
-msgid "fps,feet per second,feetps"
-msgstr "pps,pés por segundo,pésps"
-
-#: lib/unit.vala:69
-msgid "Knots"
-msgstr "Nós"
-
-#: lib/unit.vala:69
-msgctxt "unit-symbols"
-msgid "kt,kn,nd,knot,knots"
-msgstr "nó,kt,kn,nd,knot,knots"
-
-#: lib/unit.vala:70
-msgid "Hectares"
-msgstr "Hectares"
-
-#: lib/unit.vala:70
-msgctxt "unit-symbols"
-msgid "hectare,hectares,ha"
-msgstr "hectar,hectares,ha,he"
-
-#: lib/unit.vala:71
-msgid "Acres"
-msgstr "Acres"
-
-#: lib/unit.vala:71
-msgctxt "unit-symbols"
-msgid "acre,acres"
-msgstr "acre,acres"
-
-#: lib/unit.vala:72
-msgid "Square Miles"
-msgstr "Milhas quadradas"
-
-#: lib/unit.vala:72
-msgctxt "unit-symbols"
-msgid "mi²"
-msgstr "mi²"
-
-#: lib/unit.vala:73
-msgid "Square Feet"
-msgstr "Pés quadrados"
-
-#: lib/unit.vala:73
-msgctxt "unit-symbols"
-msgid "ft²"
-msgstr "ft²"
-
-#: lib/unit.vala:74
-msgid "Square Kilometers"
-msgstr "Quilômetros quadrados"
-
-#: lib/unit.vala:74
-msgctxt "unit-symbols"
-msgid "km²"
-msgstr "km²"
-
-#: lib/unit.vala:75
-msgid "Square Meters"
-msgstr "Metros quadrados"
-
-#: lib/unit.vala:75
-msgctxt "unit-symbols"
-msgid "m²"
-msgstr "m²"
-
-#: lib/unit.vala:76
-msgid "Square Centimeters"
-msgstr "Centímetros quadrados"
-
-#: lib/unit.vala:76
-msgctxt "unit-symbols"
-msgid "cm²"
-msgstr "cm²"
-
-#: lib/unit.vala:77
-msgid "Square Millimeters"
-msgstr "Milímetros quadrados"
-
-#: lib/unit.vala:77
-msgctxt "unit-symbols"
-msgid "mm²"
-msgstr "mm²"
-
-#: lib/unit.vala:78
-msgid "Cubic Meters"
-msgstr "Metros cúbicos"
-
-#: lib/unit.vala:78
-msgctxt "unit-symbols"
-msgid "m³"
-msgstr "m³"
-
-#: lib/unit.vala:79
-msgid "British Gallons"
-msgstr "Galões ingleses"
-
-#: lib/unit.vala:79
-msgctxt "unit-symbols"
-msgid "imp_gallon,imp_gallons,imp_gal"
-msgstr "imp_gallon,imp_gallons,imp_gal"
-
-#: lib/unit.vala:80
-msgid "US Gallons"
-msgstr "Galões americanos"
-
-#: lib/unit.vala:80
-msgctxt "unit-symbols"
-msgid "gallon,gallons,gal"
-msgstr "galão,galões,gal"
-
-#: lib/unit.vala:81
-msgid "Liters"
-msgstr "Litros"
-
-#: lib/unit.vala:81
-msgctxt "unit-symbols"
-msgid "litre,litres,liter,liters,L"
-msgstr "litro,litros,l,L"
-
-# O quarto é uma unidade de volume usada no sistema imperial de unidades.
-#: lib/unit.vala:82
-msgid "US Quarts"
-msgstr "Quartos americanos"
-
-#: lib/unit.vala:82
-msgctxt "unit-symbols"
-msgid "quart,quarts,qt"
-msgstr "quarto,quartos,qt"
-
-#: lib/unit.vala:83
-msgid "British Pints"
-msgstr "Pintos britânicos"
-
-#: lib/unit.vala:83
-msgctxt "unit-symbols"
-msgid "imp_pint,imp_pints,imp_pt"
-msgstr "imp_pint,imp_pints,imp_pt"
-
-# Unidades de medidas,
-# fonte: http://www.edifique.arq.br/conversao_unidades.html
-#: lib/unit.vala:84
-msgid "US Pints"
-msgstr "Pintos americanos"
-
-#: lib/unit.vala:84
-msgctxt "unit-symbols"
-msgid "pint,pints,pt"
-msgstr "pinto,pintos,pt"
-
-# 250ml, igual xícara de chá. Comum no Canadá, na Austrália e Nova Zelândia. https://en.wikipedia.org/wiki/Cup_(unit)#Metric_cup
-#: lib/unit.vala:85
-msgid "Metric Cups"
-msgstr "Xícaras métricas"
-
-# x = xícara
-# xíc = xícara de chá (240ml = metric cup)
-# (https://fernando-almeida.comunidades.net/abreviacoes-de-medidas-de-culinaria)
-#: lib/unit.vala:85
-msgctxt "unit-symbols"
-msgid "cup,cups,cp"
-msgstr "cup,cups,cp,xíc"
-
-#: lib/unit.vala:86
-msgid "Milliliters"
-msgstr "Mililitros"
-
-#: lib/unit.vala:86
-msgctxt "unit-symbols"
-msgid "millilitre,millilitres,milliliter,milliliters,mL,cm³"
-msgstr "mililitro,mililitros,mL,ml,cm³"
-
-#: lib/unit.vala:87
-msgid "Microliters"
-msgstr "Microlitros"
-
-#: lib/unit.vala:87
-msgctxt "unit-symbols"
-msgid "mm³,μL,uL"
-msgstr "mm³,μL,uL"
-
-#: lib/unit.vala:88
-msgid "Tonnes"
-msgstr "Toneladas"
-
-#: lib/unit.vala:88
-msgctxt "unit-symbols"
-msgid "tonne,tonnes"
-msgstr "tonelada,toneladas"
-
-#: lib/unit.vala:89
-msgid "Kilograms"
-msgstr "Quilogramas"
-
-# Segundo publicação do Inmetro, cujo trecho diz "quilograma e centímetro, cujas grafias e pronúncias
-# permanecem aceitas até que as novas formas kilograma e centimetro sejam gradativamente assimiladas
-# no decorrer do tempo.", Disponível em: <http://www.inmetro.gov.br/inovacao/publicacoes/si_versao_final.pdf> --Enrico
-#: lib/unit.vala:89
-msgctxt "unit-symbols"
-msgid "kilogram,kilograms,kilogramme,kilogrammes,kg,kgs"
-msgstr "quilograma,quilogramas,kilograma,kilogramas,kg,kgs"
-
-#: lib/unit.vala:90
-msgid "Pounds"
-msgstr "Libras"
-
-#: lib/unit.vala:90
-msgctxt "unit-symbols"
-msgid "pound,pounds,lb,lbs"
-msgstr "libra,libras,lb,lbs"
-
-#: lib/unit.vala:91
-msgid "Ounces"
-msgstr "Onças"
-
-#: lib/unit.vala:91
-msgctxt "unit-symbols"
-msgid "ounce,ounces,oz"
-msgstr "onça,onças,oz"
-
-#: lib/unit.vala:92
-msgid "Troy Ounces"
-msgstr "Onças troy"
-
-#: lib/unit.vala:92
-msgctxt "unit-symbols"
-msgid "Troy ounce,Troy ounces,ozt"
-msgstr "Onça troy,Onças troy,ozt"
-
-#: lib/unit.vala:93
-msgid "Grams"
-msgstr "Gramas"
-
-#: lib/unit.vala:93
-msgctxt "unit-symbols"
-msgid "gram,grams,gramme,grammes,g"
-msgstr "grama,gramas,g"
-
-#: lib/unit.vala:94
-msgid "Milligrams"
-msgstr "Miligramas"
-
-# Segundo publicação do Inmetro, cujo trecho diz "quilograma e centímetro, cujas grafias e pronúncias
-# permanecem aceitas até que as novas formas kilograma e centimetro sejam gradativamente assimiladas
-# no decorrer do tempo.", Disponível em: <http://www.inmetro.gov.br/inovacao/publicacoes/si_versao_final.pdf> --Enrico
-#: lib/unit.vala:94
-msgctxt "unit-symbols"
-msgid "milligram,milligrams,milligramme,milligrammes,mg"
-msgstr "miligrama,miligramas,mg"
-
-#: lib/unit.vala:95
-msgid "Micrograms"
-msgstr "Microgramas"
-
-# Segundo publicação do Inmetro, cujo trecho diz "quilograma e centímetro, cujas grafias e pronúncias
-# permanecem aceitas até que as novas formas kilograma e centimetro sejam gradativamente assimiladas
-# no decorrer do tempo.", Disponível em: <http://www.inmetro.gov.br/inovacao/publicacoes/si_versao_final.pdf> --Enrico
-#: lib/unit.vala:95
-msgctxt "unit-symbols"
-msgid "microgram,micrograms,microgramme,microgrammes,μg,ug"
-msgstr "micrograma,microgramas,μg,ug"
-
-#: lib/unit.vala:96
-msgid "Stone"
-msgstr "Pedra"
-
-#: lib/unit.vala:96
-msgctxt "unit-symbols"
-msgid "stone,st,stones"
-msgstr "pedra,st,pedras"
-
-#: lib/unit.vala:97
-msgid "Centuries"
-msgstr "Séculos"
-
-#: lib/unit.vala:97
-msgctxt "unit-symbols"
-msgid "century,centuries"
-msgstr "século,séculos"
-
-#: lib/unit.vala:98
-msgid "Decades"
-msgstr "Décadas"
-
-#: lib/unit.vala:98
-msgctxt "unit-symbols"
-msgid "decade,decades"
-msgstr "década,décadas"
-
-#: lib/unit.vala:99
-msgid "Years"
-msgstr "Anos"
-
-#: lib/unit.vala:99
-msgctxt "unit-symbols"
-msgid "year,years"
-msgstr "ano,anos"
-
-#: lib/unit.vala:100
-msgid "Months"
-msgstr "Meses"
-
-#: lib/unit.vala:100
-msgctxt "unit-symbols"
-msgid "month,months"
-msgstr "mes,meses"
-
-#: lib/unit.vala:101
-msgid "Weeks"
-msgstr "Semanas"
-
-#: lib/unit.vala:101
-msgctxt "unit-symbols"
-msgid "week,weeks"
-msgstr "semana,semanas"
-
-#: lib/unit.vala:102
-msgid "Days"
-msgstr "Dias"
-
-#: lib/unit.vala:102
-msgctxt "unit-symbols"
-msgid "day,days"
-msgstr "dia,dias"
-
-#: lib/unit.vala:103
-msgid "Hours"
-msgstr "Horas"
-
-#: lib/unit.vala:103
-msgctxt "unit-symbols"
-msgid "hour,hours"
-msgstr "hora,horas"
-
-#: lib/unit.vala:104
-msgid "Minutes"
-msgstr "Minutos"
-
-#: lib/unit.vala:104
-msgctxt "unit-symbols"
-msgid "minute,minutes"
-msgstr "minuto,minutos"
-
-#: lib/unit.vala:105
-msgid "Seconds"
-msgstr "Segundos"
-
-#: lib/unit.vala:105
-msgctxt "unit-symbols"
-msgid "second,seconds,s"
-msgstr "segundo,segundos,s"
-
-#: lib/unit.vala:106
-msgid "Milliseconds"
-msgstr "Milissegundos"
-
-#: lib/unit.vala:106
-msgctxt "unit-symbols"
-msgid "millisecond,milliseconds,ms"
-msgstr "milissegundo,milissegundos,ms"
-
-#: lib/unit.vala:107
-msgid "Microseconds"
-msgstr "Microssegundos"
-
-#: lib/unit.vala:107
-msgctxt "unit-symbols"
-msgid "microsecond,microseconds,us,μs"
-msgstr "microssegundo,microssegundos,us,μs"
-
-#: lib/unit.vala:108
-msgid "Nanoseconds"
-msgstr "Nanossegundos"
-
-#: lib/unit.vala:108
-msgctxt "unit-symbols"
-msgid "nanosecond,nanoseconds,ns"
-msgstr "nanossegundo,nanossegundos,ns"
-
-#: lib/unit.vala:109
-msgid "Celsius"
-msgstr "Celsius"
-
-#: lib/unit.vala:109
-msgctxt "unit-symbols"
-msgid "degC,°C,˚C,C,c,Celsius,celsius"
-msgstr "degC,°C,˚C,C,c,Celsius,celsius"
-
-#: lib/unit.vala:110
-msgid "Fahrenheit"
-msgstr "Fahrenheit"
-
-#: lib/unit.vala:110
-msgctxt "unit-symbols"
-msgid "degF,°F,˚F,F,f,Fahrenheit,fahrenheit"
-msgstr "degF,°F,˚F,F,f,Fahrenheit,fahrenheit"
-
-#: lib/unit.vala:111
-msgid "Kelvin"
-msgstr "Kelvin"
-
-#: lib/unit.vala:111
-msgctxt "unit-symbols"
-msgid "k,K,Kelvin,kelvin"
-msgstr "k,K,Kelvin,kelvin"
-
-#: lib/unit.vala:112
-msgid "Rankine"
-msgstr "Rankine"
-
-#: lib/unit.vala:112
-msgctxt "unit-symbols"
-msgid "degR,°R,˚R,°Ra,˚Ra,r,R,Rankine,rankine"
-msgstr "degR,°R,˚R,°Ra,˚Ra,r,R,Rankine,rankine"
-
-#. We use IEC prefix for digital storage units. i.e. 1 kB = 1 KiloByte = 1000 bytes, and 1 KiB = 1 kibiByte = 1024 bytes
-#: lib/unit.vala:114
-msgid "Bits"
-msgstr "Bits"
-
-#: lib/unit.vala:114
-msgctxt "unit-symbols"
-msgid "bit,bits,b"
-msgstr "bit,bits,b"
-
-#: lib/unit.vala:115
-msgid "Bytes"
-msgstr "Bytes"
-
-#: lib/unit.vala:115
-msgctxt "unit-symbols"
-msgid "byte,bytes,B"
-msgstr "byte,bytes,B"
-
-#: lib/unit.vala:116
-msgid "Nibbles"
-msgstr "Nibbles"
-
-#: lib/unit.vala:116
-msgctxt "unit-symbols"
-msgid "nibble,nibbles"
-msgstr "nibble,nibbles"
-
-#. The SI symbol for kilo is k, however we also allow "KB" and "Kb", as they are widely used and accepted.
-#: lib/unit.vala:118
-msgid "Kilobits"
-msgstr "Kilobits"
-
-# As duas formas foram colocadas a fim de entrar em conformidade com publicação do Inmetro, disponível em: <http://www.inmetro.gov.br/inovacao/publicacoes/si_versao_final.pdf> -- Enrico
-#: lib/unit.vala:118
-msgctxt "unit-symbols"
-msgid "kilobit,kilobits,kb,Kb"
-msgstr "kilobit,kilobits,kb,Kb"
-
-#: lib/unit.vala:119
-msgid "Kilobytes"
-msgstr "Kilobytes"
-
-# As duas formas foram colocadas a fim de entrar em conformidade com publicação do Inmetro, disponível em: <http://www.inmetro.gov.br/inovacao/publicacoes/si_versao_final.pdf> -- Enrico
-#: lib/unit.vala:119
-msgctxt "unit-symbols"
-msgid "kilobyte,kilobytes,kB,KB"
-msgstr "kilobyte,kilobytes,kB,KB"
-
-#: lib/unit.vala:120
-msgid "Kibibits"
-msgstr "Kibibits"
-
-#: lib/unit.vala:120
-msgctxt "unit-symbols"
-msgid "kibibit,kibibits,Kib"
-msgstr "kibibit,kibibits,Kib"
-
-#: lib/unit.vala:121
-msgid "Kibibytes"
-msgstr "Kibibytes"
-
-#: lib/unit.vala:121
-msgctxt "unit-symbols"
-msgid "kibibyte,kibibytes,KiB"
-msgstr "kibibyte,kibibytes,KiB"
-
-#: lib/unit.vala:122
-msgid "Megabits"
-msgstr "Megabits"
-
-#: lib/unit.vala:122
-msgctxt "unit-symbols"
-msgid "megabit,megabits,Mb"
-msgstr "megabit,megabits,Mb"
-
-#: lib/unit.vala:123
-msgid "Megabytes"
-msgstr "Megabytes"
-
-#: lib/unit.vala:123
-msgctxt "unit-symbols"
-msgid "megabyte,megabytes,MB"
-msgstr "megabyte,megabytes,MB"
-
-#: lib/unit.vala:124
-msgid "Mebibits"
-msgstr "Mebibits"
-
-#: lib/unit.vala:124
-msgctxt "unit-symbols"
-msgid "mebibit,mebibits,Mib"
-msgstr "mebibit,mebibits,Mib"
-
-#: lib/unit.vala:125
-msgid "Mebibytes"
-msgstr "Mebibytes"
-
-#: lib/unit.vala:125
-msgctxt "unit-symbols"
-msgid "mebibyte,mebibytes,MiB"
-msgstr "mebibyte,mebibytes,MiB"
-
-#: lib/unit.vala:126
-msgid "Gigabits"
-msgstr "Gigabits"
-
-#: lib/unit.vala:126
-msgctxt "unit-symbols"
-msgid "gigabit,gigabits,Gb"
-msgstr "gigabit,gigabits,Gb"
-
-#: lib/unit.vala:127
-msgid "Gigabytes"
-msgstr "Gigabytes"
-
-#: lib/unit.vala:127
-msgctxt "unit-symbols"
-msgid "gigabyte,gigabytes,GB"
-msgstr "gigabyte,gigabytes,GB"
-
-#: lib/unit.vala:128
-msgid "Gibibits"
-msgstr "Gibibits"
-
-#: lib/unit.vala:128
-msgctxt "unit-symbols"
-msgid "gibibit,gibibits,Gib"
-msgstr "gibibit,gibibits,Gib"
-
-#: lib/unit.vala:129
-msgid "Gibibytes"
-msgstr "Gibibytes"
-
-#: lib/unit.vala:129
-msgctxt "unit-symbols"
-msgid "gibibyte,gibibytes,GiB"
-msgstr "gibibyte,gibibytes,GiB"
-
-#: lib/unit.vala:130
-msgid "Terabits"
-msgstr "Terabits"
-
-#: lib/unit.vala:130
-msgctxt "unit-symbols"
-msgid "terabit,terabits,Tb"
-msgstr "terabit,terabits,Tb"
-
-#: lib/unit.vala:131
-msgid "Terabytes"
-msgstr "Terabytes"
-
-#: lib/unit.vala:131
-msgctxt "unit-symbols"
-msgid "terabyte,terabytes,TB"
-msgstr "terabyte,terabytes,TB"
-
-#: lib/unit.vala:132
-msgid "Tebibits"
-msgstr "Tebibits"
-
-#: lib/unit.vala:132
-msgctxt "unit-symbols"
-msgid "tebibit,tebibits,Tib"
-msgstr "tebibit,tebibits,Tib"
-
-#: lib/unit.vala:133
-msgid "Tebibytes"
-msgstr "Tebibytes"
-
-#: lib/unit.vala:133
-msgctxt "unit-symbols"
-msgid "tebibyte,tebibytes,TiB"
-msgstr "tebibyte,tebibytes,TiB"
-
-#: lib/unit.vala:134
-msgid "Petabits"
-msgstr "Petabits"
-
-#: lib/unit.vala:134
-msgctxt "unit-symbols"
-msgid "petabit,petabits,Pb"
-msgstr "petabit,petabits,Pb"
-
-#: lib/unit.vala:135
-msgid "Petabytes"
-msgstr "Petabytes"
-
-#: lib/unit.vala:135
-msgctxt "unit-symbols"
-msgid "petabyte,petabytes,PB"
-msgstr "petabyte,petabytes,PB"
-
-#: lib/unit.vala:136
-msgid "Pebibits"
-msgstr "Pebibits"
-
-#: lib/unit.vala:136
-msgctxt "unit-symbols"
-msgid "pebibit,pebibits,Pib"
-msgstr "pebibit,pebibits,Pib"
-
-#: lib/unit.vala:137
-msgid "Pebibytes"
-msgstr "Pebibytes"
-
-#: lib/unit.vala:137
-msgctxt "unit-symbols"
-msgid "pebibyte,pebibytes,PiB"
-msgstr "pebibyte,pebibytes,PiB"
-
-#: lib/unit.vala:138
-msgid "Exabits"
-msgstr "Exabits"
-
-#: lib/unit.vala:138
-msgctxt "unit-symbols"
-msgid "exabit,exabits,Eb"
-msgstr "exabit,exabits,Eb"
-
-#: lib/unit.vala:139
-msgid "Exabytes"
-msgstr "Exabytes"
-
-#: lib/unit.vala:139
-msgctxt "unit-symbols"
-msgid "exabyte,exabytes,EB"
-msgstr "exabyte,exabytes,EB"
-
-#: lib/unit.vala:140
-msgid "Exbibits"
-msgstr "Exbibits"
-
-#: lib/unit.vala:140
-msgctxt "unit-symbols"
-msgid "exbibit,exbibits,Eib"
-msgstr "exbibit,exbibits,Eib"
-
-#: lib/unit.vala:141
-msgid "Exbibytes"
-msgstr "Exbibytes"
-
-#: lib/unit.vala:141
-msgctxt "unit-symbols"
-msgid "exbibyte,exbibytes,EiB"
-msgstr "exbibyte,exbibytes,EiB"
-
-#: lib/unit.vala:142
-msgid "Zettabits"
-msgstr "Zettabits"
-
-#: lib/unit.vala:142
-msgctxt "unit-symbols"
-msgid "zettabit,zettabits,Zb"
-msgstr "zettabit,zettabits,Zb"
-
-#: lib/unit.vala:143
-msgid "Zettabytes"
-msgstr "Zettabytes"
-
-#: lib/unit.vala:143
-msgctxt "unit-symbols"
-msgid "zettabyte,zettabytes,ZB"
-msgstr "zettabyte,zettabytes,ZB"
-
-#: lib/unit.vala:144
-msgid "Zebibits"
-msgstr "Zebibits"
-
-#: lib/unit.vala:144
-msgctxt "unit-symbols"
-msgid "zebibit,zebibits,Zib"
-msgstr "zebibit,zebibits,Zib"
-
-#: lib/unit.vala:145
-msgid "Zebibytes"
-msgstr "Zebibytes"
-
-#: lib/unit.vala:145
-msgctxt "unit-symbols"
-msgid "zebibyte,zebibytes,ZiB"
-msgstr "zebibyte,zebibytes,ZiB"
-
-#: lib/unit.vala:146
-msgid "Yottabits"
-msgstr "Yottabits"
-
-#: lib/unit.vala:146
-msgctxt "unit-symbols"
-msgid "yottabit,yottabits,Yb"
-msgstr "yottabit,yottabits,Yb"
-
-#: lib/unit.vala:147
-msgid "Yottabytes"
-msgstr "Yottabytes"
-
-#: lib/unit.vala:147
-msgctxt "unit-symbols"
-msgid "yottabyte,yottabytes,YB"
-msgstr "yottabyte,yottabytes,YB"
-
-#: lib/unit.vala:148
-msgid "Yobibits"
-msgstr "Yobibits"
-
-#: lib/unit.vala:148
-msgctxt "unit-symbols"
-msgid "yobibit,yobibits,Yib"
-msgstr "yobibit,yobibits,Yib"
-
-#: lib/unit.vala:149
-msgid "Yobibytes"
-msgstr "Yobibytes"
-
-#: lib/unit.vala:149
-msgctxt "unit-symbols"
-msgid "yobibyte,yobibytes,YiB"
-msgstr "yobibyte,yobibytes,YiB"
-
-#: lib/unit.vala:150
-msgid "Hertz"
-msgstr "Hertz"
-
-#: lib/unit.vala:150
-msgctxt "unit-symbols"
-msgid "hertz,Hz"
-msgstr "hertz,Hz"
-
-#: lib/unit.vala:151
-msgid "Kilohertz"
-msgstr "Quilohertz"
-
-#: lib/unit.vala:151
-msgctxt "unit-symbols"
-msgid "kilohertz,kHz"
-msgstr "quilohertz,quilo-hertz,kilohertz,kHZ"
-
-#: lib/unit.vala:152
-msgid "Megahertz"
-msgstr "Megahertz"
-
-#: lib/unit.vala:152
-msgctxt "unit-symbols"
-msgid "megahertz,MHz"
-msgstr "megahertz,MHz"
-
-#: lib/unit.vala:153
-msgid "Gigahertz"
-msgstr "Gigahertz"
-
-#: lib/unit.vala:153
-msgctxt "unit-symbols"
-msgid "gigahertz,GHz"
-msgstr "gigahertz,GHz"
-
-#: lib/unit.vala:154
-msgid "Terahertz"
-msgstr "Terahertz"
-
-#: lib/unit.vala:154
-msgctxt "unit-symbols"
-msgid "terahertz,THz"
-msgstr "terahertz,THz"
-
-#: lib/unit.vala:155
-msgid "Joules"
-msgstr "Joules"
-
-#: lib/unit.vala:155
-msgctxt "unit-symbols"
-msgid "Joule,J,joule,joules"
-msgstr "Joule,J,joule,joules"
-
-#: lib/unit.vala:156
-msgid "Kilojoules"
-msgstr "Kilojoules"
-
-#: lib/unit.vala:156
-msgctxt "unit-symbols"
-msgid "KJ,kilojoules,kilojoule"
-msgstr "KJ,kilojoules,kilojoule"
-
-#: lib/unit.vala:157
-msgid "Megajoules"
-msgstr "Megajoules"
-
-#: lib/unit.vala:157
-msgctxt "unit-symbols"
-msgid "MJ,megajoules,megajoule"
-msgstr "MJ,megajoules,megajoule"
-
-#: lib/unit.vala:158
-msgid "Kilowatt-Hours"
-msgstr "Quilowatt-hora"
-
-#: lib/unit.vala:158
-msgctxt "unit-symbols"
-msgid "kwh,kWh,kilowatt-hour,kilowatthour"
-msgstr "kwh,kWh,kilowatt-hora,kilowatthora"
-
-#: lib/unit.vala:159
-msgid "British Thermal Units"
-msgstr "Unidade termal britânca"
-
-#: lib/unit.vala:159
-msgctxt "unit-symbols"
-msgid "btu,BTU"
-msgstr "btu,BTU"
-
-#: lib/unit.vala:160
-msgid "Calories"
-msgstr "Calorias"
-
-#: lib/unit.vala:160
-msgctxt "unit-symbols"
-msgid "calories,calorie,cal"
-msgstr "calorias,caloria,cal"
-
-#: lib/unit.vala:161
-msgid "Kilocalories"
-msgstr "Quilocalorias"
-
-#: lib/unit.vala:161
-msgctxt "unit-symbols"
-msgid "kilocalories,kilocalorie,kcal"
-msgstr "quilocalorias,calorias,caloria,cal"
-
-#: lib/unit.vala:162
-msgid "Ergs"
-msgstr "Ergs"
-
-#: lib/unit.vala:162
-msgctxt "unit-symbols"
-msgid "ergs,erg"
-msgstr "ergs,erg"
-
-#: lib/unit.vala:163
-msgid "Electron Volts"
-msgstr "Elétron-volts"
-
-#: lib/unit.vala:163
-msgctxt "unit-symbols"
-msgid "electronvolt,electronvolts,ev"
-msgstr "electronvolt,electronvolts,ev"
-
-#: lib/unit.vala:164
-msgid "Foot-Pounds"
-msgstr "Pés-libras"
-
-#: lib/unit.vala:164
-msgctxt "unit-symbols"
-msgid "foot-pound,foot-pounds,ft-lb,ft-lbs"
-msgstr "pé-libra,pé-libras,ft-lb,ft-lbs"
-
-#: lib/unit.vala:165
-msgid "Pascals"
-msgstr "Pascais"
-
-#: lib/unit.vala:165
-msgctxt "unit-symbols"
-msgid "Pascal,pascal,Pa"
-msgstr "Pascal,pascal,Pa"
-
-#: lib/unit.vala:166
-msgid "Kilopascals"
-msgstr "Quilopascais"
-
-#: lib/unit.vala:166
-msgctxt "unit-symbols"
-msgid "Kilopascal,kilopascal,kPa"
-msgstr "Quilopascal,quilopascal,kPa"
-
-#: lib/unit.vala:167
-msgid "Hectopascals"
-msgstr "Hectopascais"
-
-#: lib/unit.vala:167
-msgctxt "unit-symbols"
-msgid "Hectopascal,hectopascal,hPa"
-msgstr "Hectopascal,hectopascal,hPa"
-
-#: lib/unit.vala:168
-msgid "Bars"
-msgstr "Bars"
-
-#: lib/unit.vala:168
-msgctxt "unit-symbols"
-msgid "Bar,bar"
-msgstr "Bar,bar"
-
-#: lib/unit.vala:169
-msgid "Standard Atmospheres"
-msgstr "Atmosfera padrão"
-
-#: lib/unit.vala:169
-msgctxt "unit-symbols"
-msgid "Standard Atmosphere,Standard atmosphere,standard atmosphere,Atm,atm"
-msgstr "Atmosfera Padrão,Atmosfera padrão,atmosfera padrão,Atm,atm"
-
-#: lib/unit.vala:170
-msgid "Millimeters of Mercury"
-msgstr "Milímetros de mercúrio"
-
-#: lib/unit.vala:170
-msgctxt "unit-symbols"
-msgid "Millimeter of Mercury,millimeter of mercury,mmHg"
-msgstr "Milímetro de mercúrio,milímetro de mercúrio,mmHg"
-
-#: lib/unit.vala:171
-msgid "Inches of Mercury"
-msgstr "Polegadas de mercúrio"
-
-#: lib/unit.vala:171
-msgctxt "unit-symbols"
-msgid "Inch of Mercury,inch of mercury,inHg"
-msgstr "Polegada de Mercúrio,Polegada de mercúrio,polegada de mercúrio,inHg"
-
-#: lib/unit.vala:172
-msgid "Pounds per Square Inch"
-msgstr "Libras por polegada quadrada"
-
-#: lib/unit.vala:172
-msgctxt "unit-symbols"
-msgid "Pound per Square Inch,pound per square inch,psi"
-msgstr ""
-"Libra por Polegada Quadrada,Libra por polegada quadrada,libra por polegada "
-"quadrada,psi"
-
-#: lib/unit.vala:174
-msgid "Currency"
-msgstr "Moeda"
-
-#: lib/unit.vala:183
-msgid "Number Base"
-msgstr "Base numérica"
-
-#: lib/unit.vala:184 src/buttons-programming.vala:168
-#: src/ui/buttons-programming.blp:2590
-msgid "Binary"
-msgstr "Binário"
-
-#: lib/unit.vala:185 src/buttons-programming.vala:173
-#: src/ui/buttons-programming.blp:2596
-msgid "Octal"
-msgstr "Octal"
-
-#: lib/unit.vala:186 src/buttons-programming.vala:178
-#: src/ui/buttons-programming.blp:2602
-msgid "Decimal"
-msgstr "Decimal"
-
-#: lib/unit.vala:187 src/buttons-programming.vala:183
-#: src/ui/buttons-programming.blp:2608
-msgid "Hexadecimal"
-msgstr "Hexadecimal"
-
-#: search-provider/search-provider.vala:200
-msgid "Open in Calculator"
-msgstr "Abrir na Calculadora"
-
-#: search-provider/search-provider.vala:233
-msgid "Result copied"
-msgstr "Resultado copiado"
-
-#: search-provider/search-provider.vala:234
-msgid "Result was copied successfully"
-msgstr "O resultado foi copiado com sucesso"
-
-#: src/buttons-advanced.vala:87 src/math-preferences.vala:134
+#: rust/roseus-calculator/src/main.rs:93
+msgid "About Roseus Calculator"
+msgstr "Sobre o Roseus Calculator"
+
+#: rust/roseus-calculator/src/panels.rs:35
+msgid "Advanced"
+msgstr "Avançado"
+
+#: rust/roseus-calculator/src/panels.rs:34
+msgid "Basic"
+msgstr "Básico"
+
+#: rust/roseus-calculator/src/equation.rs:442
+msgid "Bin"
+msgstr "Bin"
+
+#: rust/roseus-calculator/src/main.rs:83
+msgid "Clear"
+msgstr "Limpar"
+
+#: rust/roseus-calculator/src/panels.rs:39
+msgid "Conversion"
+msgstr "Conversão"
+
+#: rust/roseus-calculator/src/main.rs:81
+msgid "Copy"
+msgstr "Copiar"
+
+#: rust/roseus-calculator/src/equation.rs:445
+msgid "Dec"
+msgstr "Dec"
+
+#: rust/roseus-calculator/src/panels.rs:450
 msgid "Degrees"
 msgstr "Graus"
 
-#: src/buttons-advanced.vala:89
-#, c-format
-msgid "Angle Unit: %s"
-msgstr "Unidade de ângulo: %s"
+#: rust/roseus-calculator/src/main.rs:84
+msgid "Edit"
+msgstr "Editar"
 
-#: src/buttons-conversion.vala:125 src/buttons-conversion.vala:130
-#: src/buttons-conversion.vala:137 src/buttons-conversion.vala:142
-msgid "Not Available"
-msgstr "Não disponível"
+#: rust/roseus-calculator/src/panels.rs:36
+msgid "Financial"
+msgstr "Financeiro"
 
-#: src/buttons-programming.vala:205
-#, c-format
-msgid "%d-bit"
-msgid_plural "%d-bit"
-msgstr[0] "%d bit"
-msgstr[1] "%d bits"
+#: rust/roseus-calculator/src/panels.rs:452
+msgid "Gradians"
+msgstr "Grados"
 
-#. Translators: Do not translate possible mode names basic, advanced, financial, programming, keyboard and conversion
-#: src/gnome-calculator.vala:22
+#: rust/roseus-calculator/src/main.rs:92 rust/roseus-calculator/src/main.rs:94
+msgid "Help"
+msgstr "Ajuda"
+
+#: rust/roseus-calculator/src/equation.rs:444
+msgid "Hex"
+msgstr "Hex"
+
+#: rust/roseus-calculator/src/panels.rs:38
+msgid "Keyboard"
+msgstr "Teclado"
+
+#: rust/roseus-calculator/src/equation.rs:482
+msgid "Malformed expression"
+msgstr "Expressão mal formada"
+
+#: rust/roseus-calculator/src/main.rs:78
+msgid "Mode"
+msgstr "Modo"
+
+#: rust/roseus-calculator/src/main.rs:87
+msgid "New Window"
+msgstr "Nova janela"
+
+#: rust/roseus-calculator/src/equation.rs:443
+msgid "Oct"
+msgstr "Oct"
+
+#: rust/roseus-calculator/src/main.rs:82
+msgid "Paste"
+msgstr "Colar"
+
+#: data/org.roseus.Calculator.desktop.in:3
+#: data/org.roseus.Calculator.metainfo.xml.in:8
+msgid "Perform arithmetic, scientific or financial calculations"
+msgstr "Efetue cálculos aritméticos, científicos ou financeiros"
+
+#: rust/roseus-calculator/src/panels.rs:37
+msgid "Programming"
+msgstr "Programável"
+
+#: rust/roseus-calculator/src/main.rs:88
+msgid "Quit"
+msgstr "Sair"
+
+#: rust/roseus-calculator/src/panels.rs:451
+msgid "Radians"
+msgstr "Radianos"
+
+#: data/org.roseus.Calculator.metainfo.xml.in:7
+msgid "Roseus Calculator"
+msgstr "Roseus Calculator"
+
+#: data/org.roseus.Calculator.metainfo.xml.in:52
+msgid "The Roseus Project"
+msgstr "The Roseus Project"
+
+#: rust/roseus-calculator/src/panels.rs:441
 msgid ""
-"Start in given mode (basic, advanced, financial, programming, keyboard, "
-"conversion)"
-msgstr ""
-"Inicia no dado modo (basic, advanced, financial, programming, keyboard, "
-"conversion)"
+"Type directly. Enter or = solves, Esc clears, Ctrl+Backspace inserts ans."
+msgstr "Digite diretamente. Enter ou = resolve, Esc limpa, Ctrl+Backspace insere ans."
 
-#: src/gnome-calculator.vala:23
-msgid "Solve given equation"
-msgstr "Resolve a equação dada"
+#: rust/roseus-calculator/src/equation.rs:479
+msgid "Unknown conversion"
+msgstr "Conversão desconhecida"
 
-#: src/gnome-calculator.vala:24
-msgid "Start with given equation"
-msgstr "Inicia com a equação dada"
+#: rust/roseus-calculator/src/equation.rs:481
+msgid "Unknown exchange rate"
+msgstr "Taxa de câmbio desconhecida"
 
-#: src/gnome-calculator.vala:25
-msgid "Show release version"
-msgstr "Mostra a versão de lançamento"
+#: rust/roseus-calculator/src/equation.rs:478
+msgid "Unknown function"
+msgstr "Função desconhecida"
 
-#. Application Copyrights for the calculator authors
-#: src/gnome-calculator.vala:313
-#, c-format
-msgid "© 1986–%d The Calculator authors"
-msgstr "© 1986–%d Os autores da Calculadora"
+#: rust/roseus-calculator/src/equation.rs:480
+msgid "Unknown unit"
+msgstr "Unidade desconhecida"
 
-#. The translator credits. Please translate this with your name (s).
-#: src/gnome-calculator.vala:319
+#: rust/roseus-calculator/src/equation.rs:477
+msgid "Unknown variable"
+msgstr "Variável desconhecida"
+
+#: rust/roseus-calculator/src/main.rs:89
+msgid "Window"
+msgstr "Janela"
+
+#: data/org.roseus.Calculator.desktop.in:5
+msgid "calculation;arithmetic;scientific;financial;"
+msgstr "cálculo;cálculos;aritmético;científico;científica;financeiro;financeira;aritmética;"
+
+#: rust/roseus-calculator/src/window.rs:262
 msgid "translator-credits"
 msgstr ""
 "Alexandre Folle de Menezes <afmenez@terra.com.br>\n"
@@ -2625,1175 +214,2714 @@ msgstr ""
 "Samuel Schlemper <samuelschlemper2006@gmail.com>\n"
 "Juliano de Souza Camargo <julianosc@pm.me>"
 
-#: src/gnome-calculator.vala:323
-msgid "Exchange Rate Data Providers"
-msgstr "Provedores de dados de taxa de câmbio"
+#~ msgid "Calculator"
+#~ msgstr "Calculadora"
 
-#: src/gnome-calculator.vala:323
+#~ msgid ""
+#~ "Calculator is an application that solves mathematical equations. Though "
+#~ "it at first appears to be a simple calculator with only basic arithmetic "
+#~ "operations, you can switch into Advanced, Financial, or Programming mode "
+#~ "to find a surprising set of capabilities."
+#~ msgstr ""
+#~ "Calculadora é um aplicativo que resolve equações matemáticas. Embora a "
+#~ "princípio pareça ser uma calculadora simples com apenas operações "
+#~ "aritméticas básicas, você pode alternar para os modos avançado, "
+#~ "financeiro ou programador para encontrar um conjunto surpreendente de "
+#~ "recursos."
+
+#~ msgid ""
+#~ "The Advanced calculator supports many operations, including: logarithms, "
+#~ "factorials, trigonometric and hyperbolic functions, modulus division, "
+#~ "complex numbers, random number generation and prime factorization."
+#~ msgstr ""
+#~ "A calculadora avançada suporta diversas operações, incluindo: funções "
+#~ "logarítmicas, fatoriais, trigonométricas e hiperbólicas, divisão de "
+#~ "módulos, números complexos, geração de números aleatórios e fatoração de "
+#~ "números primos."
+
+#~ msgid ""
+#~ "Financial mode supports several computations, including periodic interest "
+#~ "rate, present and future value, double declining and straight line "
+#~ "depreciation, and many others."
+#~ msgstr ""
+#~ "Modo financeiro tem suporte a diversas computações, incluindo taxa de "
+#~ "juro periódica, valor presente e futuro, depreciação de declinação dupla "
+#~ "e linear, e muitos outros."
+
+#~ msgid ""
+#~ "Programming mode supports calculations using common bases (binary, octal, "
+#~ "decimal, and hexadecimal), bitwise operations, two’s complement, "
+#~ "character to character code conversion, and more."
+#~ msgstr ""
+#~ "Modo de programação tem suporte a conversão entre bases comuns (binário, "
+#~ "octal, decimal e hexadecimal), álgebra booleana, complementação de um e "
+#~ "de dois, conversão de caractere para código caractere e mais."
+
+#~ msgid ""
+#~ "Conversion mode supports conversions between common units, currencies and "
+#~ "number bases."
+#~ msgstr ""
+#~ "Modo de conversão suporta conversões entre unidades de medidas, moedas e "
+#~ "base aritmética."
+
+#~ msgid "Basic Mode"
+#~ msgstr "Modo básico"
+
+#~ msgid "Advanced Mode"
+#~ msgstr "Modo avançado"
+
+#~ msgid "Financial Mode"
+#~ msgstr "Modo financeiro"
+
+#~ msgid "Programming Mode"
+#~ msgstr "Modo programador"
+
+#~ msgid "Keyboard Mode"
+#~ msgstr "Modo teclado"
+
+#~ msgid "Conversion Mode"
+#~ msgstr "Modo de conversão"
+
+#~ msgid "The GNOME Project"
+#~ msgstr "O Projeto GNOME"
+
+#~ msgid "Persistent history tape"
+#~ msgstr "Histórico persistente"
+
+#~ msgid ""
+#~ "History entries saved across sessions as (equation, answer) pairs. "
+#~ "Written on window close. Cleared when the user clears history."
+#~ msgstr ""
+#~ "Histórico de entrada salvos entre seções como pares (equação, resposta). "
+#~ "Salvos ao fechar a janela. Apagados quando o usuário limpa o histórico."
+
+#~ msgid "Accuracy value"
+#~ msgstr "Valor de precisão"
+
+#~ msgid "The number of digits displayed after the numeric point"
+#~ msgstr "O número de dígitos exibidos após o ponto numérico"
+
+#~ msgid "Word size"
+#~ msgstr "Tamanho da palavra"
+
+#~ msgid "The size of the words used in bitwise operations"
+#~ msgstr "O tamanho das palavras usadas em operações bit a bit"
+
+#~ msgid "Numeric base"
+#~ msgstr "Base numérica"
+
+#~ msgid "The numeric base"
+#~ msgstr "A base numérica"
+
+#~ msgid "Group digits"
+#~ msgstr "Agrupar dígitos"
+
+#~ msgid "Indicates whether digits are grouped in large numbers."
+#~ msgstr "Indica se os dígitos são agrupados em números grandes."
+
+#~ msgid "Show trailing zeroes"
+#~ msgstr "Mostrar zeros à direita"
+
+#~ msgid ""
+#~ "Indicates whether any trailing zeroes after the numeric point should be "
+#~ "shown in the display value."
+#~ msgstr ""
+#~ "Indica se quaisquer zeros à direita após o ponto numérico (a vírgula) "
+#~ "devem ser mostrados no valor de exibição."
+
+#~ msgid "Number format"
+#~ msgstr "Formato do número"
+
+#~ msgid "The format to display numbers in"
+#~ msgstr "O formato para exibir número em"
+
+#~ msgid "Angle units"
+#~ msgstr "Unidades de ângulo"
+
+#~ msgid "The angle units to use"
+#~ msgstr "As unidades de ângulo para uso"
+
+#~ msgid "Currency update interval"
+#~ msgstr "Intervalo de atualização da moeda"
+
+#~ msgid ""
+#~ "How often the currency exchange rates should be updated. A value of 0 "
+#~ "means the currency exchange rates won't be fetched from the network at "
+#~ "all."
+#~ msgstr ""
+#~ "Com que frequência as taxas de câmbio devem ser atualizadas. Um valor de "
+#~ "0 significa que as taxas de câmbio não serão obtidas da rede de forma "
+#~ "alguma."
+
+#~ msgid "Currency display"
+#~ msgstr "Exibir moedas"
+
+#~ msgid ""
+#~ "Indicates whether to show currency code, currency name or both of them in "
+#~ "the converter."
+#~ msgstr ""
+#~ "Indica se será exibido o código monetário, nome da moeda ou ambos no "
+#~ "conversor."
+
+#~ msgid "Enabled completions"
+#~ msgstr "Autocompletar ativado"
+
+#~ msgid ""
+#~ "The types of completion proposals to be shown in the auto-completion list."
+#~ msgstr ""
+#~ "Os tipos de propostas de preenchimento a serem mostrados na lista de "
+#~ "autocompletar."
+
+#~ msgid "Favorite currencies"
+#~ msgstr "Moedas favoritas"
+
+#~ msgid "The favorite currencies to be shown at the top of the currency list."
+#~ msgstr "As moedas favoritas são exibidas no topo da lista de moedas."
+
+#~ msgid "Button mode"
+#~ msgstr "Modo botão"
+
+#~ msgid "The button mode"
+#~ msgstr "O modo botão"
+
+#~ msgid "Unit category"
+#~ msgstr "Categoria da unidade"
+
+#~ msgid "Currently selected unit category in the converter"
+#~ msgstr "Categoria de unidade atualmente selecionada no conversor"
+
+#~ msgid "Source units"
+#~ msgstr "Unidades de origem"
+
+#~ msgid "Currently selected source units in the converter"
+#~ msgstr "Unidades de origem atualmente selecionadas no conversor"
+
+#~ msgid "Target units"
+#~ msgstr "Unidades alvo"
+
+#~ msgid "Currently selected target units in the converter"
+#~ msgstr "Unidades alvo atualmente selecionada no conversor"
+
+#~ msgid "Internal precision"
+#~ msgstr "Precisão interna"
+
+#~ msgid "The internal precision used with the MPFR library"
+#~ msgstr "A precisão interna usada com a biblioteca MPFR"
+
+#~ msgid "Window position"
+#~ msgstr "Posição da janela"
+
+#~ msgid "Window position (x and y) of the last closed window."
+#~ msgstr "Posição de janela (x e y) da última janela fechada."
+
+#~ msgid "Window maximized"
+#~ msgstr "Janela maximizada"
+
+#~ msgid "Whether the last closed window was maximized."
+#~ msgstr "Se a última janela fechada foi maximizada."
+
+#~ msgid "Window size"
+#~ msgstr "Tamanho da janela"
+
+#~ msgid "Window size (width and height) of the last closed window."
+#~ msgstr "Tamanho da janela (largura e altura) da última janela fechada."
+
+#~ msgid "UAE Dirham"
+#~ msgstr "Dirham dos Emirados Árabes Unidos"
+
+#~ msgid "Armenian Dram"
+#~ msgstr "Dram arménio"
+
+#~ msgid "Argentine Peso"
+#~ msgstr "Peso argentino"
+
+#~ msgid "Australian Dollar"
+#~ msgstr "Dólar australiano"
+
+#~ msgid "Bangladeshi Taka"
+#~ msgstr "Taka de Bangladesh"
+
+#~ msgid "Bahraini Dinar"
+#~ msgstr "Dinar do Bahrein"
+
+# Dólar de Brunei ou Dólar bruneíno é a unidade monetária utilizada em Brunei desde 1967.
+#~ msgid "Brunei Dollar"
+#~ msgstr "Dólar de Brunei"
+
+#~ msgid "Brazilian Real"
+#~ msgstr "Real brasileiro"
+
+# Segundo o Google:
+# 1 pula de Botsuana = 0,252181929 reais
+#~ msgid "Botswana Pula"
+#~ msgstr "Pula de Botsuana"
+
+#~ msgid "Canadian Dollar"
+#~ msgstr "Dólar canadense"
+
+#~ msgid "Swiss Franc"
+#~ msgstr "Franco suíço"
+
+#~ msgid "Chilean Peso"
+#~ msgstr "Peso chileno"
+
+#~ msgid "Chinese Yuan"
+#~ msgstr "Yuan chinês"
+
+#~ msgid "Colombian Peso"
+#~ msgstr "Peso colombiano"
+
+#~ msgid "Czech Koruna"
+#~ msgstr "Coroa tcheca"
+
+#~ msgid "Danish Krone"
+#~ msgstr "Coroa dinamarquesa"
+
+# O Dinar argelino é a atual unidade monetária da Argélia. Seu código internacional é DZD. Fonte: http://pt.wikipedia.org/wiki/Dinar_argelino
+#~ msgid "Algerian Dinar"
+#~ msgstr "Dinar argelino"
+
+#~ msgid "Egyptian Pound"
+#~ msgstr "Libra egípcia"
+
+#~ msgid "Euro"
+#~ msgstr "Euro"
+
+#~ msgid "British Pound Sterling"
+#~ msgstr "Libra esterlina britânica"
+
+#~ msgid "Hong Kong Dollar"
+#~ msgstr "Dólar de Hong Kong"
+
+#~ msgid "Hungarian Forint"
+#~ msgstr "Florim húngaro"
+
+#~ msgid "Indonesian Rupiah"
+#~ msgstr "Rúpia indonésia"
+
+# Fonte: http://pt.wikipedia.org/wiki/Novo_shekel_israelense
+#~ msgid "Israeli New Shekel"
+#~ msgstr "Novo Shekel israelense"
+
+#~ msgid "Indian Rupee"
+#~ msgstr "Rúpia indiana"
+
+#~ msgid "Iranian Rial"
+#~ msgstr "Rial iraniano"
+
+#~ msgid "Icelandic Krona"
+#~ msgstr "Coroa islandesa"
+
+#~ msgid "Japanese Yen"
+#~ msgstr "Iene (yen) japonês"
+
+#~ msgid "Jamaican Dollar"
+#~ msgstr "Dólar jamaicano"
+
+#~ msgid "South Korean Won"
+#~ msgstr "Won sul-coreano"
+
+#~ msgid "Kuwaiti Dinar"
+#~ msgstr "Dinar kuwaitiano"
+
+#~ msgid "Kazakhstani Tenge"
+#~ msgstr "Tenge do Cazaquistão"
+
+#~ msgid "Sri Lankan Rupee"
+#~ msgstr "Rúpia Sri Lanka (cingalesa)"
+
+#~ msgid "Libyan Dinar"
+#~ msgstr "Dinar da Líbia"
+
+#~ msgid "Mauritian Rupee"
+#~ msgstr "Rúpia da Mauritânia"
+
+#~ msgid "Mexican Peso"
+#~ msgstr "Peso mexicano"
+
+#~ msgid "Malaysian Ringgit"
+#~ msgstr "Ringgit da Malásia"
+
+# O Dinar argelino é a atual unidade monetária da Argélia. Seu código internacional é DZD. Fonte: http://pt.wikipedia.org/wiki/Dinar_argelino
+#~ msgid "Nigerian Naira"
+#~ msgstr "Naira nigeriana"
+
+#~ msgid "Norwegian Krone"
+#~ msgstr "Coroa norueguesa"
+
+#~ msgid "Nepalese Rupee"
+#~ msgstr "Rúpia nepalesa"
+
+#~ msgid "New Zealand Dollar"
+#~ msgstr "Dólar da Nova Zelândia"
+
+# Baseado na lista de moedas do Banco Central do Brasil, referência: http://www4.bcb.gov.br/pec/taxas/batch/tabmoedas.asp?id=tabmoeda
+#~ msgid "Omani Rial"
+#~ msgstr "Rial de Omã"
+
+#~ msgid "Peruvian Nuevo Sol"
+#~ msgstr "Novo sol peruano"
+
+#~ msgid "Philippine Peso"
+#~ msgstr "Peso filipino"
+
+#~ msgid "Pakistani Rupee"
+#~ msgstr "Rúpia paquistanesa"
+
+#~ msgid "Polish Złoty"
+#~ msgstr "Zloty polonês"
+
+# Referência: http://www.portalsaofrancisco.com.br/alfa/catar/catar.php
+#~ msgid "Qatari Riyal"
+#~ msgstr "Rial de Catar"
+
+#~ msgid "New Romanian Leu"
+#~ msgstr "Novo leu romeno"
+
+#~ msgid "Russian Ruble"
+#~ msgstr "Rublo russo"
+
+# O dinar sérvio é a moeda nacional da Sérvia. Seu código internacional é CSD. Fonte: https://pt.wikipedia.org/wiki/Dinar_sérvio
+#~ msgid "Serbian Dinar"
+#~ msgstr "Dinar sérvio"
+
+#~ msgid "Saudi Riyal"
+#~ msgstr "Rial saudita"
+
+#~ msgid "Swedish Krona"
+#~ msgstr "Coroa sueca"
+
+#~ msgid "Singapore Dollar"
+#~ msgstr "Dólar de Cingapura"
+
+#~ msgid "Thai Baht"
+#~ msgstr "Baht tailandês"
+
+#~ msgid "Tunisian Dinar"
+#~ msgstr "Dinar tunisiano"
+
+#~ msgid "Turkish Lira"
+#~ msgstr "Lira turca"
+
+# Referência: http://pt.wikipedia.org/wiki/Dólar_de_Trindade_e_Tobago
+#~ msgid "T&T Dollar"
+#~ msgstr "Dólar de Trindade e Tobago"
+
+#~ msgid "New Taiwan Dollar"
+#~ msgstr "Novo dólar taiwanês"
+
+#~ msgid "Ukrainian Hryvnia"
+#~ msgstr "Grívnia ucraniano"
+
+# Fonte: http://economia.uol.com.br/cotacoes/
+#~ msgid "US Dollar"
+#~ msgstr "Dólar americano"
+
+#~ msgid "Uruguayan Peso"
+#~ msgstr "Peso uruguaio"
+
+#~ msgid "Vietnamese Dong"
+#~ msgstr "Dongue vietnamita "
+
+# https://pt.wikipedia.org/wiki/Franco_CFA_da_%C3%81frica_Central
+#~ msgid "Central African CFA Franc"
+#~ msgstr "Franco CFA da África Central"
+
+# https://pt.wikipedia.org/wiki/Franco_CFA_da_%C3%81frica_Ocidental
+#~ msgid "West African CFA Franc"
+#~ msgstr "Franco CFA da África Ocidental"
+
+#~ msgid "South African Rand"
+#~ msgstr "Rand sul-africano"
+
+#~ msgid "Missing digits after minus sign"
+#~ msgstr "Faltando dígitos após o sinal de menos"
+
+#~ msgid "Missing second symbol (″)"
+#~ msgstr "Faltando símbolo de segundos (″)"
+
+#~ msgid "Missing minute symbol (′)"
+#~ msgstr "Faltando símbolo de minutos (′)"
+
+#~ msgid "Missing digits after decimal point"
+#~ msgstr "Faltando dígitos depois do ponto decimal"
+
+#~ msgid "in"
+#~ msgstr "em"
+
+#~ msgid "to"
+#~ msgstr "para"
+
 #, c-format
-msgid "Exchange rates data by %s"
-msgstr "Dados de taxas de câmbio por %s"
-
-#: src/gnome-calculator.vala:331
-msgid "Close All?"
-msgstr "Fechar tudo?"
-
-#: src/gnome-calculator.vala:331
-msgid "Are you sure you want to close all open windows?"
-msgstr "Tem certeza que você deseja fechar todas as janelas abertas?"
-
-#: src/gnome-calculator.vala:332 src/ui/buttons-financial.blp:897
-#: src/ui/buttons-financial.blp:953 src/ui/buttons-financial.blp:1009
-#: src/ui/buttons-financial.blp:1065 src/ui/buttons-financial.blp:1115
-#: src/ui/buttons-financial.blp:1171 src/ui/buttons-financial.blp:1227
-#: src/ui/buttons-financial.blp:1283 src/ui/buttons-financial.blp:1339
-#: src/ui/buttons-financial.blp:1401 src/ui/buttons-programming.blp:2563
-msgid "_Cancel"
-msgstr "_Cancelar"
-
-#: src/gnome-calculator.vala:333
-msgid "Close _All"
-msgstr "Fechar tod_as"
-
-#: src/math-converter.vala:608 src/math-converter.vala:626
-msgid "Error"
-msgstr "Erro"
-
-#: src/math-display.vala:691
-msgid "Defined Functions"
-msgstr "Funções definidas"
-
-#: src/math-display.vala:739
-msgid "Built-in Keywords"
-msgstr "Palavras-chave embutidas"
-
-#: src/math-display.vala:791
-msgid "Defined Currencies"
-msgstr "Moedas definidas"
-
-#: src/math-display.vala:840
-msgid "Defined Variables"
-msgstr "Variáveis definidas"
-
-#: src/math-function-popover.vala:185
-msgid "Can not use defined variable or constant names"
-msgstr "Não pode usar variável definida ou nomes de constantes"
-
-#: src/math-function-popover.vala:189
-msgid "Can not use built-in function or operator names"
-msgstr "Não pode usar funções embutidas ou nomes de operadores"
-
-#: src/math-function-popover.vala:192
-msgid "Function name can not start with a digit"
-msgstr "O nome da função não pode começar com um dígito"
-
-#: src/math-function-popover.vala:195
-msgid "Function name can only contain digits, letters and underscores"
-msgstr "O nome da função pode conter apenas dígitos, letras e sublinhados"
-
-#: src/math-popover.vala:116
-msgid "Edit"
-msgstr "Editar"
-
-#: src/math-popover.vala:126
-msgid "Delete"
-msgstr "Excluir"
-
-#: src/math-preferences.vala:147 src/ui/buttons-programming.blp:2618
-msgid "8-bit"
-msgstr "8 bits"
-
-#: src/math-preferences.vala:149 src/ui/buttons-programming.blp:2624
-msgid "16-bit"
-msgstr "16 bits"
-
-#: src/math-preferences.vala:151 src/ui/buttons-programming.blp:2630
-msgid "32-bit"
-msgstr "32 bits"
-
-#: src/math-preferences.vala:153 src/ui/buttons-programming.blp:2636
-msgid "64-bit"
-msgstr "64 bits"
-
-#: src/math-preferences.vala:162
-msgid "Never"
-msgstr "Nunca"
-
-#: src/math-preferences.vala:164
-msgid "Daily"
-msgstr "Diariamente"
-
-#: src/math-preferences.vala:166
-msgid "Weekly"
-msgstr "Semanalmente"
-
-#: src/math-preferences.vala:175
-msgid "Currency Code"
-msgstr "Código da moeda"
-
-#: src/math-preferences.vala:177
-msgid "Currency Name"
-msgstr "Nome da moeda"
-
-#: src/math-preferences.vala:179
-msgid "Both"
-msgstr "Ambos"
-
-#: src/math-variable-popover.vala:216
-msgid "Can not use defined function or operator names"
-msgstr "Não pode usar uma função definida ou nomes de operação"
-
-#: src/math-variable-popover.vala:219
-msgid "Can not use built-in variable or constant names"
-msgstr "Não pode usar a variável embutida ou nomes de constantes"
-
-#: src/math-variable-popover.vala:222
-msgid "Variable name can not start with a digit"
-msgstr "O nome da variável não pode começar com um dígito"
-
-#: src/math-variable-popover.vala:225
-msgid "Variable name can only contain digits, letters and underscores"
-msgstr "O nome da variável pode conter apenas dígitos, letras e sublinhados"
-
-#: src/math-window.vala:140
-msgid "Basic"
-msgstr "Básico"
-
-#: src/math-window.vala:146
-msgid "Advanced"
-msgstr "Avançado"
-
-#: src/math-window.vala:152 src/ui/math-window.blp:152
-msgid "Financial"
-msgstr "Financeiro"
-
-#: src/math-window.vala:164
-msgid "Keyboard"
-msgstr "Teclado"
-
-#: src/math-window.vala:170
-msgid "Conversion"
-msgstr "Conversão"
-
-#: src/ui/buttons-advanced.blp:76 src/ui/buttons-basic.blp:21
-#: src/ui/buttons-conversion.blp:21 src/ui/buttons-financial.blp:76
-#: src/ui/buttons-programming.blp:1373
-msgid "Clear Display [Escape]"
-msgstr "Limpar o visor [Tecla Esc]"
-
-#: src/ui/buttons-advanced.blp:92 src/ui/buttons-basic.blp:37
-#: src/ui/buttons-financial.blp:92 src/ui/buttons-programming.blp:1389
-msgid "Superscript Mode [Ctrl]"
-msgstr "Modo sobrescrito [Ctrl]"
-
-#: src/ui/buttons-advanced.blp:109 src/ui/buttons-basic.blp:54
-#: src/ui/buttons-financial.blp:109 src/ui/buttons-programming.blp:1406
-msgid "Subscript Mode [Alt]"
-msgstr "Modo subscrito [Alt]"
-
-#. Translators: The label on the memory button
-#: src/ui/buttons-advanced.blp:300 src/ui/buttons-basic.blp:245
-#: src/ui/buttons-financial.blp:300 src/ui/buttons-programming.blp:1705
-msgid "x"
-msgstr "x"
-
-#: src/ui/buttons-advanced.blp:303 src/ui/buttons-basic.blp:248
-#: src/ui/buttons-financial.blp:303 src/ui/buttons-programming.blp:1708
-msgid "Variables and Constants"
-msgstr "Variáveis e constantes"
-
-#: src/ui/buttons-advanced.blp:320 src/ui/buttons-basic.blp:265
-#: src/ui/buttons-financial.blp:320 src/ui/buttons-programming.blp:1725
-msgid "Additional Functions"
-msgstr "Funções adicionais"
-
-#: src/ui/buttons-advanced.blp:336 src/ui/buttons-basic.blp:281
-#: src/ui/buttons-financial.blp:336 src/ui/buttons-programming.blp:1741
-msgid "Divide [/]"
-msgstr "Dividir [/]"
-
-#: src/ui/buttons-advanced.blp:353 src/ui/buttons-basic.blp:298
-#: src/ui/buttons-financial.blp:353 src/ui/buttons-programming.blp:1758
-msgid "Multiply [*]"
-msgstr "Multiplicar [*]"
-
-#: src/ui/buttons-advanced.blp:370 src/ui/buttons-basic.blp:315
-#: src/ui/buttons-financial.blp:370 src/ui/buttons-programming.blp:1775
-msgid "Subtract [-]"
-msgstr "Subtrair [-]"
-
-#: src/ui/buttons-advanced.blp:386 src/ui/buttons-basic.blp:331
-#: src/ui/buttons-financial.blp:386 src/ui/buttons-programming.blp:1791
-msgid "Add [+]"
-msgstr "Adicionar [+]"
-
-#: src/ui/buttons-advanced.blp:420 src/ui/buttons-basic.blp:365
-#: src/ui/buttons-financial.blp:420 src/ui/buttons-programming.blp:1825
-msgid "Percentage [%]"
-msgstr "Porcentagem [%]"
-
-#: src/ui/buttons-advanced.blp:437 src/ui/buttons-basic.blp:382
-#: src/ui/buttons-financial.blp:437 src/ui/buttons-programming.blp:1842
-msgid "Group [()]"
-msgstr "Grupo [()]"
-
-#. Translators: Label on the solve button (clicking this solves the displayed calculation)
-#: src/ui/buttons-advanced.blp:453 src/ui/buttons-basic.blp:398
-#: src/ui/buttons-financial.blp:453 src/ui/buttons-programming.blp:1858
-msgid "="
-msgstr "="
-
-#: src/ui/buttons-advanced.blp:455 src/ui/buttons-basic.blp:400
-#: src/ui/buttons-financial.blp:455 src/ui/buttons-programming.blp:1860
-msgid "Calculate Result"
-msgstr "Calcula o resultado"
-
-#: src/ui/buttons-advanced.blp:483 src/ui/buttons-financial.blp:483
-#: src/ui/buttons-programming.blp:1888
-msgid "Inverse Modifier [Shift]"
-msgstr "Modificador inverso [Shift]"
-
-#: src/ui/buttons-advanced.blp:720 src/ui/buttons-financial.blp:498
-#: src/ui/buttons-programming.blp:2085
-msgid "Square [Ctrl+2]"
-msgstr "Quadrado [Ctrl+2]"
-
-#: src/ui/buttons-advanced.blp:742 src/ui/buttons-financial.blp:520
-#: src/ui/buttons-programming.blp:2107
-msgid "Square Root [Ctrl+R]"
-msgstr "Raiz quadrada [Ctrl+R]"
-
-#: src/ui/buttons-advanced.blp:760 src/ui/buttons-advanced.blp:827
-#: src/ui/buttons-financial.blp:538 src/ui/buttons-programming.blp:2125
-#: src/ui/buttons-programming.blp:2192
-msgid "Exponent [^ or **]"
-msgstr "Expoente [^ ou **]"
-
-#: src/ui/buttons-advanced.blp:782 src/ui/buttons-financial.blp:560
-#: src/ui/buttons-programming.blp:2147
-msgid "Nth Root"
-msgstr "Raiz enésima"
-
-#: src/ui/buttons-advanced.blp:851 src/ui/buttons-financial.blp:585
-#: src/ui/buttons-programming.blp:2216
-msgid "Common Logarithm"
-msgstr "Logaritmo comum"
-
-#: src/ui/buttons-advanced.blp:868 src/ui/buttons-financial.blp:602
-#: src/ui/buttons-programming.blp:2233
-msgid "Base-10 Exponential"
-msgstr "Exponencial base-10"
-
-#: src/ui/buttons-advanced.blp:909 src/ui/buttons-financial.blp:643
-msgid "Natural Exponential"
-msgstr "Expoente natural"
-
-#: src/ui/buttons-advanced.blp:999
-msgid "Inverse [Ctrl+I]"
-msgstr "Inverso [Ctrl+I]"
-
-#: src/ui/buttons-advanced.blp:1020
-msgid "Round [[]]"
-msgstr "Arredondar [[]]"
-
-#: src/ui/buttons-advanced.blp:1041 src/ui/buttons-programming.blp:2406
-msgid "Absolute Value [||]"
-msgstr "Valor absoluto [||]"
-
-#: src/ui/buttons-advanced.blp:1062 src/ui/buttons-programming.blp:2427
-msgid "Factorial [!]"
-msgstr "Fatorial [!]"
-
-#: src/ui/buttons-advanced.blp:1099 src/ui/buttons-conversion.blp:521
-msgid "Pi [Ctrl+P]"
-msgstr "Pi [Ctrl+P]"
-
-#: src/ui/buttons-advanced.blp:1133
-msgid "Imaginary Unit"
-msgstr "Unidade imaginária"
-
-#: src/ui/buttons-advanced.blp:1150
-msgid "Factorize [Ctrl+F]"
-msgstr "Fatorar [Ctrl+F]"
-
-#: src/ui/buttons-conversion.blp:37
-msgid "Switch Conversion Units"
-msgstr "Mudar unidades de conversão"
-
-#: src/ui/buttons-conversion.blp:53 src/ui/math-display.blp:45
-msgid "Backspace"
-msgstr "Backspace"
-
-#: src/ui/buttons-conversion.blp:510
-msgid "Degrees, Minutes, Seconds"
-msgstr "Graus, Minutos, Segundos"
-
-#: src/ui/buttons-conversion.blp:533
-msgid "Change Sign"
-msgstr "Alterar sinal"
-
-#: src/ui/buttons-conversion.blp:544 src/ui/buttons-conversion.blp:569
-msgid "Exchange Rate Details"
-msgstr "Detalhes da taxas de câmbio"
-
-#: src/ui/buttons-conversion.blp:575 src/ui/buttons-conversion.blp:600
-msgid "Updated"
-msgstr "Atualizado"
-
-#: src/ui/buttons-conversion.blp:583 src/ui/buttons-conversion.blp:608
-msgid "Source"
-msgstr "Origem"
-
-#: src/ui/buttons-conversion.blp:625
-msgid "_Refresh Rates"
-msgstr "_Atualizar taxas"
-
-#. Translators: Calculates the number of compounding periods necessary to increase an investment of present value pv to a future value of fv, at a fixed interest rate of int per compounding period. See also: http://en.wikipedia.org/wiki/Compound_interest
-#: src/ui/buttons-financial.blp:669
-msgid "Ctrm"
-msgstr "Ctrm"
-
-#. Translators: Title of Compounding Term dialog
-#: src/ui/buttons-financial.blp:672 src/ui/buttons-financial.blp:887
-msgid "Compounding Term"
-msgstr "Prazo composto"
+#~ msgid "Function “%s” is missing arguments"
+#~ msgstr "A função “%s” está faltando argumentos"
+
+#~ msgid "The zeroth root of a number is undefined"
+#~ msgstr "A raiz de zero de um número é indefinida"
+
+#~ msgid "Mathematics"
+#~ msgstr "Matemática"
+
+#~ msgid "Euler’s Number"
+#~ msgstr "Número de Euler"
+
+#~ msgid "Pi"
+#~ msgstr "Pi"
+
+#~ msgid "Tau"
+#~ msgstr "Tau"
+
+#~ msgid "Golden Ratio"
+#~ msgstr "Proporção áurea"
+
+#~ msgid "Electromagnetism"
+#~ msgstr "Eletromagnetismo"
+
+#~ msgid "Light Speed"
+#~ msgstr "Velocidade da luz"
+
+#~ msgid "Elementary Charge"
+#~ msgstr "Carga elementar"
+
+#~ msgid "Impedance of Vacuum"
+#~ msgstr "Impedância no vácuo"
+
+#~ msgid "Permeability of Vacuum"
+#~ msgstr "Permeabilidade no vácuo"
+
+#~ msgid "Permittivity of Vacuum"
+#~ msgstr "Permissividade no vácuo"
+
+#~ msgid "Atomic & Nuclear"
+#~ msgstr "Atômico e nuclear"
+
+#~ msgid "Planck’s Constant"
+#~ msgstr "Constante de Planck"
+
+#~ msgid "Fine-Structure Constant"
+#~ msgstr "Constante de estrutura fina"
+
+#~ msgid "Electron Mass"
+#~ msgstr "Massa do elétron"
+
+#~ msgid "Proton Mass"
+#~ msgstr "Massa do próton"
+
+#~ msgid "Thermodynamics"
+#~ msgstr "Termodinâmica"
+
+#~ msgid "Boltzmann Constant"
+#~ msgstr "Constante de Boltzmann"
+
+#~ msgid "Atomic Mass Unit"
+#~ msgstr "Unidade de massa atômica"
+
+#~ msgid "Molar Gas Constant"
+#~ msgstr "Constante molar dos gases"
+
+#~ msgid "Stefan-Boltzmann Constant"
+#~ msgstr "Constante de Stefan-Boltzmann"
+
+#~ msgid "Avogadro’s Number"
+#~ msgstr "Constante de Avogadro"
+
+#~ msgid "Gravitation"
+#~ msgstr "Gravidade"
+
+#~ msgid "Gravitational Constant"
+#~ msgstr "Constante gravitacional"
+
+#~ msgid "Earth Acceleration"
+#~ msgstr "Aceleração da Terra"
+
+#~ msgid "Error: the number of periods must be positive"
+#~ msgstr "Erro: o número de períodos deve ser positivo"
+
+#~ msgid "Trigonometry"
+#~ msgstr "Trigonometria"
+
+#~ msgid "Sine"
+#~ msgstr "Seno"
+
+#~ msgid "Cosine"
+#~ msgstr "Cosseno"
+
+#~ msgid "Tangent"
+#~ msgstr "Tangente"
+
+#~ msgid "Inverse Sine"
+#~ msgstr "Inversa do seno"
+
+#~ msgid "Inverse Cosine"
+#~ msgstr "Inversa do cosseno"
+
+#~ msgid "Inverse Tangent"
+#~ msgstr "Inversa da tangente"
+
+#~ msgid "Hyperbolic Sine"
+#~ msgstr "Seno hiperbólico"
+
+#~ msgid "Hyperbolic Cosine"
+#~ msgstr "Cosseno hiperbólico"
+
+#~ msgid "Hyperbolic Tangent"
+#~ msgstr "Tangente hiperbólica"
+
+#~ msgid "Inverse Hyperbolic Sine"
+#~ msgstr "Inversa do seno hiperbólico"
+
+#~ msgid "Inverse Hyperbolic Cosine"
+#~ msgstr "Inversa do cosseno hiperbólico"
+
+#~ msgid "Inverse Hyperbolic Tangent"
+#~ msgstr "Inversa da tangente hiperbólica"
+
+#~ msgid "Complex"
+#~ msgstr "Complexo"
+
+#~ msgid "Complex Conjugate"
+#~ msgstr "Conjugação de número complexo"
+
+#~ msgid "Complex Argument"
+#~ msgstr "Argumento de número complexo"
+
+# Em Matemática, a parte real é o primeiro elemento do par ordenado de números reais que representam um número complexo.
+#~ msgid "Real Component"
+#~ msgstr "Parte real"
+
+#~ msgid "Imaginary Component"
+#~ msgstr "Parte imaginária"
+
+#~ msgid "Two’s Complement"
+#~ msgstr "Complemento de dois"
+
+#~ msgid "Swap Endianness"
+#~ msgstr "Alternar a ordem de bits"
+
+#~ msgid "Modulus Divide"
+#~ msgstr "Resto da divisão"
+
+#~ msgid "Modular Exponentiation"
+#~ msgstr "Exponenciação modular"
+
+#~ msgid "Rounding"
+#~ msgstr "Arredondar"
+
+#~ msgid "Round"
+#~ msgstr "Arredondar"
+
+# https://pt.wikipedia.org/wiki/Parte_inteira
+#~ msgid "Floor"
+#~ msgstr "Chão"
+
+# https://pt.wikipedia.org/wiki/Parte_inteira
+#~ msgid "Ceiling"
+#~ msgstr "Teto"
+
+#~ msgid "Integer Component"
+#~ msgstr "Porção inteira"
+
+#~ msgid "Fractional Component"
+#~ msgstr "Porção fracionária"
+
+#~ msgid "Statistics"
+#~ msgstr "Estatísticas"
+
+#~ msgid "Sum"
+#~ msgstr "Soma"
+
+#~ msgid "Sum of Squares"
+#~ msgstr "Soma dos quadrados"
+
+#~ msgid "Average"
+#~ msgstr "Média"
+
+#~ msgid "Median"
+#~ msgstr "Mediana"
+
+#~ msgid "Minimum Value"
+#~ msgstr "Valor mínimo"
+
+#~ msgid "Maximum Value"
+#~ msgstr "Valor máximo"
+
+#~ msgid "Sample Standard Deviation"
+#~ msgstr "Desvio padrão da amostra"
+
+#~ msgid "Population Standard Deviation"
+#~ msgstr "Desvio padrão da população"
+
+#~ msgid "Sample Variance"
+#~ msgstr "Variância amostral"
+
+#~ msgid "Population Variance"
+#~ msgstr "Variância populacional"
+
+#~ msgid "Sundry"
+#~ msgstr "Diversos"
+
+#~ msgid "Logarithm"
+#~ msgstr "Logaritmo"
+
+#~ msgid "Natural Logarithm"
+#~ msgstr "Logaritmo natural"
+
+#~ msgid "Square Root"
+#~ msgstr "Raiz quadrada"
+
+#~ msgid "Absolute Value"
+#~ msgstr "Valor absoluto"
+
+#~ msgid "Signum"
+#~ msgstr "Sinal"
+
+#~ msgid "Combination"
+#~ msgstr "Combinação"
+
+#~ msgid "Permutation"
+#~ msgstr "Permutação"
+
+#~ msgid "Greatest Common Divisor"
+#~ msgstr "Maior divisor comum"
+
+#~ msgid "Least Common Multiple"
+#~ msgstr "Menor múltiplo comum"
+
+#~ msgid "Comparison (Kronecker Delta)"
+#~ msgstr "Comparação (Kronecker Delta)"
+
+#, c-format
+#~ msgid "Function “%s” takes 1 argument"
+#~ msgstr "A função “%s” leva 1 argumento"
+
+#, c-format
+#~ msgid "Function “%s” takes 1 or 2 arguments"
+#~ msgstr "A função “%s” leva 1 ou 2 argumentos"
+
+#, c-format
+#~ msgid "Function “%s” takes at least 2 arguments"
+#~ msgstr "A função “%s” leva ao menos 2 argumentos"
+
+#, c-format
+#~ msgid "Function “%s” takes %d argument"
+#~ msgid_plural "Function “%s” takes %d arguments"
+#~ msgstr[0] "A função “%s” leva %d argumento"
+#~ msgstr[1] "A função “%s” leva %d argumentos"
+
+#~ msgid "0,1,2,3,4,5,6,7,8,9,A,B,C,D,E,F"
+#~ msgstr "0,1,2,3,4,5,6,7,8,9,A,B,C,D,E,F"
+
+#~ msgid "No undo history"
+#~ msgstr "Sem histórico para desfazer"
+
+#~ msgid "No redo history"
+#~ msgstr "Sem histórico para refazer"
+
+#~ msgid "No sane value to store"
+#~ msgstr "Não há um valor razoável para armazenar"
+
+#, c-format
+#~ msgid "Unknown variable “%s”"
+#~ msgstr "A variável “%s” é desconhecida"
+
+#, c-format
+#~ msgid "Exchange rate for “%s” is not available"
+#~ msgstr "Taxa de câmbio para “%s” não está disponível"
+
+#, c-format
+#~ msgid "Unknown unit “%s”"
+#~ msgstr "Unidade “%s” é desconhecida"
+
+#, c-format
+#~ msgid "Function “%s” is not defined"
+#~ msgstr "A função “%s” não está definida"
+
+#, c-format
+#~ msgid "%s"
+#~ msgstr "%s"
+
+#~ msgid "Calculating"
+#~ msgstr "Calculando"
+
+#~ msgid "Need an integer to factorize"
+#~ msgstr "É necessário um valor inteiro para fatorar"
+
+#~ msgid "Underflow error"
+#~ msgstr "Erro de esvaziamento de pilha"
+
+#~ msgid "Overflow error"
+#~ msgstr "Erro de estouro de pilha"
+
+#~ msgid "Argument not defined for zero"
+#~ msgstr "Argumento não definido para zero"
+
+#~ msgid "Floor is only defined for real numbers"
+#~ msgstr "O chão é definido somente para números reais"
+
+#~ msgid "Ceiling is only defined for real numbers"
+#~ msgstr "O teto é definido somente para números reais"
+
+#~ msgid "Round is only defined for real numbers"
+#~ msgstr "Arredondamento é definido somente para números reais"
+
+#~ msgid "Exponent is too large"
+#~ msgstr "Expoente é muito grande"
+
+#~ msgid "The power of zero is undefined for a negative exponent"
+#~ msgstr "A potência de zero é indefinida para um expoente negativo"
+
+#~ msgid "Zero raised to zero is undefined"
+#~ msgstr "Zero elevado a zero é indefinido"
+
+#~ msgid "Root is too large"
+#~ msgstr "Raiz é muito grade"
+
+#~ msgid "Logarithm of zero is undefined"
+#~ msgstr "O logaritmo de zero não é definido"
+
+#~ msgid "Logarithm with base 0 or 1 is undefined"
+#~ msgstr "O logaritmo de base 0 ou 1 não é definido"
+
+#~ msgid "Factorial of complex numbers is not supported"
+#~ msgstr "Fatorial de números complexos não é suportado"
+
+#~ msgid "Factorial is undefined for negative integers"
+#~ msgstr "O fatorial é indefinido para inteiros negativos"
+
+#~ msgid "Factorial is too large"
+#~ msgstr "Fatorial é muito grande"
+
+#~ msgid "Division by zero is undefined"
+#~ msgstr "A divisão por zero não é definida"
+
+#~ msgid "Modulus division is only defined for real numbers"
+#~ msgstr "Divisão de módulo é definido apenas para números reais"
+
+#~ msgid "Modular exponent is too large"
+#~ msgstr "Expoente modular é muito grande"
+
+#~ msgid ""
+#~ "Tangent is undefined for angles that are multiples of π (180°) from π∕2 "
+#~ "(90°)"
+#~ msgstr ""
+#~ "A tangente não é definida para ângulos que são múltiplos de π (180°) a "
+#~ "partir de π∕2 (90°)"
+
+#~ msgid "Inverse sine is undefined for values outside [-1, 1]"
+#~ msgstr ""
+#~ "O inverso do seno não é definido para valores fora do intervalo [-1, 1]"
+
+#~ msgid "Inverse cosine is undefined for values outside [-1, 1]"
+#~ msgstr ""
+#~ "O inverso do cosseno não é definido para valores fora do intervalo [-1, 1]"
+
+#~ msgid "Inverse tangent is undefined for values i and -i"
+#~ msgstr "A função inversa da tangente não está definida para valores i e -i"
+
+#~ msgid "Inverse hyperbolic cosine is undefined for values less than one"
+#~ msgstr ""
+#~ "O inverso do cosseno hiperbólico não é definido para valores inferiores a "
+#~ "um"
+
+#~ msgid "Inverse hyperbolic tangent is undefined for values outside [-1, 1]"
+#~ msgstr ""
+#~ "O inverso da tangente hiperbólica não é definido para valores fora do "
+#~ "intervalo [-1, 1]"
+
+#~ msgid "Bitwise AND is only defined for non-negative integers"
+#~ msgstr "O “AND” bit a bit é definido apenas para números inteiros positivos"
+
+#~ msgid "Bitwise NAND is only defined for non-negative integers"
+#~ msgstr ""
+#~ "O “NAND” bit a bit é definido apenas para números inteiros positivos"
+
+#~ msgid "Bitwise OR is only defined for non-negative integers"
+#~ msgstr "O “OR” bit a bit é definido apenas para números inteiros positivos"
+
+#~ msgid "Bitwise NOR is only defined for non-negative integers"
+#~ msgstr "O “NOR” bit a bit é definido apenas para números inteiros positivos"
+
+#~ msgid "Bitwise XOR is only defined for non-negative integers"
+#~ msgstr "O “XOR” bit a bit é definido apenas para números inteiros positivos"
+
+#~ msgid "Bitwise XNOR is only defined for non-negative integers"
+#~ msgstr ""
+#~ "O “XNOR” bit a bit é definido apenas para números inteiros positivos"
+
+#~ msgid "Bitwise NOT is only defined for non-negative integers"
+#~ msgstr "O “NOT” bit a bit é definido apenas para números inteiros positivos"
+
+#~ msgid "Shift is only possible on integers"
+#~ msgstr "O deslocamento só é possível para valores inteiros"
+
+#~ msgid "Overflow. Try a bigger word size"
+#~ msgstr "Estouro de capacidade. Tente um tamanho de palavra maior"
+
+#~ msgid "Two’s complement is only defined for non-negative integers"
+#~ msgstr ""
+#~ "O complemento de dois é definido apenas para números inteiros positivos"
+
+#~ msgid "Swap endianness is only possible on integers"
+#~ msgstr "Alternar a ordem de bytes só é possível com inteiros"
+
+#~ msgid "Combination is only defined for non-negative integers"
+#~ msgstr "A combinação só é possível para números inteiros positivos"
+
+#~ msgid "Combination is undefined if n is less than r"
+#~ msgstr "A combinação é indefinida se n for menor que r"
+
+#~ msgid "Permutation is only defined for non-negative integers"
+#~ msgstr "A permutação é definida apenas para números inteiros positivos"
+
+#~ msgid "Permutation is undefined if n is less than r"
+#~ msgstr "A permutação é indefinida se n for menor que r"
+
+#~ msgid "Permutation is too large"
+#~ msgstr "Permutação é muito grande"
+
+#~ msgid "Greatest common divisor is only defined for integers"
+#~ msgstr "O maior divisor comum só é definido para inteiros"
+
+#~ msgid "Least common multiple is only defined for integers"
+#~ msgstr "O menor múltiplo comum só é definido para inteiros"
+
+#~ msgid "Median is only defined for real numbers"
+#~ msgstr "A mediana é somente definida para números reais"
+
+#~ msgid "Minimum value is only defined for real numbers"
+#~ msgstr "O valor mínimo é definido apenas para números reais"
+
+#~ msgid "Maximum value is only defined for real numbers"
+#~ msgstr "O valor máximo é definido apenas para números reais"
+
+#~ msgid "Bank of Canada"
+#~ msgstr "Banco do Canadá"
+
+#~ msgid "European Central Bank"
+#~ msgstr "Banco Central Europeu"
+
+#~ msgid "International Monetary Fund"
+#~ msgstr "Fundo Monetário Internacional"
+
+#~ msgid "United Nations Treasury"
+#~ msgstr "Tesouro das Nações Unidas"
+
+#~ msgid ""
+#~ "The result is too long to display in fixed format. Try other result "
+#~ "formats"
+#~ msgstr ""
+#~ "O resultado é demasiado longo para ser exibido num formato fixo. Tente "
+#~ "outros formatos de resultados"
+
+#~ msgid "Angle"
+#~ msgstr "Ângulo"
+
+#~ msgid "Length"
+#~ msgstr "Comprimento"
+
+#~ msgid "Area"
+#~ msgstr "Área"
+
+#~ msgid "Volume"
+#~ msgstr "Volume"
+
+#~ msgid "Mass"
+#~ msgstr "Massa"
+
+#~ msgid "Speed"
+#~ msgstr "Velocidade"
+
+#~ msgid "Duration"
+#~ msgstr "Duração"
+
+#~ msgid "Frequency"
+#~ msgstr "Frequência"
+
+#~ msgid "Temperature"
+#~ msgstr "Temperatura"
+
+#~ msgid "Energy"
+#~ msgstr "Energia"
+
+#~ msgid "Pressure"
+#~ msgstr "Pressão"
+
+#~ msgid "Digital Storage"
+#~ msgstr "Armazenamento digital"
+
+#~ msgid "Degrees (Decimal)"
+#~ msgstr "Graus (Decimal)"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "degree,degrees,deg"
+#~ msgstr "grau,graus,grau"
+
+#~ msgid "Degrees (D°M′S″)"
+#~ msgstr "Graus (D°M′S″)"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "radian,radians,rad"
+#~ msgstr "radiano,radianos,rad"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "gradian,gradians,grad"
+#~ msgstr "grado,grados,gon"
+
+#~ msgid "Parsecs"
+#~ msgstr "Parsecs"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "parsec,parsecs,pc"
+#~ msgstr "parsec,parsecs,pc"
+
+#~ msgid "Light Years"
+#~ msgstr "Anos-luz"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "lightyear,lightyears,ly"
+#~ msgstr "ano-luz,anos-luz,al"
+
+#~ msgid "Astronomical Units"
+#~ msgstr "Unidades astronômicas"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "au"
+#~ msgstr "ua"
+
+#~ msgid "Rack Units"
+#~ msgstr "Unidades de rack"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "U"
+#~ msgstr "U"
+
+#~ msgid "Nautical Miles"
+#~ msgstr "Milhas náuticas"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "nmi"
+#~ msgstr "nmi"
+
+#~ msgid "Miles"
+#~ msgstr "Milhas"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "mile,miles,mi"
+#~ msgstr "milha,milhas,mi"
+
+#~ msgid "Kilometers"
+#~ msgstr "Quilômetros"
+
+# As duas formas foram colocadas a fim de entrar em conformidade com publicação do Inmetro, disponível em: <http://www.inmetro.gov.br/inovacao/publicacoes/si_versao_final.pdf> -- Enrico
+#~ msgctxt "unit-symbols"
+#~ msgid "kilometer,kilometers,km,kms"
+#~ msgstr "quilômetro,quilômetros,kilometro,kilometros,km"
+
+#~ msgid "Cables"
+#~ msgstr "Cabos"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "cable,cables,cb"
+#~ msgstr "cabo,cabos,cb"
+
+#~ msgid "Fathoms"
+#~ msgstr "Braças inglesas"
+
+# A braça é um sistema de medição antigo. A sigla de braça é br. --Enrico
+#~ msgctxt "unit-symbols"
+#~ msgid "fathom,fathoms,ftm"
+#~ msgstr "braça,braças,ftm,br"
+
+#~ msgid "Meters"
+#~ msgstr "Metros"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "meter,meters,m"
+#~ msgstr "metro,metros,m"
+
+#~ msgid "Yards"
+#~ msgstr "Jardas"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "yard,yards,yd"
+#~ msgstr "jarda,jardas,yd"
+
+#~ msgid "Feet"
+#~ msgstr "Pés"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "foot,feet,ft"
+#~ msgstr "pé,pés,ft"
+
+#~ msgid "Inches"
+#~ msgstr "Polegadas"
+
+# O caractere de aspas duplas aqui não deve ser convertido em aspas curvadas -- Rafael
+#~ msgctxt "unit-symbols"
+#~ msgid "inch,inches,in"
+#~ msgstr "polegada,polegadas,in,\""
+
+#~ msgid "Centimeters"
+#~ msgstr "Centímetros"
+
+# Segundo trecho de publicação do Inmetro: "quilograma e centímetro, cujas grafias e pronúncias permanecem aceitas até que as novas formas kilograma e centímetro sejam gradativamente assimiladas no decorrer do tempo.", Disponível em: <http://www.inmetro.gov.br/inovacao/publicacoes/si_versao_final.pdf> --Enrico
+#~ msgctxt "unit-symbols"
+#~ msgid "centimeter,centimeters,cm,cms"
+#~ msgstr "centímetro,centímetros,centimetro,centimetros,cm"
+
+#~ msgid "Millimeters"
+#~ msgstr "Milímetros"
+
+# As duas formas foram colocadas a fim de entrar em conformidade com publicação do Inmetro, disponível em: <http://www.inmetro.gov.br/inovacao/publicacoes/si_versao_final.pdf> -- Enrico
+#~ msgctxt "unit-symbols"
+#~ msgid "millimeter,millimeters,mm"
+#~ msgstr "milímetro,milímetros,milimetro,millimeters,mm"
+
+#~ msgid "Micrometers"
+#~ msgstr "Micrômetros"
+
+# As duas formas foram colocadas a fim de entrar em conformidade com publicação do Inmetro, disponível em: <http://www.inmetro.gov.br/inovacao/publicacoes/si_versao_final.pdf> -- Enrico
+#~ msgctxt "unit-symbols"
+#~ msgid "micrometer,micrometers,um"
+#~ msgstr "micrômetro,micrômetros,micrometro,micrometers,um"
+
+#~ msgid "Nanometers"
+#~ msgstr "Nanômetros"
+
+# As duas formas foram colocadas a fim de entrar em conformidade com publicação do Inmetro, disponível em: <http://www.inmetro.gov.br/inovacao/publicacoes/si_versao_final.pdf> -- Enrico
+#~ msgctxt "unit-symbols"
+#~ msgid "nanometer,nanometers,nm"
+#~ msgstr "nanômetro,nanômetros,nanometers,nm"
+
+#~ msgid "Desktop Publishing Points"
+#~ msgstr "Desktop Publishing Points"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "point,pt,points,pts"
+#~ msgstr "ponto,pt,pontos,pts"
+
+#~ msgid "Kilometers per Hour"
+#~ msgstr "Quilômetros por hora"
+
+# As duas formas foram colocadas a fim de entrar em conformidade com publicação do Inmetro, disponível em: <http://www.inmetro.gov.br/inovacao/publicacoes/si_versao_final.pdf> -- Enrico
+#~ msgctxt "unit-symbols"
+#~ msgid "kilometers per hour,kmph,kmh,kph"
+#~ msgstr "quilômetros por hora,qmph,qmp,kmph,kmh,kph"
+
+#~ msgid "Miles per Hour"
+#~ msgstr "Milhas por hora"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "milesph,miles per hour,mi/h,miph,mph"
+#~ msgstr "milhasph,milhas por hora,mi/h,miph,mph"
+
+#~ msgid "Meters per Second"
+#~ msgstr "Metros por segundo"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "meters per second,mps"
+#~ msgstr "metros por segundo,mps"
+
+#~ msgid "Feet per Second"
+#~ msgstr "Pés por segundo"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "fps,feet per second,feetps"
+#~ msgstr "pps,pés por segundo,pésps"
+
+#~ msgid "Knots"
+#~ msgstr "Nós"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "kt,kn,nd,knot,knots"
+#~ msgstr "nó,kt,kn,nd,knot,knots"
+
+#~ msgid "Hectares"
+#~ msgstr "Hectares"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "hectare,hectares,ha"
+#~ msgstr "hectar,hectares,ha,he"
+
+#~ msgid "Acres"
+#~ msgstr "Acres"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "acre,acres"
+#~ msgstr "acre,acres"
+
+#~ msgid "Square Miles"
+#~ msgstr "Milhas quadradas"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "mi²"
+#~ msgstr "mi²"
+
+#~ msgid "Square Feet"
+#~ msgstr "Pés quadrados"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "ft²"
+#~ msgstr "ft²"
+
+#~ msgid "Square Kilometers"
+#~ msgstr "Quilômetros quadrados"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "km²"
+#~ msgstr "km²"
+
+#~ msgid "Square Meters"
+#~ msgstr "Metros quadrados"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "m²"
+#~ msgstr "m²"
+
+#~ msgid "Square Centimeters"
+#~ msgstr "Centímetros quadrados"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "cm²"
+#~ msgstr "cm²"
+
+#~ msgid "Square Millimeters"
+#~ msgstr "Milímetros quadrados"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "mm²"
+#~ msgstr "mm²"
+
+#~ msgid "Cubic Meters"
+#~ msgstr "Metros cúbicos"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "m³"
+#~ msgstr "m³"
+
+#~ msgid "British Gallons"
+#~ msgstr "Galões ingleses"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "imp_gallon,imp_gallons,imp_gal"
+#~ msgstr "imp_gallon,imp_gallons,imp_gal"
+
+#~ msgid "US Gallons"
+#~ msgstr "Galões americanos"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "gallon,gallons,gal"
+#~ msgstr "galão,galões,gal"
+
+#~ msgid "Liters"
+#~ msgstr "Litros"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "litre,litres,liter,liters,L"
+#~ msgstr "litro,litros,l,L"
+
+# O quarto é uma unidade de volume usada no sistema imperial de unidades.
+#~ msgid "US Quarts"
+#~ msgstr "Quartos americanos"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "quart,quarts,qt"
+#~ msgstr "quarto,quartos,qt"
+
+#~ msgid "British Pints"
+#~ msgstr "Pintos britânicos"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "imp_pint,imp_pints,imp_pt"
+#~ msgstr "imp_pint,imp_pints,imp_pt"
+
+# Unidades de medidas,
+# fonte: http://www.edifique.arq.br/conversao_unidades.html
+#~ msgid "US Pints"
+#~ msgstr "Pintos americanos"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "pint,pints,pt"
+#~ msgstr "pinto,pintos,pt"
+
+# 250ml, igual xícara de chá. Comum no Canadá, na Austrália e Nova Zelândia. https://en.wikipedia.org/wiki/Cup_(unit)#Metric_cup
+#~ msgid "Metric Cups"
+#~ msgstr "Xícaras métricas"
+
+# x = xícara
+# xíc = xícara de chá (240ml = metric cup)
+# (https://fernando-almeida.comunidades.net/abreviacoes-de-medidas-de-culinaria)
+#~ msgctxt "unit-symbols"
+#~ msgid "cup,cups,cp"
+#~ msgstr "cup,cups,cp,xíc"
+
+#~ msgid "Milliliters"
+#~ msgstr "Mililitros"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "millilitre,millilitres,milliliter,milliliters,mL,cm³"
+#~ msgstr "mililitro,mililitros,mL,ml,cm³"
+
+#~ msgid "Microliters"
+#~ msgstr "Microlitros"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "mm³,μL,uL"
+#~ msgstr "mm³,μL,uL"
+
+#~ msgid "Tonnes"
+#~ msgstr "Toneladas"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "tonne,tonnes"
+#~ msgstr "tonelada,toneladas"
+
+#~ msgid "Kilograms"
+#~ msgstr "Quilogramas"
+
+# Segundo publicação do Inmetro, cujo trecho diz "quilograma e centímetro, cujas grafias e pronúncias
+# permanecem aceitas até que as novas formas kilograma e centimetro sejam gradativamente assimiladas
+# no decorrer do tempo.", Disponível em: <http://www.inmetro.gov.br/inovacao/publicacoes/si_versao_final.pdf> --Enrico
+#~ msgctxt "unit-symbols"
+#~ msgid "kilogram,kilograms,kilogramme,kilogrammes,kg,kgs"
+#~ msgstr "quilograma,quilogramas,kilograma,kilogramas,kg,kgs"
+
+#~ msgid "Pounds"
+#~ msgstr "Libras"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "pound,pounds,lb,lbs"
+#~ msgstr "libra,libras,lb,lbs"
+
+#~ msgid "Ounces"
+#~ msgstr "Onças"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "ounce,ounces,oz"
+#~ msgstr "onça,onças,oz"
+
+#~ msgid "Troy Ounces"
+#~ msgstr "Onças troy"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "Troy ounce,Troy ounces,ozt"
+#~ msgstr "Onça troy,Onças troy,ozt"
+
+#~ msgid "Grams"
+#~ msgstr "Gramas"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "gram,grams,gramme,grammes,g"
+#~ msgstr "grama,gramas,g"
+
+#~ msgid "Milligrams"
+#~ msgstr "Miligramas"
+
+# Segundo publicação do Inmetro, cujo trecho diz "quilograma e centímetro, cujas grafias e pronúncias
+# permanecem aceitas até que as novas formas kilograma e centimetro sejam gradativamente assimiladas
+# no decorrer do tempo.", Disponível em: <http://www.inmetro.gov.br/inovacao/publicacoes/si_versao_final.pdf> --Enrico
+#~ msgctxt "unit-symbols"
+#~ msgid "milligram,milligrams,milligramme,milligrammes,mg"
+#~ msgstr "miligrama,miligramas,mg"
+
+#~ msgid "Micrograms"
+#~ msgstr "Microgramas"
+
+# Segundo publicação do Inmetro, cujo trecho diz "quilograma e centímetro, cujas grafias e pronúncias
+# permanecem aceitas até que as novas formas kilograma e centimetro sejam gradativamente assimiladas
+# no decorrer do tempo.", Disponível em: <http://www.inmetro.gov.br/inovacao/publicacoes/si_versao_final.pdf> --Enrico
+#~ msgctxt "unit-symbols"
+#~ msgid "microgram,micrograms,microgramme,microgrammes,μg,ug"
+#~ msgstr "micrograma,microgramas,μg,ug"
+
+#~ msgid "Stone"
+#~ msgstr "Pedra"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "stone,st,stones"
+#~ msgstr "pedra,st,pedras"
+
+#~ msgid "Centuries"
+#~ msgstr "Séculos"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "century,centuries"
+#~ msgstr "século,séculos"
+
+#~ msgid "Decades"
+#~ msgstr "Décadas"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "decade,decades"
+#~ msgstr "década,décadas"
+
+#~ msgid "Years"
+#~ msgstr "Anos"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "year,years"
+#~ msgstr "ano,anos"
+
+#~ msgid "Months"
+#~ msgstr "Meses"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "month,months"
+#~ msgstr "mes,meses"
+
+#~ msgid "Weeks"
+#~ msgstr "Semanas"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "week,weeks"
+#~ msgstr "semana,semanas"
+
+#~ msgid "Days"
+#~ msgstr "Dias"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "day,days"
+#~ msgstr "dia,dias"
+
+#~ msgid "Hours"
+#~ msgstr "Horas"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "hour,hours"
+#~ msgstr "hora,horas"
+
+#~ msgid "Minutes"
+#~ msgstr "Minutos"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "minute,minutes"
+#~ msgstr "minuto,minutos"
+
+#~ msgid "Seconds"
+#~ msgstr "Segundos"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "second,seconds,s"
+#~ msgstr "segundo,segundos,s"
+
+#~ msgid "Milliseconds"
+#~ msgstr "Milissegundos"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "millisecond,milliseconds,ms"
+#~ msgstr "milissegundo,milissegundos,ms"
+
+#~ msgid "Microseconds"
+#~ msgstr "Microssegundos"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "microsecond,microseconds,us,μs"
+#~ msgstr "microssegundo,microssegundos,us,μs"
+
+#~ msgid "Nanoseconds"
+#~ msgstr "Nanossegundos"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "nanosecond,nanoseconds,ns"
+#~ msgstr "nanossegundo,nanossegundos,ns"
+
+#~ msgid "Celsius"
+#~ msgstr "Celsius"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "degC,°C,˚C,C,c,Celsius,celsius"
+#~ msgstr "degC,°C,˚C,C,c,Celsius,celsius"
+
+#~ msgid "Fahrenheit"
+#~ msgstr "Fahrenheit"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "degF,°F,˚F,F,f,Fahrenheit,fahrenheit"
+#~ msgstr "degF,°F,˚F,F,f,Fahrenheit,fahrenheit"
+
+#~ msgid "Kelvin"
+#~ msgstr "Kelvin"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "k,K,Kelvin,kelvin"
+#~ msgstr "k,K,Kelvin,kelvin"
+
+#~ msgid "Rankine"
+#~ msgstr "Rankine"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "degR,°R,˚R,°Ra,˚Ra,r,R,Rankine,rankine"
+#~ msgstr "degR,°R,˚R,°Ra,˚Ra,r,R,Rankine,rankine"
+
+#~ msgid "Bits"
+#~ msgstr "Bits"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "bit,bits,b"
+#~ msgstr "bit,bits,b"
+
+#~ msgid "Bytes"
+#~ msgstr "Bytes"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "byte,bytes,B"
+#~ msgstr "byte,bytes,B"
+
+#~ msgid "Nibbles"
+#~ msgstr "Nibbles"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "nibble,nibbles"
+#~ msgstr "nibble,nibbles"
+
+#~ msgid "Kilobits"
+#~ msgstr "Kilobits"
+
+# As duas formas foram colocadas a fim de entrar em conformidade com publicação do Inmetro, disponível em: <http://www.inmetro.gov.br/inovacao/publicacoes/si_versao_final.pdf> -- Enrico
+#~ msgctxt "unit-symbols"
+#~ msgid "kilobit,kilobits,kb,Kb"
+#~ msgstr "kilobit,kilobits,kb,Kb"
+
+#~ msgid "Kilobytes"
+#~ msgstr "Kilobytes"
+
+# As duas formas foram colocadas a fim de entrar em conformidade com publicação do Inmetro, disponível em: <http://www.inmetro.gov.br/inovacao/publicacoes/si_versao_final.pdf> -- Enrico
+#~ msgctxt "unit-symbols"
+#~ msgid "kilobyte,kilobytes,kB,KB"
+#~ msgstr "kilobyte,kilobytes,kB,KB"
+
+#~ msgid "Kibibits"
+#~ msgstr "Kibibits"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "kibibit,kibibits,Kib"
+#~ msgstr "kibibit,kibibits,Kib"
+
+#~ msgid "Kibibytes"
+#~ msgstr "Kibibytes"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "kibibyte,kibibytes,KiB"
+#~ msgstr "kibibyte,kibibytes,KiB"
+
+#~ msgid "Megabits"
+#~ msgstr "Megabits"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "megabit,megabits,Mb"
+#~ msgstr "megabit,megabits,Mb"
+
+#~ msgid "Megabytes"
+#~ msgstr "Megabytes"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "megabyte,megabytes,MB"
+#~ msgstr "megabyte,megabytes,MB"
+
+#~ msgid "Mebibits"
+#~ msgstr "Mebibits"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "mebibit,mebibits,Mib"
+#~ msgstr "mebibit,mebibits,Mib"
+
+#~ msgid "Mebibytes"
+#~ msgstr "Mebibytes"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "mebibyte,mebibytes,MiB"
+#~ msgstr "mebibyte,mebibytes,MiB"
+
+#~ msgid "Gigabits"
+#~ msgstr "Gigabits"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "gigabit,gigabits,Gb"
+#~ msgstr "gigabit,gigabits,Gb"
+
+#~ msgid "Gigabytes"
+#~ msgstr "Gigabytes"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "gigabyte,gigabytes,GB"
+#~ msgstr "gigabyte,gigabytes,GB"
+
+#~ msgid "Gibibits"
+#~ msgstr "Gibibits"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "gibibit,gibibits,Gib"
+#~ msgstr "gibibit,gibibits,Gib"
+
+#~ msgid "Gibibytes"
+#~ msgstr "Gibibytes"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "gibibyte,gibibytes,GiB"
+#~ msgstr "gibibyte,gibibytes,GiB"
+
+#~ msgid "Terabits"
+#~ msgstr "Terabits"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "terabit,terabits,Tb"
+#~ msgstr "terabit,terabits,Tb"
+
+#~ msgid "Terabytes"
+#~ msgstr "Terabytes"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "terabyte,terabytes,TB"
+#~ msgstr "terabyte,terabytes,TB"
+
+#~ msgid "Tebibits"
+#~ msgstr "Tebibits"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "tebibit,tebibits,Tib"
+#~ msgstr "tebibit,tebibits,Tib"
+
+#~ msgid "Tebibytes"
+#~ msgstr "Tebibytes"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "tebibyte,tebibytes,TiB"
+#~ msgstr "tebibyte,tebibytes,TiB"
+
+#~ msgid "Petabits"
+#~ msgstr "Petabits"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "petabit,petabits,Pb"
+#~ msgstr "petabit,petabits,Pb"
+
+#~ msgid "Petabytes"
+#~ msgstr "Petabytes"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "petabyte,petabytes,PB"
+#~ msgstr "petabyte,petabytes,PB"
+
+#~ msgid "Pebibits"
+#~ msgstr "Pebibits"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "pebibit,pebibits,Pib"
+#~ msgstr "pebibit,pebibits,Pib"
+
+#~ msgid "Pebibytes"
+#~ msgstr "Pebibytes"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "pebibyte,pebibytes,PiB"
+#~ msgstr "pebibyte,pebibytes,PiB"
+
+#~ msgid "Exabits"
+#~ msgstr "Exabits"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "exabit,exabits,Eb"
+#~ msgstr "exabit,exabits,Eb"
+
+#~ msgid "Exabytes"
+#~ msgstr "Exabytes"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "exabyte,exabytes,EB"
+#~ msgstr "exabyte,exabytes,EB"
+
+#~ msgid "Exbibits"
+#~ msgstr "Exbibits"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "exbibit,exbibits,Eib"
+#~ msgstr "exbibit,exbibits,Eib"
+
+#~ msgid "Exbibytes"
+#~ msgstr "Exbibytes"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "exbibyte,exbibytes,EiB"
+#~ msgstr "exbibyte,exbibytes,EiB"
+
+#~ msgid "Zettabits"
+#~ msgstr "Zettabits"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "zettabit,zettabits,Zb"
+#~ msgstr "zettabit,zettabits,Zb"
+
+#~ msgid "Zettabytes"
+#~ msgstr "Zettabytes"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "zettabyte,zettabytes,ZB"
+#~ msgstr "zettabyte,zettabytes,ZB"
+
+#~ msgid "Zebibits"
+#~ msgstr "Zebibits"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "zebibit,zebibits,Zib"
+#~ msgstr "zebibit,zebibits,Zib"
+
+#~ msgid "Zebibytes"
+#~ msgstr "Zebibytes"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "zebibyte,zebibytes,ZiB"
+#~ msgstr "zebibyte,zebibytes,ZiB"
+
+#~ msgid "Yottabits"
+#~ msgstr "Yottabits"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "yottabit,yottabits,Yb"
+#~ msgstr "yottabit,yottabits,Yb"
+
+#~ msgid "Yottabytes"
+#~ msgstr "Yottabytes"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "yottabyte,yottabytes,YB"
+#~ msgstr "yottabyte,yottabytes,YB"
+
+#~ msgid "Yobibits"
+#~ msgstr "Yobibits"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "yobibit,yobibits,Yib"
+#~ msgstr "yobibit,yobibits,Yib"
+
+#~ msgid "Yobibytes"
+#~ msgstr "Yobibytes"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "yobibyte,yobibytes,YiB"
+#~ msgstr "yobibyte,yobibytes,YiB"
+
+#~ msgid "Hertz"
+#~ msgstr "Hertz"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "hertz,Hz"
+#~ msgstr "hertz,Hz"
+
+#~ msgid "Kilohertz"
+#~ msgstr "Quilohertz"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "kilohertz,kHz"
+#~ msgstr "quilohertz,quilo-hertz,kilohertz,kHZ"
+
+#~ msgid "Megahertz"
+#~ msgstr "Megahertz"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "megahertz,MHz"
+#~ msgstr "megahertz,MHz"
+
+#~ msgid "Gigahertz"
+#~ msgstr "Gigahertz"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "gigahertz,GHz"
+#~ msgstr "gigahertz,GHz"
+
+#~ msgid "Terahertz"
+#~ msgstr "Terahertz"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "terahertz,THz"
+#~ msgstr "terahertz,THz"
+
+#~ msgid "Joules"
+#~ msgstr "Joules"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "Joule,J,joule,joules"
+#~ msgstr "Joule,J,joule,joules"
+
+#~ msgid "Kilojoules"
+#~ msgstr "Kilojoules"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "KJ,kilojoules,kilojoule"
+#~ msgstr "KJ,kilojoules,kilojoule"
+
+#~ msgid "Megajoules"
+#~ msgstr "Megajoules"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "MJ,megajoules,megajoule"
+#~ msgstr "MJ,megajoules,megajoule"
+
+#~ msgid "Kilowatt-Hours"
+#~ msgstr "Quilowatt-hora"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "kwh,kWh,kilowatt-hour,kilowatthour"
+#~ msgstr "kwh,kWh,kilowatt-hora,kilowatthora"
+
+#~ msgid "British Thermal Units"
+#~ msgstr "Unidade termal britânca"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "btu,BTU"
+#~ msgstr "btu,BTU"
+
+#~ msgid "Calories"
+#~ msgstr "Calorias"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "calories,calorie,cal"
+#~ msgstr "calorias,caloria,cal"
+
+#~ msgid "Kilocalories"
+#~ msgstr "Quilocalorias"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "kilocalories,kilocalorie,kcal"
+#~ msgstr "quilocalorias,calorias,caloria,cal"
+
+#~ msgid "Ergs"
+#~ msgstr "Ergs"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "ergs,erg"
+#~ msgstr "ergs,erg"
+
+#~ msgid "Electron Volts"
+#~ msgstr "Elétron-volts"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "electronvolt,electronvolts,ev"
+#~ msgstr "electronvolt,electronvolts,ev"
+
+#~ msgid "Foot-Pounds"
+#~ msgstr "Pés-libras"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "foot-pound,foot-pounds,ft-lb,ft-lbs"
+#~ msgstr "pé-libra,pé-libras,ft-lb,ft-lbs"
+
+#~ msgid "Pascals"
+#~ msgstr "Pascais"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "Pascal,pascal,Pa"
+#~ msgstr "Pascal,pascal,Pa"
+
+#~ msgid "Kilopascals"
+#~ msgstr "Quilopascais"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "Kilopascal,kilopascal,kPa"
+#~ msgstr "Quilopascal,quilopascal,kPa"
+
+#~ msgid "Hectopascals"
+#~ msgstr "Hectopascais"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "Hectopascal,hectopascal,hPa"
+#~ msgstr "Hectopascal,hectopascal,hPa"
+
+#~ msgid "Bars"
+#~ msgstr "Bars"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "Bar,bar"
+#~ msgstr "Bar,bar"
+
+#~ msgid "Standard Atmospheres"
+#~ msgstr "Atmosfera padrão"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "Standard Atmosphere,Standard atmosphere,standard atmosphere,Atm,atm"
+#~ msgstr "Atmosfera Padrão,Atmosfera padrão,atmosfera padrão,Atm,atm"
+
+#~ msgid "Millimeters of Mercury"
+#~ msgstr "Milímetros de mercúrio"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "Millimeter of Mercury,millimeter of mercury,mmHg"
+#~ msgstr "Milímetro de mercúrio,milímetro de mercúrio,mmHg"
+
+#~ msgid "Inches of Mercury"
+#~ msgstr "Polegadas de mercúrio"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "Inch of Mercury,inch of mercury,inHg"
+#~ msgstr "Polegada de Mercúrio,Polegada de mercúrio,polegada de mercúrio,inHg"
+
+#~ msgid "Pounds per Square Inch"
+#~ msgstr "Libras por polegada quadrada"
+
+#~ msgctxt "unit-symbols"
+#~ msgid "Pound per Square Inch,pound per square inch,psi"
+#~ msgstr ""
+#~ "Libra por Polegada Quadrada,Libra por polegada quadrada,libra por "
+#~ "polegada quadrada,psi"
+
+#~ msgid "Currency"
+#~ msgstr "Moeda"
+
+#~ msgid "Number Base"
+#~ msgstr "Base numérica"
+
+#~ msgid "Binary"
+#~ msgstr "Binário"
+
+#~ msgid "Octal"
+#~ msgstr "Octal"
+
+#~ msgid "Decimal"
+#~ msgstr "Decimal"
+
+#~ msgid "Hexadecimal"
+#~ msgstr "Hexadecimal"
+
+#~ msgid "Open in Calculator"
+#~ msgstr "Abrir na Calculadora"
+
+#~ msgid "Result copied"
+#~ msgstr "Resultado copiado"
+
+#~ msgid "Result was copied successfully"
+#~ msgstr "O resultado foi copiado com sucesso"
+
+#, c-format
+#~ msgid "Angle Unit: %s"
+#~ msgstr "Unidade de ângulo: %s"
+
+#~ msgid "Not Available"
+#~ msgstr "Não disponível"
+
+#, c-format
+#~ msgid "%d-bit"
+#~ msgid_plural "%d-bit"
+#~ msgstr[0] "%d bit"
+#~ msgstr[1] "%d bits"
+
+#~ msgid ""
+#~ "Start in given mode (basic, advanced, financial, programming, keyboard, "
+#~ "conversion)"
+#~ msgstr ""
+#~ "Inicia no dado modo (basic, advanced, financial, programming, keyboard, "
+#~ "conversion)"
+
+#~ msgid "Solve given equation"
+#~ msgstr "Resolve a equação dada"
+
+#~ msgid "Start with given equation"
+#~ msgstr "Inicia com a equação dada"
+
+#~ msgid "Show release version"
+#~ msgstr "Mostra a versão de lançamento"
+
+#, c-format
+#~ msgid "© 1986–%d The Calculator authors"
+#~ msgstr "© 1986–%d Os autores da Calculadora"
+
+#~ msgid "Exchange Rate Data Providers"
+#~ msgstr "Provedores de dados de taxa de câmbio"
+
+#, c-format
+#~ msgid "Exchange rates data by %s"
+#~ msgstr "Dados de taxas de câmbio por %s"
+
+#~ msgid "Close All?"
+#~ msgstr "Fechar tudo?"
+
+#~ msgid "Are you sure you want to close all open windows?"
+#~ msgstr "Tem certeza que você deseja fechar todas as janelas abertas?"
+
+#~ msgid "_Cancel"
+#~ msgstr "_Cancelar"
+
+#~ msgid "Close _All"
+#~ msgstr "Fechar tod_as"
+
+#~ msgid "Error"
+#~ msgstr "Erro"
+
+#~ msgid "Defined Functions"
+#~ msgstr "Funções definidas"
+
+#~ msgid "Built-in Keywords"
+#~ msgstr "Palavras-chave embutidas"
+
+#~ msgid "Defined Currencies"
+#~ msgstr "Moedas definidas"
+
+#~ msgid "Defined Variables"
+#~ msgstr "Variáveis definidas"
+
+#~ msgid "Can not use defined variable or constant names"
+#~ msgstr "Não pode usar variável definida ou nomes de constantes"
+
+#~ msgid "Can not use built-in function or operator names"
+#~ msgstr "Não pode usar funções embutidas ou nomes de operadores"
+
+#~ msgid "Function name can not start with a digit"
+#~ msgstr "O nome da função não pode começar com um dígito"
+
+#~ msgid "Function name can only contain digits, letters and underscores"
+#~ msgstr "O nome da função pode conter apenas dígitos, letras e sublinhados"
+
+#~ msgid "Delete"
+#~ msgstr "Excluir"
+
+#~ msgid "8-bit"
+#~ msgstr "8 bits"
+
+#~ msgid "16-bit"
+#~ msgstr "16 bits"
+
+#~ msgid "32-bit"
+#~ msgstr "32 bits"
+
+#~ msgid "64-bit"
+#~ msgstr "64 bits"
+
+#~ msgid "Never"
+#~ msgstr "Nunca"
+
+#~ msgid "Daily"
+#~ msgstr "Diariamente"
+
+#~ msgid "Weekly"
+#~ msgstr "Semanalmente"
+
+#~ msgid "Currency Code"
+#~ msgstr "Código da moeda"
+
+#~ msgid "Currency Name"
+#~ msgstr "Nome da moeda"
+
+#~ msgid "Both"
+#~ msgstr "Ambos"
+
+#~ msgid "Can not use defined function or operator names"
+#~ msgstr "Não pode usar uma função definida ou nomes de operação"
+
+#~ msgid "Can not use built-in variable or constant names"
+#~ msgstr "Não pode usar a variável embutida ou nomes de constantes"
+
+#~ msgid "Variable name can not start with a digit"
+#~ msgstr "O nome da variável não pode começar com um dígito"
+
+#~ msgid "Variable name can only contain digits, letters and underscores"
+#~ msgstr "O nome da variável pode conter apenas dígitos, letras e sublinhados"
+
+#~ msgid "Clear Display [Escape]"
+#~ msgstr "Limpar o visor [Tecla Esc]"
+
+#~ msgid "Superscript Mode [Ctrl]"
+#~ msgstr "Modo sobrescrito [Ctrl]"
+
+#~ msgid "Subscript Mode [Alt]"
+#~ msgstr "Modo subscrito [Alt]"
+
+#~ msgid "x"
+#~ msgstr "x"
+
+#~ msgid "Variables and Constants"
+#~ msgstr "Variáveis e constantes"
+
+#~ msgid "Additional Functions"
+#~ msgstr "Funções adicionais"
+
+#~ msgid "Divide [/]"
+#~ msgstr "Dividir [/]"
+
+#~ msgid "Multiply [*]"
+#~ msgstr "Multiplicar [*]"
+
+#~ msgid "Subtract [-]"
+#~ msgstr "Subtrair [-]"
+
+#~ msgid "Add [+]"
+#~ msgstr "Adicionar [+]"
+
+#~ msgid "Percentage [%]"
+#~ msgstr "Porcentagem [%]"
+
+#~ msgid "Group [()]"
+#~ msgstr "Grupo [()]"
+
+#~ msgid "="
+#~ msgstr "="
+
+#~ msgid "Calculate Result"
+#~ msgstr "Calcula o resultado"
+
+#~ msgid "Inverse Modifier [Shift]"
+#~ msgstr "Modificador inverso [Shift]"
+
+#~ msgid "Square [Ctrl+2]"
+#~ msgstr "Quadrado [Ctrl+2]"
+
+#~ msgid "Square Root [Ctrl+R]"
+#~ msgstr "Raiz quadrada [Ctrl+R]"
+
+#~ msgid "Exponent [^ or **]"
+#~ msgstr "Expoente [^ ou **]"
+
+#~ msgid "Nth Root"
+#~ msgstr "Raiz enésima"
+
+#~ msgid "Common Logarithm"
+#~ msgstr "Logaritmo comum"
+
+#~ msgid "Base-10 Exponential"
+#~ msgstr "Exponencial base-10"
+
+#~ msgid "Natural Exponential"
+#~ msgstr "Expoente natural"
+
+#~ msgid "Inverse [Ctrl+I]"
+#~ msgstr "Inverso [Ctrl+I]"
+
+#~ msgid "Round [[]]"
+#~ msgstr "Arredondar [[]]"
+
+#~ msgid "Absolute Value [||]"
+#~ msgstr "Valor absoluto [||]"
+
+#~ msgid "Factorial [!]"
+#~ msgstr "Fatorial [!]"
+
+#~ msgid "Pi [Ctrl+P]"
+#~ msgstr "Pi [Ctrl+P]"
+
+#~ msgid "Imaginary Unit"
+#~ msgstr "Unidade imaginária"
+
+#~ msgid "Factorize [Ctrl+F]"
+#~ msgstr "Fatorar [Ctrl+F]"
+
+#~ msgid "Switch Conversion Units"
+#~ msgstr "Mudar unidades de conversão"
+
+#~ msgid "Backspace"
+#~ msgstr "Backspace"
+
+#~ msgid "Degrees, Minutes, Seconds"
+#~ msgstr "Graus, Minutos, Segundos"
+
+#~ msgid "Change Sign"
+#~ msgstr "Alterar sinal"
+
+#~ msgid "Exchange Rate Details"
+#~ msgstr "Detalhes da taxas de câmbio"
+
+#~ msgid "Updated"
+#~ msgstr "Atualizado"
+
+#~ msgid "Source"
+#~ msgstr "Origem"
+
+#~ msgid "_Refresh Rates"
+#~ msgstr "_Atualizar taxas"
+
+#~ msgid "Ctrm"
+#~ msgstr "Ctrm"
+
+#~ msgid "Compounding Term"
+#~ msgstr "Prazo composto"
 
 # Abreviação de balanço de duplo declínio
-#. Translators: Calculates the depreciation allowance on an asset for a specified period of time, using the double-declining balance method. See also: http://en.wikipedia.org/wiki/Depreciation
-#: src/ui/buttons-financial.blp:688
-msgid "Ddb"
-msgstr "Bdd"
+#~ msgid "Ddb"
+#~ msgstr "Bdd"
 
-#: src/ui/buttons-financial.blp:691
-msgid "Double Declining Depreciation"
-msgstr "Depreciação de declínio duplo"
+#~ msgid "Double Declining Depreciation"
+#~ msgstr "Depreciação de declínio duplo"
 
-#. Translators: Calculates the future value of an investment based on a series of equal payments, each of amount pmt, at a periodic interest rate of int, over the number of payment periods in the term. See also: http://en.wikipedia.org/wiki/Future_value
-#: src/ui/buttons-financial.blp:707
-msgid "Fv"
-msgstr "Vf"
+#~ msgid "Fv"
+#~ msgstr "Vf"
 
-#. Translators: Compounding Term Dialog: Label before future value input
-#. Translators: Title of Future Value dialog
-#. Translators: Periodic Interest Rate Dialog: Label before future value input
-#. Translators: Payment Period Dialog: Label before future value input
-#: src/ui/buttons-financial.blp:710 src/ui/buttons-financial.blp:927
-#: src/ui/buttons-financial.blp:999 src/ui/buttons-financial.blp:1251
-#: src/ui/buttons-financial.blp:1431
-msgid "Future Value"
-msgstr "Valor futuro"
+#~ msgid "Future Value"
+#~ msgstr "Valor futuro"
 
-#. Translators: Calculates the resale price of a product, based on the product cost and the wanted gross profit margin. See also: http://en.wikipedia.org/wiki/Gross_profit_margin
-#: src/ui/buttons-financial.blp:726
-msgid "Gpm"
-msgstr "Mlb"
+#~ msgid "Gpm"
+#~ msgstr "Mlb"
 
-#. Translators: Title of Gross Profit Margin dialog
-#: src/ui/buttons-financial.blp:729 src/ui/buttons-financial.blp:1055
-msgid "Gross Profit Margin"
-msgstr "Margem de lucro bruto"
+#~ msgid "Gross Profit Margin"
+#~ msgstr "Margem de lucro bruto"
 
-#. Translators: Calculates the amount of the periodic payment of a loan, where payments are made at the end of each payment period. See also: http://en.wikipedia.org/wiki/Amortization_schedule
-#: src/ui/buttons-financial.blp:745
-msgid "Pmt"
-msgstr "Pgt"
+#~ msgid "Pmt"
+#~ msgstr "Pgt"
 
-#. Translators: Future Value Dialog: Label before periodic payment input
-#. Translators: Title of Periodic Payment dialog
-#. Translators: Present Value Dialog: Label before periodic payment input
-#. Translators: Payment Period Dialog: Label before periodic payment input
-#: src/ui/buttons-financial.blp:748 src/ui/buttons-financial.blp:1033
-#: src/ui/buttons-financial.blp:1105 src/ui/buttons-financial.blp:1195
-#: src/ui/buttons-financial.blp:1425
-msgid "Periodic Payment"
-msgstr "Pagamento periódico"
+#~ msgid "Periodic Payment"
+#~ msgstr "Pagamento periódico"
 
-#. Translators: Calculates the present value of an investment based on a series of equal payments, each of amount pmt, discounted at a periodic interest rate of int, over the number of payment periods in the term. See also: http://en.wikipedia.org/wiki/Present_value
-#: src/ui/buttons-financial.blp:764
-msgid "Pv"
-msgstr "Vp"
+#~ msgid "Pv"
+#~ msgstr "Vp"
 
-#. Translators: Compounding Term Dialog: Label before present value input
-#. Translators: Title of Present Value dialog
-#. Translators: Periodic Interest Rate Dialog: Label before present value input
-#: src/ui/buttons-financial.blp:767 src/ui/buttons-financial.blp:933
-#: src/ui/buttons-financial.blp:1161 src/ui/buttons-financial.blp:1257
-msgid "Present Value"
-msgstr "Valor presente"
+#~ msgid "Present Value"
+#~ msgstr "Valor presente"
 
-#. Translators: Calculates the periodic interest necessary to increase an investment of present value pv to a future value of fv, over the number of compounding periods in term. See also: http://en.wikipedia.org/wiki/Interest
-#: src/ui/buttons-financial.blp:783
-msgid "Rate"
-msgstr "Taxa"
+#~ msgid "Rate"
+#~ msgstr "Taxa"
 
-#. Translators: Compounding Term Dialog: Label before periodic interest rate input
-#. Translators: Future Value Dialog: Label before periodic interest rate input
-#. Translators: Periodic Payment Dialog: Label before periodic interest rate input
-#. Translators: Present Value Dialog: Label before periodic interest rate input
-#. Translators: Title of Periodic Interest Rate dialog
-#. Translators: Payment Period Dialog: Label before periodic interest rate input
-#: src/ui/buttons-financial.blp:786 src/ui/buttons-financial.blp:921
-#: src/ui/buttons-financial.blp:1039 src/ui/buttons-financial.blp:1145
-#: src/ui/buttons-financial.blp:1201 src/ui/buttons-financial.blp:1217
-#: src/ui/buttons-financial.blp:1437
-msgid "Periodic Interest Rate"
-msgstr "Taxa de juro periódica"
+#~ msgid "Periodic Interest Rate"
+#~ msgstr "Taxa de juro periódica"
 
-#. Translators: Calculates the straight-line depreciation of an asset for one period. The depreciable cost is cost - salvage. The straight-line method of depreciation divides the depreciable cost evenly over the useful life of an asset. The useful life is the number of periods, typically years, over which an asset is depreciated. See also: http://en.wikipedia.org/wiki/Depreciation
-#: src/ui/buttons-financial.blp:802
-msgid "Sln"
-msgstr "Cdl"
+#~ msgid "Sln"
+#~ msgstr "Cdl"
 
-#: src/ui/buttons-financial.blp:805
-msgid "Straight Line Depreciation"
-msgstr "Depreciação linear"
+#~ msgid "Straight Line Depreciation"
+#~ msgstr "Depreciação linear"
 
-#. Translators: Calculates the depreciation allowance on an asset for a specified period of time, using the Sum-Of-The-Years’-Digits method. This method of depreciation accelerates the rate of depreciation, so that more depreciation expense occurs in earlier periods than in later ones. The depreciable cost is cost - salvage. The useful life is the number of periods, typically years, over which an asset is depreciated. See also: http://en.wikipedia.org/wiki/Depreciation
-#: src/ui/buttons-financial.blp:821
-msgid "Syd"
-msgstr "Saa"
+#~ msgid "Syd"
+#~ msgstr "Saa"
 
-#: src/ui/buttons-financial.blp:824
-msgid "Sum of the Years Digits Depreciation"
-msgstr "Depreciação da soma dos algarismos dos anos"
+#~ msgid "Sum of the Years Digits Depreciation"
+#~ msgstr "Depreciação da soma dos algarismos dos anos"
 
-#. Translators: Calculates the number of payment periods that are necessary during the term of an ordinary annuity, to accumulate a future value of fv, at a periodic interest rate of int. Each payment is equal to amount pmt. See also: http://en.wikipedia.org/wiki/Annuity_(finance_theory)
-#. Translators: Periodic Payment Dialog: Label before term input
-#. Translators: Periodic Interest Rate Dialog: Label before term input
-#: src/ui/buttons-financial.blp:840 src/ui/buttons-financial.blp:1151
-#: src/ui/buttons-financial.blp:1263
-msgid "Term"
-msgstr "Prazo"
+#~ msgid "Term"
+#~ msgstr "Prazo"
 
-#: src/ui/buttons-financial.blp:843
-msgid "Financial Term"
-msgstr "Termo financeiro"
+#~ msgid "Financial Term"
+#~ msgstr "Termo financeiro"
 
-#: src/ui/buttons-financial.blp:858 src/ui/math-preferences.blp:78
-msgid "Currency Conversion"
-msgstr "Conversão de moeda"
+#~ msgid "Currency Conversion"
+#~ msgstr "Conversão de moeda"
 
-#. Translators: Compounding Term Dialog: Calculate button
-#. Translators: Double-Declining Depreciation Dialog: Calculate button
-#. Translators: Future Value Dialog: Calculate button
-#. Translators: Gross Profit Margin Dialog: Calculate button
-#. Translators: Periodic Payment Dialog: Calculate button
-#. Translators: Present Value Dialog: Calculate button
-#. Translators: Periodic Interest Rate Dialog: Calculate button
-#. Translators: Straight-Line Depreciation Dialog: Calculate button
-#. Translators: Sum-of-the-Years’-Digits Depreciation Dialog: Calculate button
-#. Translators: Payment Period Dialog: Calculate button
-#: src/ui/buttons-financial.blp:905 src/ui/buttons-financial.blp:961
-#: src/ui/buttons-financial.blp:1017 src/ui/buttons-financial.blp:1073
-#: src/ui/buttons-financial.blp:1123 src/ui/buttons-financial.blp:1179
-#: src/ui/buttons-financial.blp:1235 src/ui/buttons-financial.blp:1291
-#: src/ui/buttons-financial.blp:1347 src/ui/buttons-financial.blp:1409
-msgid "C_alculate"
-msgstr "C_alcular"
+#~ msgid "C_alculate"
+#~ msgstr "C_alcular"
 
-#. Translators: Compounding Term Dialog: Description of calculation
-#: src/ui/buttons-financial.blp:916
-msgid ""
-"Calculates the number of compounding periods necessary to increase an "
-"investment of present value to a future value, at a fixed interest rate per "
-"compounding period."
-msgstr ""
-"Calcula o número de períodos compostos necessários para aumentar um "
-"investimento de valor presente para um de valor futuro, com uma taxa de "
-"juros fixa por período composto."
+#~ msgid ""
+#~ "Calculates the number of compounding periods necessary to increase an "
+#~ "investment of present value to a future value, at a fixed interest rate "
+#~ "per compounding period."
+#~ msgstr ""
+#~ "Calcula o número de períodos compostos necessários para aumentar um "
+#~ "investimento de valor presente para um de valor futuro, com uma taxa de "
+#~ "juros fixa por período composto."
 
-#. Translators: Title of Double-Declining Depreciation dialog
-#: src/ui/buttons-financial.blp:943
-msgid "Double-Declining Depreciation"
-msgstr "Depreciação de declínio duplo"
+#~ msgid "Double-Declining Depreciation"
+#~ msgstr "Depreciação de declínio duplo"
 
 # Referências:
 # Concurso de Analista Judiciário - especialidade Informática, questão 43, página 7.
 # Disponível em: <http://www.trf4.jus.br/trf4/upload/arquivos/provas_conc_anteriores_servidores/analista_informatica_1.pdf>
-#. Translators: Double-Declining Depreciation Dialog: Description of calculation
-#: src/ui/buttons-financial.blp:972
-msgid ""
-"Calculates the depreciation allowance on an asset for a specified period of "
-"time, using the double-declining balance method."
-msgstr ""
-"Calcula o desconto de depreciação em um ativo para um período específico de "
-"tempo utilizando o método de balanço de declínio duplo."
+#~ msgid ""
+#~ "Calculates the depreciation allowance on an asset for a specified period "
+#~ "of time, using the double-declining balance method."
+#~ msgstr ""
+#~ "Calcula o desconto de depreciação em um ativo para um período específico "
+#~ "de tempo utilizando o método de balanço de declínio duplo."
 
-#. Translators: Double-Declining Depreciation Dialog: Label before cost input
-#. Translators: Gross Profit Margin Dialog: Label before cost input
-#. Translators: Straight-Line Depreciation Dialog: Label before cost input
-#. Translators: Sum-of-the-Years’-Digits Depreciation Dialog: Label before cost input
-#: src/ui/buttons-financial.blp:977 src/ui/buttons-financial.blp:1089
-#: src/ui/buttons-financial.blp:1307 src/ui/buttons-financial.blp:1363
-msgid "Cost"
-msgstr "Custo"
+#~ msgid "Cost"
+#~ msgstr "Custo"
 
-#. Translators: Double-Declining Depreciation Dialog: Label before life input
-#. Translators: Straight-Line Depreciation Dialog: Label before life input
-#. Translators: Sum-of-the-Years’-Digits Depreciation Dialog: Label before life input
-#: src/ui/buttons-financial.blp:983 src/ui/buttons-financial.blp:1319
-#: src/ui/buttons-financial.blp:1375
-msgid "Life"
-msgstr "Vida"
+#~ msgid "Life"
+#~ msgstr "Vida"
 
-#. Translators: Double-Declining Depreciation Dialog: Label before period input
-#. Translators: Sum-of-the-Years’-Digits Depreciation Dialog: Label before period input
-#: src/ui/buttons-financial.blp:989 src/ui/buttons-financial.blp:1381
-msgid "Period"
-msgstr "Período"
+#~ msgid "Period"
+#~ msgstr "Período"
 
-#. Translators: Future Value Dialog: Description of calculation
-#: src/ui/buttons-financial.blp:1028
-msgid ""
-"Calculates the future value of an investment based on a series of equal "
-"payments at a periodic interest rate over the number of payment periods in "
-"the term."
-msgstr ""
-"Calcula o valor futuro de um investimento baseado em uma série de pagamentos "
-"iguais sob uma taxa de juros periódica sobre o número de períodos de "
-"pagamento no prazo."
+#~ msgid ""
+#~ "Calculates the future value of an investment based on a series of equal "
+#~ "payments at a periodic interest rate over the number of payment periods "
+#~ "in the term."
+#~ msgstr ""
+#~ "Calcula o valor futuro de um investimento baseado em uma série de "
+#~ "pagamentos iguais sob uma taxa de juros periódica sobre o número de "
+#~ "períodos de pagamento no prazo."
 
-#. Translators: Future Value Dialog: Label before number of periods input
-#. Translators: Present Value Dialog: Label before number of periods input
-#: src/ui/buttons-financial.blp:1045 src/ui/buttons-financial.blp:1207
-msgid "Number of Periods"
-msgstr "Número de períodos"
+#~ msgid "Number of Periods"
+#~ msgstr "Número de períodos"
 
-#. Translators: Gross Profit Margin Dialog: Description of calculation
-#: src/ui/buttons-financial.blp:1084
-msgid ""
-"Calculates the resale price of a product, based on the product cost and the "
-"wanted gross profit margin."
-msgstr ""
-"Calcula o preço de revenda de um produto, baseado no custo do produto e na "
-"margem de lucro bruto desejada."
+#~ msgid ""
+#~ "Calculates the resale price of a product, based on the product cost and "
+#~ "the wanted gross profit margin."
+#~ msgstr ""
+#~ "Calcula o preço de revenda de um produto, baseado no custo do produto e "
+#~ "na margem de lucro bruto desejada."
 
-#. Translators: Gross Profit Margin Dialog: Label before margin input
-#: src/ui/buttons-financial.blp:1095
-msgid "Margin"
-msgstr "Margem"
+#~ msgid "Margin"
+#~ msgstr "Margem"
 
-#. Translators: Periodic Payment Dialog: Description of calculation
-#: src/ui/buttons-financial.blp:1134
-msgid ""
-"Calculates the amount of the periodic payment of a loan, where payments are "
-"made at the end of each payment period."
-msgstr ""
-"Calcula o montante do pagamento periódico de um empréstimo, no qual "
-"pagamentos são feitos no final de cada período de pagamento."
+#~ msgid ""
+#~ "Calculates the amount of the periodic payment of a loan, where payments "
+#~ "are made at the end of each payment period."
+#~ msgstr ""
+#~ "Calcula o montante do pagamento periódico de um empréstimo, no qual "
+#~ "pagamentos são feitos no final de cada período de pagamento."
 
-#. Translators: Periodic Payment Dialog: Label before principal input
-#: src/ui/buttons-financial.blp:1139
-msgid "Principal"
-msgstr "Principal"
+#~ msgid "Principal"
+#~ msgstr "Principal"
 
-#. Translators: Present Value Dialog: Description of calculation
-#: src/ui/buttons-financial.blp:1190
-msgid ""
-"Calculates the present value of an investment based on a series of equal "
-"payments discounted at a periodic interest rate over the number of payment "
-"periods in the term."
-msgstr ""
-"Calcula o valor atual de um investimento baseado em uma série de pagamentos "
-"iguais descontados sob uma taxa de juros periódica sobre o número de "
-"períodos de pagamento no prazo."
+#~ msgid ""
+#~ "Calculates the present value of an investment based on a series of equal "
+#~ "payments discounted at a periodic interest rate over the number of "
+#~ "payment periods in the term."
+#~ msgstr ""
+#~ "Calcula o valor atual de um investimento baseado em uma série de "
+#~ "pagamentos iguais descontados sob uma taxa de juros periódica sobre o "
+#~ "número de períodos de pagamento no prazo."
 
-#. Translators: Periodic Interest Rate Dialog: Description of calculation
-#: src/ui/buttons-financial.blp:1246
-msgid ""
-"Calculates the periodic interest necessary to increase an investment to a "
-"future value, over the number of compounding periods."
-msgstr ""
-"Calcula o período necessário para aumentar um investimento para um valor "
-"futuro, sobre o número de períodos compostos."
+#~ msgid ""
+#~ "Calculates the periodic interest necessary to increase an investment to a "
+#~ "future value, over the number of compounding periods."
+#~ msgstr ""
+#~ "Calcula o período necessário para aumentar um investimento para um valor "
+#~ "futuro, sobre o número de períodos compostos."
 
-#. Translators: Title of Straight-Line Depreciation dialog
-#: src/ui/buttons-financial.blp:1273
-msgid "Straight-Line Depreciation"
-msgstr "Depreciação linear"
+#~ msgid "Straight-Line Depreciation"
+#~ msgstr "Depreciação linear"
 
-#. Translators: Straight-Line Depreciation Dialog: Description of calculation
-#: src/ui/buttons-financial.blp:1302
-msgid ""
-"Calculates the straight-line depreciation of an asset for one period. The "
-"straight-line method of depreciation divides the depreciable cost evenly "
-"over the useful life of an asset. The useful life is the number of periods, "
-"typically years, over which an asset is depreciated."
-msgstr ""
-"Calcula a depreciação linear de um ativo para um período. O método de "
-"depreciação linear divide o custo de depreciação de forma uniforme sobre a "
-"vida útil de um ativo. A vida útil é o número de períodos, normalmente anos, "
-"no qual um ativo é depreciado."
+#~ msgid ""
+#~ "Calculates the straight-line depreciation of an asset for one period. The "
+#~ "straight-line method of depreciation divides the depreciable cost evenly "
+#~ "over the useful life of an asset. The useful life is the number of "
+#~ "periods, typically years, over which an asset is depreciated."
+#~ msgstr ""
+#~ "Calcula a depreciação linear de um ativo para um período. O método de "
+#~ "depreciação linear divide o custo de depreciação de forma uniforme sobre "
+#~ "a vida útil de um ativo. A vida útil é o número de períodos, normalmente "
+#~ "anos, no qual um ativo é depreciado."
 
-#. Translators: Straight-Line Depreciation Dialog: Label before salvage input
-#. Translators: Sum-of-the-Years’-Digits Depreciation Dialog: Label before salvage input
-#: src/ui/buttons-financial.blp:1313 src/ui/buttons-financial.blp:1369
-msgid "Salvage"
-msgstr "Resgate"
+#~ msgid "Salvage"
+#~ msgstr "Resgate"
 
-#. Translators: Title of Sum-of-the-Years’-Digits Depreciation dialog
-#: src/ui/buttons-financial.blp:1329
-msgid "Sum-of-the-Years’-Digits Depreciation"
-msgstr "Depreciação da “soma dos algarismos dos anos”"
+#~ msgid "Sum-of-the-Years’-Digits Depreciation"
+#~ msgstr "Depreciação da “soma dos algarismos dos anos”"
 
 # Método de depreciação utilizado baseado na referência:
 # http://www.htmlstaff.org/xkurt/projetos/portaldoadmin/modules/news/article.php?storyid=638
 # *Outros sites corroboram para o mesmo termo.
-#. Translators: Sum-of-the-Years’-Digits Depreciation Dialog: Description of calculation
-#: src/ui/buttons-financial.blp:1358
-msgid ""
-"Calculates the depreciation allowance on an asset for a specified period of "
-"time, using the Sum-of-the-Years’-Digits method. This method of depreciation "
-"accelerates the rate of depreciation, so that more depreciation expense "
-"occurs in earlier periods than in later ones. The useful life is the number "
-"of periods, typically years, over which an asset is depreciated."
-msgstr ""
-"Calcula o desconto de depreciação de um ativo para um período específico de "
-"tempo, utilizando o método da “soma dos algarismos dos anos”. Este método de "
-"depreciação acelera a taxa de depreciação, para que a maior depreciação "
-"ocorra em períodos iniciais do que em posteriores. A vida útil é o número de "
-"períodos, normalmente em anos, no qual o bem é depreciado."
-
-#. Translators: Title of Payment Period dialog
-#: src/ui/buttons-financial.blp:1391
-msgid "Payment Period"
-msgstr "Período de pagamento"
-
-#. Translators: Payment Period Dialog: Description of calculation
-#: src/ui/buttons-financial.blp:1420
-msgid ""
-"Calculates the number of payment periods that are necessary during the term "
-"of an ordinary annuity, to accumulate a future value, at a periodic interest "
-"rate."
-msgstr ""
-"Calcula o número de períodos de pagamento que são necessários durante o "
-"prazo de uma anuidade ordinária para acumular um valor futuro, sob uma taxa "
-"de juros periódica."
-
-#: src/ui/buttons-programming.blp:1904
-msgid "Bitwise AND"
-msgstr "“AND” bit a bit"
-
-#: src/ui/buttons-programming.blp:1922
-msgid "Bitwise NAND"
-msgstr "“NAND” bit a bit"
-
-#: src/ui/buttons-programming.blp:1941
-msgid "Bitwise OR"
-msgstr "“OR” bit a bit"
-
-#: src/ui/buttons-programming.blp:1959
-msgid "Bitwise NOR"
-msgstr "“NOR” bit a bit"
-
-#: src/ui/buttons-programming.blp:1977
-msgid "Bitwise NOT"
-msgstr "“NOT” bit a bit"
-
-#: src/ui/buttons-programming.blp:1995
-msgid "Bitwise Exclusive OR"
-msgstr "“OR” exclusivo bit a bit"
-
-#: src/ui/buttons-programming.blp:2013
-msgid "Bitwise Exclusive NOR"
-msgstr "“NOR” exclusivo bit a bit"
-
-#: src/ui/buttons-programming.blp:2031
-msgid "Left Shift [<<]"
-msgstr "Deslocamento à esquerda [<<]"
-
-#: src/ui/buttons-programming.blp:2049
-msgid "Right Shift [>>]"
-msgstr "Deslocamento à direita [>>]"
-
-#: src/ui/buttons-programming.blp:2067
-msgid "Unsigned Right Shift [>>>]"
-msgstr "Deslocamento à direita sem sinal [>>>]"
-
-#: src/ui/buttons-programming.blp:2257
-msgid "Binary Logarithm"
-msgstr "Logaritmo binário"
-
-#: src/ui/buttons-programming.blp:2274
-msgid "Base-2 Exponential"
-msgstr "Exponencial base-2"
-
-#: src/ui/buttons-programming.blp:2364
-msgid "Ceiling [Ctrl+[]]"
-msgstr "Teto [Ctrl+[]]"
-
-#: src/ui/buttons-programming.blp:2385
-msgid "Floor [Alt+[]]"
-msgstr "Chão [Alt+[]]"
-
-#: src/ui/buttons-programming.blp:2449
-msgid "Change Base"
-msgstr "Alterar base"
-
-#: src/ui/buttons-programming.blp:2468
-msgid "Change Word Size"
-msgstr "Alterar tamanho da palavra"
-
-#. Translators: Title of insert character code dialog
-#: src/ui/buttons-programming.blp:2486 src/ui/buttons-programming.blp:2504
-msgid "Insert Character Code"
-msgstr "Inserir código de caractere"
-
-#. Translators: Insert character code dialog: Label before character entry
-#: src/ui/buttons-programming.blp:2535
-msgid "Character"
-msgstr "Caractere"
-
-#: src/ui/buttons-programming.blp:2542
-msgid "Convert to"
-msgstr "Converter para"
-
-#: src/ui/buttons-programming.blp:2546
-msgid "Unicode Code Point"
-msgstr "Ponto de código unicode"
-
-#: src/ui/buttons-programming.blp:2547
-msgid "UTF-8 Encoding"
-msgstr "Codificação UTF-8"
-
-#: src/ui/buttons-programming.blp:2548
-msgid "UTF-16 Encoding"
-msgstr "Codificação UTF-16"
-
-#. Translators: Insert character code dialog: Button to insert selected character
-#: src/ui/buttons-programming.blp:2574
-msgid "_Insert"
-msgstr "_Inserir"
-
-#: src/ui/math-converter.blp:119
-msgid "Exchange Rates Not Loaded"
-msgstr "Taxas de câmbio não carregadas"
-
-#: src/ui/math-converter.blp:122
-msgid ""
-"<a href=\"r:///\">Refresh rates</a> or change refresh interval in preferences"
-msgstr ""
-"<a href=\"r:///\">Atualizar taxas</a> ou mudar o intervalo de atualização "
-"nas configurações"
-
-#: src/ui/math-converter.blp:141
-msgid "_Copy"
-msgstr "_Copiar"
-
-#: src/ui/math-converter.blp:146
-msgid "_Paste"
-msgstr "C_olar"
-
-#: src/ui/math-function-popover.blp:48
-msgid "Function name"
-msgstr "Nome da função"
-
-#: src/ui/math-function-popover.blp:60
-msgid "Select no. of arguments"
-msgstr "Selecione o nº de argumentos"
-
-#: src/ui/math-function-popover.blp:65
-msgid "Add function"
-msgstr "Adicionar função"
-
-#: src/ui/math-preferences.blp:11
-msgid "Favorite Currencies"
-msgstr "Moedas favoritas"
-
-#: src/ui/math-preferences.blp:20
-msgid "Search currencies"
-msgstr "Buscar moedas"
-
-#: src/ui/math-preferences.blp:36
-msgid "No Results Found"
-msgstr "Nenhum resultado encontrado"
-
-#: src/ui/math-preferences.blp:37
-msgid "Try a different search"
-msgstr "Tente buscar algo diferente"
-
-#: src/ui/math-preferences.blp:46
-msgid "General"
-msgstr "Geral"
-
-#: src/ui/math-preferences.blp:49
-msgid "Number of _Decimals"
-msgstr "Número de _decimais"
-
-#: src/ui/math-preferences.blp:57
-msgid "Trailing _Zeroes"
-msgstr "_Zeros à direita"
-
-#: src/ui/math-preferences.blp:62
-msgid "_Group Digits"
-msgstr "_Agrupar dígitos"
-
-#: src/ui/math-preferences.blp:67
-msgid "_Angle Units"
-msgstr "_Unidades de ângulo"
-
-#: src/ui/math-preferences.blp:72
-msgid "_Word Size"
-msgstr "_Tamanho da palavra"
-
-#: src/ui/math-preferences.blp:81
-msgid "E_xchange Rate Refresh Interval"
-msgstr "Inter_valo de atualização da taxa de câmbio"
-
-#: src/ui/math-preferences.blp:86
-msgid "_Currency Display"
-msgstr "Mostrar moeda"
-
-#: src/ui/math-preferences.blp:91
-msgid "_Show Currencies in Auto-Completion List"
-msgstr "_Mostrar moeda na lista de autocompletar"
-
-#: src/ui/math-preferences.blp:96
-msgid "All"
-msgstr "Todas"
-
-#: src/ui/math-preferences.blp:97
-msgid "Favorite Only"
-msgstr "Só favoritas"
-
-#: src/ui/math-preferences.blp:98
-msgid "None"
-msgstr "Nenhuma"
-
-#: src/ui/math-preferences.blp:104
-msgid "_Favorite Currencies"
-msgstr "_Moedas favoritas"
-
-#: src/ui/math-shortcuts.blp:5
-msgctxt "shortcuts dialog"
-msgid "General"
-msgstr "Geral"
-
-#: src/ui/math-shortcuts.blp:9
-msgctxt "shortcuts dialog"
-msgid "Open a New Window"
-msgstr "Abre uma nova janela"
-
-#: src/ui/math-shortcuts.blp:14
-msgctxt "shortcuts dialog"
-msgid "Close Current Window"
-msgstr "Fecha a janela atual"
-
-#: src/ui/math-shortcuts.blp:19
-msgctxt "shortcuts dialog"
-msgid "Quit the Application"
-msgstr "Sai do aplicativo"
-
-#: src/ui/math-shortcuts.blp:24
-msgctxt "shortcuts dialog"
-msgid "Show Help"
-msgstr "Mostra a ajuda"
-
-#: src/ui/math-shortcuts.blp:29
-msgctxt "shortcuts dialog"
-msgid "Open Menu"
-msgstr "Abre o menu"
-
-#: src/ui/math-shortcuts.blp:34
-msgctxt "shortcuts dialog"
-msgid "Show Preferences"
-msgstr "Mostra as preferências"
-
-#: src/ui/math-shortcuts.blp:39
-msgctxt "shortcuts dialog"
-msgid "Keyboard Shortcuts"
-msgstr "Atalhos de teclado"
-
-#: src/ui/math-shortcuts.blp:44
-msgctxt "shortcuts dialog"
-msgid "Clear History"
-msgstr "Limpa o histórico"
-
-#: src/ui/math-shortcuts.blp:49
-msgctxt "shortcuts dialog"
-msgid "Switching Modes"
-msgstr "Alternando modos"
-
-#: src/ui/math-shortcuts.blp:53
-msgctxt "shortcuts dialog"
-msgid "Switch to Basic Mode"
-msgstr "Alterna para o Modo básico"
-
-#: src/ui/math-shortcuts.blp:58
-msgctxt "shortcuts dialog"
-msgid "Switch to Advanced Mode"
-msgstr "Alterna para o Modo avançado"
-
-#: src/ui/math-shortcuts.blp:63
-msgctxt "shortcuts dialog"
-msgid "Switch to Financial Mode"
-msgstr "Alterna para o Modo financeiro"
-
-#: src/ui/math-shortcuts.blp:68
-msgctxt "shortcuts dialog"
-msgid "Switch to Programming Mode"
-msgstr "Alterna para o Modo programador"
-
-#: src/ui/math-shortcuts.blp:73
-msgctxt "shortcuts dialog"
-msgid "Switch to Keyboard Mode"
-msgstr "Alterna para o Modo teclado"
-
-#: src/ui/math-shortcuts.blp:78
-msgctxt "shortcuts dialog"
-msgid "Switch to Keyboard Mode (alt.)"
-msgstr "Alterna para o Modo teclado (alt.)"
-
-#: src/ui/math-shortcuts.blp:83
-msgctxt "shortcuts dialog"
-msgid "Switch to Conversion Mode"
-msgstr "Alterna para o Modo conversão"
-
-#: src/ui/math-shortcuts.blp:88
-msgctxt "shortcuts dialog"
-msgid "Programming Mode"
-msgstr "Modo programador"
-
-#: src/ui/math-shortcuts.blp:92
-msgctxt "shortcuts dialog"
-msgid "Switch to Binary"
-msgstr "Alterna para binário"
-
-#: src/ui/math-shortcuts.blp:97
-msgctxt "shortcuts dialog"
-msgid "Switch to Octal"
-msgstr "Alterna para octal"
-
-#: src/ui/math-shortcuts.blp:102
-msgctxt "shortcuts dialog"
-msgid "Switch to Decimal"
-msgstr "Alterna para decimal"
-
-#: src/ui/math-shortcuts.blp:107
-msgctxt "shortcuts dialog"
-msgid "Switch to Hexadecimal"
-msgstr "Alterna para hexadecimal"
-
-#: src/ui/math-shortcuts.blp:112
-msgctxt "shortcuts dialog"
-msgid "Keyboard Entry"
-msgstr "Entrada de teclado"
-
-#: src/ui/math-shortcuts.blp:116
-msgctxt "shortcuts dialog"
-msgid "Multiply (×)"
-msgstr "Multiplica (×)"
-
-#: src/ui/math-shortcuts.blp:121
-msgctxt "shortcuts dialog"
-msgid "Divide (÷)"
-msgstr "Divide (÷)"
-
-#: src/ui/math-shortcuts.blp:126
-msgctxt "shortcuts dialog"
-msgid "Square (²)"
-msgstr "Quadrado (²)"
-
-#: src/ui/math-shortcuts.blp:131
-msgctxt "shortcuts dialog"
-msgid "Square Root (√)"
-msgstr "Raiz quadrada (√)"
-
-#: src/ui/math-shortcuts.blp:136
-msgctxt "shortcuts dialog"
-msgid "Inverse (⁻¹)"
-msgstr "Inverso (⁻¹)"
-
-#: src/ui/math-shortcuts.blp:141
-msgctxt "shortcuts dialog"
-msgid "Pi (π)"
-msgstr "Pi (π)"
-
-#: src/ui/math-shortcuts.blp:146
-msgctxt "shortcuts dialog"
-msgid "Tau (τ)"
-msgstr "Tau (τ)"
-
-#: src/ui/math-shortcuts.blp:151
-msgctxt "shortcuts dialog"
-msgid "Degree (°)"
-msgstr "Graus (°)"
-
-#: src/ui/math-shortcuts.blp:156 src/ui/math-shortcuts.blp:168
-msgctxt "shortcuts dialog"
-msgid "Floor (⌊⌋)"
-msgstr "Chão (⌊⌋)"
+#~ msgid ""
+#~ "Calculates the depreciation allowance on an asset for a specified period "
+#~ "of time, using the Sum-of-the-Years’-Digits method. This method of "
+#~ "depreciation accelerates the rate of depreciation, so that more "
+#~ "depreciation expense occurs in earlier periods than in later ones. The "
+#~ "useful life is the number of periods, typically years, over which an "
+#~ "asset is depreciated."
+#~ msgstr ""
+#~ "Calcula o desconto de depreciação de um ativo para um período específico "
+#~ "de tempo, utilizando o método da “soma dos algarismos dos anos”. Este "
+#~ "método de depreciação acelera a taxa de depreciação, para que a maior "
+#~ "depreciação ocorra em períodos iniciais do que em posteriores. A vida "
+#~ "útil é o número de períodos, normalmente em anos, no qual o bem é "
+#~ "depreciado."
+
+#~ msgid "Payment Period"
+#~ msgstr "Período de pagamento"
+
+#~ msgid ""
+#~ "Calculates the number of payment periods that are necessary during the "
+#~ "term of an ordinary annuity, to accumulate a future value, at a periodic "
+#~ "interest rate."
+#~ msgstr ""
+#~ "Calcula o número de períodos de pagamento que são necessários durante o "
+#~ "prazo de uma anuidade ordinária para acumular um valor futuro, sob uma "
+#~ "taxa de juros periódica."
+
+#~ msgid "Bitwise AND"
+#~ msgstr "“AND” bit a bit"
+
+#~ msgid "Bitwise NAND"
+#~ msgstr "“NAND” bit a bit"
+
+#~ msgid "Bitwise OR"
+#~ msgstr "“OR” bit a bit"
+
+#~ msgid "Bitwise NOR"
+#~ msgstr "“NOR” bit a bit"
+
+#~ msgid "Bitwise NOT"
+#~ msgstr "“NOT” bit a bit"
+
+#~ msgid "Bitwise Exclusive OR"
+#~ msgstr "“OR” exclusivo bit a bit"
+
+#~ msgid "Bitwise Exclusive NOR"
+#~ msgstr "“NOR” exclusivo bit a bit"
+
+#~ msgid "Left Shift [<<]"
+#~ msgstr "Deslocamento à esquerda [<<]"
+
+#~ msgid "Right Shift [>>]"
+#~ msgstr "Deslocamento à direita [>>]"
+
+#~ msgid "Unsigned Right Shift [>>>]"
+#~ msgstr "Deslocamento à direita sem sinal [>>>]"
+
+#~ msgid "Binary Logarithm"
+#~ msgstr "Logaritmo binário"
+
+#~ msgid "Base-2 Exponential"
+#~ msgstr "Exponencial base-2"
+
+#~ msgid "Ceiling [Ctrl+[]]"
+#~ msgstr "Teto [Ctrl+[]]"
+
+#~ msgid "Floor [Alt+[]]"
+#~ msgstr "Chão [Alt+[]]"
+
+#~ msgid "Change Base"
+#~ msgstr "Alterar base"
+
+#~ msgid "Change Word Size"
+#~ msgstr "Alterar tamanho da palavra"
+
+#~ msgid "Insert Character Code"
+#~ msgstr "Inserir código de caractere"
+
+#~ msgid "Character"
+#~ msgstr "Caractere"
+
+#~ msgid "Convert to"
+#~ msgstr "Converter para"
+
+#~ msgid "Unicode Code Point"
+#~ msgstr "Ponto de código unicode"
+
+#~ msgid "UTF-8 Encoding"
+#~ msgstr "Codificação UTF-8"
+
+#~ msgid "UTF-16 Encoding"
+#~ msgstr "Codificação UTF-16"
+
+#~ msgid "_Insert"
+#~ msgstr "_Inserir"
+
+#~ msgid "Exchange Rates Not Loaded"
+#~ msgstr "Taxas de câmbio não carregadas"
+
+#~ msgid ""
+#~ "<a href=\"r:///\">Refresh rates</a> or change refresh interval in "
+#~ "preferences"
+#~ msgstr ""
+#~ "<a href=\"r:///\">Atualizar taxas</a> ou mudar o intervalo de atualização "
+#~ "nas configurações"
+
+#~ msgid "_Copy"
+#~ msgstr "_Copiar"
+
+#~ msgid "_Paste"
+#~ msgstr "C_olar"
+
+#~ msgid "Function name"
+#~ msgstr "Nome da função"
+
+#~ msgid "Select no. of arguments"
+#~ msgstr "Selecione o nº de argumentos"
+
+#~ msgid "Add function"
+#~ msgstr "Adicionar função"
+
+#~ msgid "Favorite Currencies"
+#~ msgstr "Moedas favoritas"
+
+#~ msgid "Search currencies"
+#~ msgstr "Buscar moedas"
+
+#~ msgid "No Results Found"
+#~ msgstr "Nenhum resultado encontrado"
+
+#~ msgid "Try a different search"
+#~ msgstr "Tente buscar algo diferente"
+
+#~ msgid "General"
+#~ msgstr "Geral"
+
+#~ msgid "Number of _Decimals"
+#~ msgstr "Número de _decimais"
+
+#~ msgid "Trailing _Zeroes"
+#~ msgstr "_Zeros à direita"
+
+#~ msgid "_Group Digits"
+#~ msgstr "_Agrupar dígitos"
+
+#~ msgid "_Angle Units"
+#~ msgstr "_Unidades de ângulo"
+
+#~ msgid "_Word Size"
+#~ msgstr "_Tamanho da palavra"
+
+#~ msgid "E_xchange Rate Refresh Interval"
+#~ msgstr "Inter_valo de atualização da taxa de câmbio"
+
+#~ msgid "_Currency Display"
+#~ msgstr "Mostrar moeda"
+
+#~ msgid "_Show Currencies in Auto-Completion List"
+#~ msgstr "_Mostrar moeda na lista de autocompletar"
+
+#~ msgid "All"
+#~ msgstr "Todas"
+
+#~ msgid "Favorite Only"
+#~ msgstr "Só favoritas"
+
+#~ msgid "None"
+#~ msgstr "Nenhuma"
+
+#~ msgid "_Favorite Currencies"
+#~ msgstr "_Moedas favoritas"
+
+#~ msgctxt "shortcuts dialog"
+#~ msgid "General"
+#~ msgstr "Geral"
+
+#~ msgctxt "shortcuts dialog"
+#~ msgid "Open a New Window"
+#~ msgstr "Abre uma nova janela"
+
+#~ msgctxt "shortcuts dialog"
+#~ msgid "Close Current Window"
+#~ msgstr "Fecha a janela atual"
+
+#~ msgctxt "shortcuts dialog"
+#~ msgid "Quit the Application"
+#~ msgstr "Sai do aplicativo"
+
+#~ msgctxt "shortcuts dialog"
+#~ msgid "Show Help"
+#~ msgstr "Mostra a ajuda"
+
+#~ msgctxt "shortcuts dialog"
+#~ msgid "Open Menu"
+#~ msgstr "Abre o menu"
+
+#~ msgctxt "shortcuts dialog"
+#~ msgid "Show Preferences"
+#~ msgstr "Mostra as preferências"
+
+#~ msgctxt "shortcuts dialog"
+#~ msgid "Keyboard Shortcuts"
+#~ msgstr "Atalhos de teclado"
+
+#~ msgctxt "shortcuts dialog"
+#~ msgid "Clear History"
+#~ msgstr "Limpa o histórico"
+
+#~ msgctxt "shortcuts dialog"
+#~ msgid "Switching Modes"
+#~ msgstr "Alternando modos"
+
+#~ msgctxt "shortcuts dialog"
+#~ msgid "Switch to Basic Mode"
+#~ msgstr "Alterna para o Modo básico"
+
+#~ msgctxt "shortcuts dialog"
+#~ msgid "Switch to Advanced Mode"
+#~ msgstr "Alterna para o Modo avançado"
+
+#~ msgctxt "shortcuts dialog"
+#~ msgid "Switch to Financial Mode"
+#~ msgstr "Alterna para o Modo financeiro"
+
+#~ msgctxt "shortcuts dialog"
+#~ msgid "Switch to Programming Mode"
+#~ msgstr "Alterna para o Modo programador"
+
+#~ msgctxt "shortcuts dialog"
+#~ msgid "Switch to Keyboard Mode"
+#~ msgstr "Alterna para o Modo teclado"
+
+#~ msgctxt "shortcuts dialog"
+#~ msgid "Switch to Keyboard Mode (alt.)"
+#~ msgstr "Alterna para o Modo teclado (alt.)"
+
+#~ msgctxt "shortcuts dialog"
+#~ msgid "Switch to Conversion Mode"
+#~ msgstr "Alterna para o Modo conversão"
+
+#~ msgctxt "shortcuts dialog"
+#~ msgid "Programming Mode"
+#~ msgstr "Modo programador"
+
+#~ msgctxt "shortcuts dialog"
+#~ msgid "Switch to Binary"
+#~ msgstr "Alterna para binário"
+
+#~ msgctxt "shortcuts dialog"
+#~ msgid "Switch to Octal"
+#~ msgstr "Alterna para octal"
+
+#~ msgctxt "shortcuts dialog"
+#~ msgid "Switch to Decimal"
+#~ msgstr "Alterna para decimal"
+
+#~ msgctxt "shortcuts dialog"
+#~ msgid "Switch to Hexadecimal"
+#~ msgstr "Alterna para hexadecimal"
+
+#~ msgctxt "shortcuts dialog"
+#~ msgid "Keyboard Entry"
+#~ msgstr "Entrada de teclado"
+
+#~ msgctxt "shortcuts dialog"
+#~ msgid "Multiply (×)"
+#~ msgstr "Multiplica (×)"
+
+#~ msgctxt "shortcuts dialog"
+#~ msgid "Divide (÷)"
+#~ msgstr "Divide (÷)"
+
+#~ msgctxt "shortcuts dialog"
+#~ msgid "Square (²)"
+#~ msgstr "Quadrado (²)"
+
+#~ msgctxt "shortcuts dialog"
+#~ msgid "Square Root (√)"
+#~ msgstr "Raiz quadrada (√)"
+
+#~ msgctxt "shortcuts dialog"
+#~ msgid "Inverse (⁻¹)"
+#~ msgstr "Inverso (⁻¹)"
+
+#~ msgctxt "shortcuts dialog"
+#~ msgid "Pi (π)"
+#~ msgstr "Pi (π)"
+
+#~ msgctxt "shortcuts dialog"
+#~ msgid "Tau (τ)"
+#~ msgstr "Tau (τ)"
+
+#~ msgctxt "shortcuts dialog"
+#~ msgid "Degree (°)"
+#~ msgstr "Graus (°)"
+
+#~ msgctxt "shortcuts dialog"
+#~ msgid "Floor (⌊⌋)"
+#~ msgstr "Chão (⌊⌋)"
 
 # https://pt.wikipedia.org/wiki/Parte_inteira
-#: src/ui/math-shortcuts.blp:162 src/ui/math-shortcuts.blp:174
-msgctxt "shortcuts dialog"
-msgid "Ceiling (⌈⌉)"
-msgstr "Teto (⌈⌉)"
+#~ msgctxt "shortcuts dialog"
+#~ msgid "Ceiling (⌈⌉)"
+#~ msgstr "Teto (⌈⌉)"
 
-#: src/ui/math-shortcuts.blp:180
-msgctxt "shortcuts dialog"
-msgid "Enter Numbers in Scientific Format"
-msgstr "Insere números no formato científico"
+#~ msgctxt "shortcuts dialog"
+#~ msgid "Enter Numbers in Scientific Format"
+#~ msgstr "Insere números no formato científico"
 
-#: src/ui/math-shortcuts.blp:185
-msgctxt "shortcuts dialog"
-msgid "Enter Subscript Numbers"
-msgstr "Insere números subscrito"
+#~ msgctxt "shortcuts dialog"
+#~ msgid "Enter Subscript Numbers"
+#~ msgstr "Insere números subscrito"
 
-#: src/ui/math-shortcuts.blp:190
-msgctxt "shortcuts dialog"
-msgid "Enter Superscript Numbers"
-msgstr "Insere números sobrescrito"
+#~ msgctxt "shortcuts dialog"
+#~ msgid "Enter Superscript Numbers"
+#~ msgstr "Insere números sobrescrito"
 
-#: src/ui/math-shortcuts.blp:195
-msgctxt "shortcuts dialog"
-msgid "Enter Superscript Minus Sign"
-msgstr "Insere sinal de menos sobrescrito"
+#~ msgctxt "shortcuts dialog"
+#~ msgid "Enter Superscript Minus Sign"
+#~ msgstr "Insere sinal de menos sobrescrito"
 
-#: src/ui/math-shortcuts.blp:200
-msgctxt "shortcuts dialog"
-msgid "Equation"
-msgstr "Equação"
+#~ msgctxt "shortcuts dialog"
+#~ msgid "Equation"
+#~ msgstr "Equação"
 
-#: src/ui/math-shortcuts.blp:204
-msgctxt "shortcuts dialog"
-msgid "Copy"
-msgstr "Copia"
+#~ msgctxt "shortcuts dialog"
+#~ msgid "Copy"
+#~ msgstr "Copia"
 
-#: src/ui/math-shortcuts.blp:209
-msgctxt "shortcuts dialog"
-msgid "Paste"
-msgstr "Cola"
+#~ msgctxt "shortcuts dialog"
+#~ msgid "Paste"
+#~ msgstr "Cola"
 
-#: src/ui/math-shortcuts.blp:214
-msgctxt "shortcuts dialog"
-msgid "Undo"
-msgstr "Desfaz"
+#~ msgctxt "shortcuts dialog"
+#~ msgid "Undo"
+#~ msgstr "Desfaz"
 
-#: src/ui/math-shortcuts.blp:219
-msgctxt "shortcuts dialog"
-msgid "Redo"
-msgstr "Refaz"
+#~ msgctxt "shortcuts dialog"
+#~ msgid "Redo"
+#~ msgstr "Refaz"
 
-#: src/ui/math-shortcuts.blp:224
-msgctxt "shortcuts dialog"
-msgid "Previous Equation"
-msgstr "Equação anterior"
+#~ msgctxt "shortcuts dialog"
+#~ msgid "Previous Equation"
+#~ msgstr "Equação anterior"
 
-#: src/ui/math-shortcuts.blp:229
-msgctxt "shortcuts dialog"
-msgid "Next Equation"
-msgstr "Próxima equação"
+#~ msgctxt "shortcuts dialog"
+#~ msgid "Next Equation"
+#~ msgstr "Próxima equação"
 
-#: src/ui/math-shortcuts.blp:234
-msgctxt "shortcuts dialog"
-msgid "Clear Display"
-msgstr "Limpa o visor"
+#~ msgctxt "shortcuts dialog"
+#~ msgid "Clear Display"
+#~ msgstr "Limpa o visor"
 
-#: src/ui/math-shortcuts.blp:239
-msgctxt "shortcuts dialog"
-msgid "Factorize"
-msgstr "Fatorar"
+#~ msgctxt "shortcuts dialog"
+#~ msgid "Factorize"
+#~ msgstr "Fatorar"
 
-#: src/ui/math-variable-popover.blp:37
-msgid "Constants"
-msgstr "Constantes"
+#~ msgid "Constants"
+#~ msgstr "Constantes"
 
-#: src/ui/math-variable-popover.blp:58
-msgid "Variable name"
-msgstr "Nome da variável"
+#~ msgid "Variable name"
+#~ msgstr "Nome da variável"
 
-#: src/ui/math-variable-popover.blp:70
-msgid "Store value into existing or new variable"
-msgstr "Armazena valor em uma variável existente ou nova"
+#~ msgid "Store value into existing or new variable"
+#~ msgstr "Armazena valor em uma variável existente ou nova"
 
-#: src/ui/math-window.blp:7
-msgid "_Basic"
-msgstr "_Básica"
+#~ msgid "_Basic"
+#~ msgstr "_Básica"
 
-#: src/ui/math-window.blp:13
-msgid "_Advanced"
-msgstr "_Avançada"
+#~ msgid "_Advanced"
+#~ msgstr "_Avançada"
 
-#: src/ui/math-window.blp:19
-msgid "_Financial"
-msgstr "_Financeira"
+#~ msgid "_Financial"
+#~ msgstr "_Financeira"
 
-#: src/ui/math-window.blp:25
-msgid "_Programming"
-msgstr "_Programação"
+#~ msgid "_Programming"
+#~ msgstr "_Programação"
 
-#: src/ui/math-window.blp:31
-msgid "_Keyboard"
-msgstr "_Teclado"
+#~ msgid "_Keyboard"
+#~ msgstr "_Teclado"
 
-#: src/ui/math-window.blp:37
-msgid "_Conversion"
-msgstr "_Conversão"
+#~ msgid "_Conversion"
+#~ msgstr "_Conversão"
 
-#: src/ui/math-window.blp:47
-msgid "_New Window"
-msgstr "_Nova janela"
+#~ msgid "_New Window"
+#~ msgstr "_Nova janela"
 
-#: src/ui/math-window.blp:54
-msgid "_Clear History"
-msgstr "_Limpar histórico"
+#~ msgid "_Clear History"
+#~ msgstr "_Limpar histórico"
 
-#: src/ui/math-window.blp:61
-msgid "Result Format"
-msgstr "Formato do resultado"
+#~ msgid "Result Format"
+#~ msgstr "Formato do resultado"
 
-#. Translators: entry of the Setup submenu of the hamburger menu (with a mnemonic that appears when pressing Alt); set result format to "automatic"; other possible options are "_Fixed", "_Scientific" and "_Engineering"
-#: src/ui/math-window.blp:65
-msgid "_Automatic"
-msgstr "_Automático"
+#~ msgid "_Automatic"
+#~ msgstr "_Automático"
 
-#. Translators: entry of the Setup submenu of the hamburger menu (with a mnemonic that appears when pressing Alt); set result format to "fixed"; other possible options are "_Automatic", "_Scientific" and "_Engineering"
-#: src/ui/math-window.blp:72
-msgid "_Fixed"
-msgstr "_Fixo"
+#~ msgid "_Fixed"
+#~ msgstr "_Fixo"
 
-#. Translators: entry of the Setup submenu of the hamburger menu (with a mnemonic that appears when pressing Alt); set result format to "scientific"; other possible options are "_Fixed", "_Automatic" and "_Engineering"
-#: src/ui/math-window.blp:79
-msgid "_Scientific"
-msgstr "_Científico"
+#~ msgid "_Scientific"
+#~ msgstr "_Científico"
 
-#. Translators: entry of the Setup submenu of the hamburger menu (with a mnemonic that appears when pressing Alt); set result format to "engineering"; other possible options are "_Fixed", "_Scientific" and "_Automatic"
-#: src/ui/math-window.blp:86
-msgid "_Engineering"
-msgstr "_Engenharia"
+#~ msgid "_Engineering"
+#~ msgstr "_Engenharia"
 
-#: src/ui/math-window.blp:96
-msgid "_Preferences"
-msgstr "_Preferências"
+#~ msgid "_Preferences"
+#~ msgstr "_Preferências"
 
-#: src/ui/math-window.blp:101
-msgid "_Keyboard Shortcuts"
-msgstr "_Atalhos de teclado"
+#~ msgid "_Keyboard Shortcuts"
+#~ msgstr "_Atalhos de teclado"
 
-#: src/ui/math-window.blp:106
-msgid "_Help"
-msgstr "Aj_uda"
+#~ msgid "_Help"
+#~ msgstr "Aj_uda"
 
-#: src/ui/math-window.blp:111
-msgid "A_bout Calculator"
-msgstr "S_obre a calculadora"
+#~ msgid "A_bout Calculator"
+#~ msgstr "S_obre a calculadora"
 
-#: src/ui/math-window.blp:132
-msgid "Mode Selection"
-msgstr "Modo de Seleção"
+#~ msgid "Mode Selection"
+#~ msgstr "Modo de Seleção"
 
-#: src/ui/math-window.blp:139
-msgid "Undo"
-msgstr "Desfazer"
+#~ msgid "Undo"
+#~ msgstr "Desfazer"
 
-#: src/ui/math-window.blp:146
-msgid "Redo"
-msgstr "Refazer"
+#~ msgid "Redo"
+#~ msgstr "Refazer"
 
-#: src/ui/math-window.blp:161
-msgid "Main Menu"
-msgstr "Menu principal"
+#~ msgid "Main Menu"
+#~ msgstr "Menu principal"
 
 #~ msgid "Bulgarian Lev"
 #~ msgstr "Lev búlgaro"
@@ -4665,9 +3793,6 @@ msgstr "Menu principal"
 
 #~ msgid "About"
 #~ msgstr "Sobre"
-
-#~ msgid "Quit"
-#~ msgstr "Sair"
 
 #~ msgid "Weight"
 #~ msgstr "Peso"

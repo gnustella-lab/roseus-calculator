@@ -1,0 +1,158 @@
+# Traduções do Roseus Calculator.
+# Este arquivo é gerado por po/extract.py a partir de po/POTFILES.
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: roseus-calculator\n"
+"Report-Msgid-Bugs-To: https://github.com/gnustella-lab/roseus-calculator/issues\n"
+"POT-Creation-Date: 2026-12-04 12:00-0300\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+#: rust/roseus-calculator/src/main.rs:93
+msgid "About Roseus Calculator"
+msgstr ""
+
+#: rust/roseus-calculator/src/panels.rs:35
+msgid "Advanced"
+msgstr ""
+
+#: rust/roseus-calculator/src/panels.rs:34
+msgid "Basic"
+msgstr ""
+
+#: rust/roseus-calculator/src/equation.rs:442
+msgid "Bin"
+msgstr ""
+
+#: rust/roseus-calculator/src/main.rs:83
+msgid "Clear"
+msgstr ""
+
+#: rust/roseus-calculator/src/panels.rs:39
+msgid "Conversion"
+msgstr ""
+
+#: rust/roseus-calculator/src/main.rs:81
+msgid "Copy"
+msgstr ""
+
+#: rust/roseus-calculator/src/equation.rs:445
+msgid "Dec"
+msgstr ""
+
+#: rust/roseus-calculator/src/panels.rs:450
+msgid "Degrees"
+msgstr ""
+
+#: rust/roseus-calculator/src/main.rs:84
+msgid "Edit"
+msgstr ""
+
+#: rust/roseus-calculator/src/panels.rs:36
+msgid "Financial"
+msgstr ""
+
+#: rust/roseus-calculator/src/panels.rs:452
+msgid "Gradians"
+msgstr ""
+
+#: rust/roseus-calculator/src/main.rs:92
+#: rust/roseus-calculator/src/main.rs:94
+msgid "Help"
+msgstr ""
+
+#: rust/roseus-calculator/src/equation.rs:444
+msgid "Hex"
+msgstr ""
+
+#: rust/roseus-calculator/src/panels.rs:38
+msgid "Keyboard"
+msgstr ""
+
+#: rust/roseus-calculator/src/equation.rs:482
+msgid "Malformed expression"
+msgstr ""
+
+#: rust/roseus-calculator/src/main.rs:78
+msgid "Mode"
+msgstr ""
+
+#: rust/roseus-calculator/src/main.rs:87
+msgid "New Window"
+msgstr ""
+
+#: rust/roseus-calculator/src/equation.rs:443
+msgid "Oct"
+msgstr ""
+
+#: rust/roseus-calculator/src/main.rs:82
+msgid "Paste"
+msgstr ""
+
+#: data/org.roseus.Calculator.desktop.in:3
+#: data/org.roseus.Calculator.metainfo.xml.in:8
+msgid "Perform arithmetic, scientific or financial calculations"
+msgstr ""
+
+#: rust/roseus-calculator/src/panels.rs:37
+msgid "Programming"
+msgstr ""
+
+#: rust/roseus-calculator/src/main.rs:88
+msgid "Quit"
+msgstr ""
+
+#: rust/roseus-calculator/src/panels.rs:451
+msgid "Radians"
+msgstr ""
+
+#: data/org.roseus.Calculator.metainfo.xml.in:7
+msgid "Roseus Calculator"
+msgstr ""
+
+#: data/org.roseus.Calculator.metainfo.xml.in:52
+msgid "The Roseus Project"
+msgstr ""
+
+#: rust/roseus-calculator/src/panels.rs:441
+msgid "Type directly. Enter or = solves, Esc clears, Ctrl+Backspace inserts ans."
+msgstr ""
+
+#: rust/roseus-calculator/src/equation.rs:479
+msgid "Unknown conversion"
+msgstr ""
+
+#: rust/roseus-calculator/src/equation.rs:481
+msgid "Unknown exchange rate"
+msgstr ""
+
+#: rust/roseus-calculator/src/equation.rs:478
+msgid "Unknown function"
+msgstr ""
+
+#: rust/roseus-calculator/src/equation.rs:480
+msgid "Unknown unit"
+msgstr ""
+
+#: rust/roseus-calculator/src/equation.rs:477
+msgid "Unknown variable"
+msgstr ""
+
+#: rust/roseus-calculator/src/main.rs:89
+msgid "Window"
+msgstr ""
+
+#: data/org.roseus.Calculator.desktop.in:5
+msgid "calculation;arithmetic;scientific;financial;"
+msgstr ""
+
+#: rust/roseus-calculator/src/window.rs:262
+msgid "translator-credits"
+msgstr ""
+

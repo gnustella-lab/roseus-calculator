@@ -1,0 +1,9 @@
+rust/roseus-calculator/src/panels.rs
+rust/roseus-calculator/src/equation.rs
+rust/roseus-calculator/src/main.rs
+rust/roseus-calculator/src/window.rs
+rust/roseus-calculator/src/display.rs
+rust/roseus-calculator/src/converter.rs
+rust/roseus-calculator/src/history.rs
+data/org.roseus.Calculator.desktop.in
+data/org.roseus.Calculator.metainfo.xml.in
