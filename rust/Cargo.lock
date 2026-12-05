@@ -559,6 +559,8 @@ name = "roseus-calculator-search-provider"
 version = "51.1.0"
 dependencies = [
  "gcalc-core",
+ "gio",
+ "glib",
 ]
 
 [[package]]

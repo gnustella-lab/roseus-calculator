@@ -52,6 +52,34 @@ impl HistoryView {
         }
     }
 
+    /// Pares `(equação, resposta)` na ordem em que aparecem.
+    ///
+    /// As linhas são reconstruídas a partir dos dois labels de cada `Box`, o que
+    /// evita manter uma cópia paralela do histórico.
+    pub fn entries(&self) -> Vec<(String, String)> {
+        let mut entries = Vec::new();
+        let mut child = self.list.first_child();
+
+        while let Some(row) = child {
+            if let Some(container) = row.downcast_ref::<gtk::Box>() {
+                let mut labels = Vec::new();
+                let mut item = container.first_child();
+                while let Some(widget) = item {
+                    if let Some(label) = widget.downcast_ref::<gtk::Label>() {
+                        labels.push(label.text().to_string());
+                    }
+                    item = widget.next_sibling();
+                }
+                if labels.len() == 2 {
+                    entries.push((labels[0].clone(), labels[1].clone()));
+                }
+            }
+            child = row.next_sibling();
+        }
+
+        entries
+    }
+
     /// Cheap handle sharing the same widgets.
     pub fn clone_ref(&self) -> HistoryView {
         self.clone()
