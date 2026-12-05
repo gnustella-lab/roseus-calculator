@@ -140,16 +140,19 @@ units and money conversion work.
 
 ## What is missing
 
-UI strings are English only. There is no gettext in the Rust front end yet;
-the translated help and desktop entry still work because they are data files.
-
-The search provider evaluates expressions but is not wired to D-Bus, so GNOME
-Shell will not find it.
+The front end is translated through gettext, but the catalog is small: 36
+messages, of which `pt_BR` has all 36. Everything else in the UI is still
+English.
 
 Financial mode inserts function names like `pmt(` and you type the arguments
 yourself. The original had a dialog for each one.
 
-There is no preferences dialog. The compiled defaults are what you get.
+There is no preferences dialog. The settings the app does persist — button mode,
+angle unit, history, window size — are written and read without a UI to change
+them.
+
+The engine is at 75.9% of the original test suite (see above). That is the real
+remaining gap.
 
 ## Continuous integration
 
