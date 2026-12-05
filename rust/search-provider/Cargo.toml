@@ -10,3 +10,5 @@ path = "src/main.rs"
 
 [dependencies]
 gcalc-core.workspace = true
+glib.workspace = true
+gio.workspace = true
