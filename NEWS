@@ -1,3 +1,9 @@
+Overview of changes in roseus-calculator 0.3.2
+    * Versao alinhada com a distribuicao Roseus Linux 0.3.2.
+      O pacote usa epoch 1: no numero do .deb para o dpkg tratar como
+      superior ao 51.1.0 que o repo APT ja publicou; no dialogo "Sobre"
+      aparece 0.3.2.
+
 Overview of changes in gnome-calculator 51.1
     * Updated translations
 

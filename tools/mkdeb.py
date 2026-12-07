@@ -29,7 +29,11 @@ def sh(cmd):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--version", default="51.1.0")
+    # O epoch 1: faz o dpkg tratar 0.3.2 como SUPERIOR ao 51.1.0 que o repo
+    # APT ja publicou. Sem ele, quem tem o 51.1.0 instalado nao atualiza
+    # (o apt ve downgrade e recusa). O numero de exibicao continua 0.3.2,
+    # que e o que aparece no dialogo "Sobre".
+    ap.add_argument("--version", default="1:0.3.2")
     ap.add_argument("--out", default=str(ROOT / "dist"))
     ap.add_argument("--help-tree", default="",
                     help="árvore share/help pré-construída (com traduções)")

@@ -133,14 +133,14 @@ dependencies = [
 
 [[package]]
 name = "gcalc-core"
-version = "51.1.0"
+version = "0.3.2"
 dependencies = [
  "rug",
 ]
 
 [[package]]
 name = "gcalccmd"
-version = "51.1.0"
+version = "0.3.2"
 dependencies = [
  "gcalc-core",
 ]
@@ -543,7 +543,7 @@ dependencies = [
 
 [[package]]
 name = "roseus-calculator"
-version = "51.1.0"
+version = "0.3.2"
 dependencies = [
  "gcalc-core",
  "gdk4",
@@ -556,7 +556,7 @@ dependencies = [
 
 [[package]]
 name = "roseus-calculator-search-provider"
-version = "51.1.0"
+version = "0.3.2"
 dependencies = [
  "gcalc-core",
  "gio",
