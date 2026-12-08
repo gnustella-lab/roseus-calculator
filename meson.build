@@ -1,5 +1,5 @@
 project('roseus-calculator', ['c'],
-  version: '0.3.2',
+  version: '0.3.3',
   meson_version: '>= 0.57.0',
   license: 'GPLv3+',
 )
